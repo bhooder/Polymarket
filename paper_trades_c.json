@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 918.0178228447364,
+ "cash": 956.5692772841741,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -10723,7 +10723,7 @@
   },
   {
    "placed_at": "2026-11-28T03:42:18.247952+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Southern Miss",
    "market": "Spread: Old Dominion (-7.5)",
@@ -10752,14 +10752,15 @@
     "polymarket_us": 0.6117
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 16.79,
+   "profit": 6.52,
+   "settled_at": "2026-11-28T22:17:19.160986+00:00",
+   "topped_up_at": null,
+   "close": 0.615
   },
   {
    "placed_at": "2026-11-28T05:44:24.548341+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Leeds United FC win on 2026-11-28?",
@@ -10789,15 +10790,15 @@
     "kalshi": 0.3761
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -18.42,
+   "settled_at": "2026-11-28T22:17:19.226118+00:00",
    "topped_up_at": null,
    "close": 0.325
   },
   {
    "placed_at": "2026-11-28T05:44:25.380613+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Club Atl\u00e9tico de Madrid win on 2026-11-28?",
@@ -10827,14 +10828,15 @@
     "kalshi": 0.3457
    },
    "intl_cost_per_share": 0.3411,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -8.8,
+   "settled_at": "2026-11-28T22:17:19.226149+00:00",
+   "topped_up_at": null,
+   "close": 0.325
   },
   {
    "placed_at": "2026-11-28T05:44:26.144832+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Aston Villa FC win on 2026-11-28?",
@@ -10864,17 +10866,18 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 38.71,
+   "profit": 17.5,
+   "settled_at": "2026-11-28T22:17:19.258808+00:00",
    "topped_up_at": "2026-11-28T15:55:03.983554+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 0.3,
-   "top_up_size_multiplier": 1.0
+   "top_up_size_multiplier": 1.0,
+   "close": 0.545
   },
   {
    "placed_at": "2026-11-28T15:55:03.445031+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will SS Lazio win on 2026-11-28?",
@@ -10904,14 +10907,15 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -21.45,
+   "settled_at": "2026-11-28T22:17:19.276464+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-28T15:55:04.736469+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Deportivo Alav\u00e9s win on 2026-11-28?",
@@ -10941,10 +10945,11 @@
     "kalshi": 0.9627
    },
    "intl_cost_per_share": 0.9552,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -10.73,
+   "settled_at": "2026-11-28T22:17:19.276489+00:00",
+   "topped_up_at": null,
+   "close": 0.955
   },
   {
    "placed_at": "2026-11-28T15:55:05.221607+00:00",
@@ -10981,11 +10986,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-11-28T15:55:06.728785+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Houston Dynamo vs. San Jose Earthquakes end in a draw?",
@@ -11015,10 +11021,11 @@
     "kalshi": 0.7541
    },
    "intl_cost_per_share": 0.7399,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.27,
+   "profit": 3.54,
+   "settled_at": "2026-11-28T22:17:19.360273+00:00",
+   "topped_up_at": null,
+   "close": 0.725
   },
   {
    "placed_at": "2026-11-28T15:55:07.687788+00:00",
@@ -11054,7 +11061,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.44
   },
   {
    "placed_at": "2026-11-28T15:55:08.182167+00:00",
@@ -11088,6 +11096,81 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.412,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null,
+   "close": 0.375
+  },
+  {
+   "placed_at": "2026-11-28T22:22:34.349541+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Oregon",
+   "market": "Spread: Oregon (-13.5)",
+   "link": "https://polymarket.com/event/cfb-wash-ore-2026-11-28",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6447ac3c8dde2440e7859f7774e302a3f1ab6f5381fc2ac4dc0653170a8e9d4d",
+   "token_id": "101659378316469709738844718824318462706746609804379925703734948737315815747039",
+   "outcome_index": 0,
+   "ends": "2026-11-29T00:30:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 1.2,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 39.45023696682465,
+   "cost": 20.81,
+   "fees": 1.0849,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-wash-ore-2026-11-28-pos-13pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "kalshi": 0.5275,
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:36.078462+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Tristan Schoolkate",
+   "market": "Playford: Dane Sweeny vs Tristan Schoolkate",
+   "link": "https://polymarket.com/event/atp-sweeny-schoolk-2026-11-28",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x3a6998fb31ff0ea9ffc69c6bd046913478dda862a10ff9904891f57b1ce1e7f1",
+   "token_id": "80328194091913101167373674446049256285021868247157167639100590786845027890828",
+   "outcome_index": 1,
+   "ends": "2026-11-29T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.5,
+   "traders_entry": 0.54,
+   "avg_price": 0.5434,
+   "shares": 18.984524506635235,
+   "cost": 10.41,
+   "fees": 0.0942,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "dd5fb1b7164954633882b6c7316a0b50",
+    "fee_rate": 0.02,
+    "event_id": 1704782143
+   },
+   "quotes": {
+    "prophetx": 0.5483,
+    "kalshi": 0.5577
+   },
+   "intl_cost_per_share": 0.5524,
    "payout": null,
    "profit": null,
    "settled_at": null,

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 500.7850551742955,
+ "cash": 547.1888421972095,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -9914,7 +9914,7 @@
   },
   {
    "placed_at": "2026-11-27T18:23:03.466951+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Athletic Club",
    "market": "Spread: Athletic Club (-1.5)",
@@ -9943,9 +9943,9 @@
     "prophetx": 0.3218
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.75,
+   "settled_at": "2026-11-28T22:17:19.583164+00:00",
    "topped_up_at": null,
    "close": 0.315
   },
@@ -10776,7 +10776,7 @@
   },
   {
    "placed_at": "2026-11-28T03:42:20.733986+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Southern Miss",
    "market": "Spread: Old Dominion (-7.5)",
@@ -10805,10 +10805,11 @@
     "polymarket_us": 0.6117
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 12.85,
+   "profit": 4.99,
+   "settled_at": "2026-11-28T22:17:19.707100+00:00",
+   "topped_up_at": null,
+   "close": 0.615
   },
   {
    "placed_at": "2026-11-28T04:45:57.439557+00:00",
@@ -10849,7 +10850,7 @@
   },
   {
    "placed_at": "2026-11-28T04:45:58.798312+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Louisville vs. Kentucky: O/U 51.5",
@@ -10879,10 +10880,11 @@
     "kalshi": 0.5578
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.85,
+   "settled_at": "2026-11-28T22:17:19.769291+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-11-28T05:44:28.634856+00:00",
@@ -10923,7 +10925,7 @@
   },
   {
    "placed_at": "2026-11-28T05:44:29.871920+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Club Atl\u00e9tico de Madrid win on 2026-11-28?",
@@ -10952,14 +10954,15 @@
     "kalshi": 0.3455
    },
    "intl_cost_per_share": 0.3411,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.67,
+   "settled_at": "2026-11-28T22:17:19.829221+00:00",
+   "topped_up_at": null,
+   "close": 0.325
   },
   {
    "placed_at": "2026-11-28T05:44:30.444163+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Leeds United FC win on 2026-11-28?",
@@ -10990,9 +10993,9 @@
     "kalshi": 0.3762
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.98,
+   "settled_at": "2026-11-28T22:17:19.829263+00:00",
    "topped_up_at": null,
    "close": 0.325
   },
@@ -11071,7 +11074,7 @@
   },
   {
    "placed_at": "2026-11-28T06:43:57.534075+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Louisiana-Monroe",
    "market": "Spread: Marshall (-6.5)",
@@ -11100,10 +11103,11 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5061,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.91,
+   "settled_at": "2026-11-28T22:17:19.962787+00:00",
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-11-28T06:43:57.828982+00:00",
@@ -11144,7 +11148,7 @@
   },
   {
    "placed_at": "2026-11-28T06:43:58.599724+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Carrarese Calcio vs. SS Juve Stabia: O/U 2.5",
@@ -11173,15 +11177,15 @@
     "kalshi": 0.4775
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.55,
+   "profit": 8.65,
+   "settled_at": "2026-11-28T22:17:19.998908+00:00",
    "topped_up_at": null,
    "close": 0.495
   },
   {
    "placed_at": "2026-11-28T15:55:09.281792+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "FK Austria Wien vs. Wolfsberger AC: O/U 2.5",
@@ -11210,10 +11214,11 @@
     "kalshi": 0.5481
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.39,
+   "profit": 6.5,
+   "settled_at": "2026-11-28T22:17:20.032456+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-28T15:55:09.923296+00:00",
@@ -11253,7 +11258,7 @@
   },
   {
    "placed_at": "2026-11-28T15:55:10.540025+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Michigan",
    "market": "Spread: Ohio State (-10.5)",
@@ -11283,10 +11288,11 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.89,
+   "settled_at": "2026-11-28T22:17:20.065470+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-11-28T15:55:10.981364+00:00",
@@ -11395,11 +11401,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-11-28T15:55:15.060595+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Northwestern",
    "market": "Spread: Northwestern (-4.5)",
@@ -11429,10 +11436,11 @@
     "polymarket_us": 0.5325
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.94,
+   "profit": 7.05,
+   "settled_at": "2026-11-28T22:17:20.189576+00:00",
+   "topped_up_at": null,
+   "close": 0.515
   },
   {
    "placed_at": "2026-11-28T15:55:15.952102+00:00",
@@ -11469,11 +11477,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-11-28T15:55:16.754667+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Charlotte",
    "market": "Spread: Navy (-16.5)",
@@ -11502,14 +11511,15 @@
     "polymarket_us": 0.5225
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.1,
+   "profit": 7.21,
+   "settled_at": "2026-11-28T22:17:20.314277+00:00",
+   "topped_up_at": null,
+   "close": 0.475
   },
   {
    "placed_at": "2026-11-28T15:55:18.362482+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will SS Lazio win on 2026-11-28?",
@@ -11539,10 +11549,11 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.89,
+   "settled_at": "2026-11-28T22:17:20.332855+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-28T15:55:18.966552+00:00",
@@ -11579,11 +11590,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.505
   },
   {
    "placed_at": "2026-11-28T15:55:20.054791+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Louisville",
    "market": "Spread: Louisville (-2.5)",
@@ -11614,10 +11626,11 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.89,
+   "settled_at": "2026-11-28T22:17:20.386154+00:00",
+   "topped_up_at": null,
+   "close": 0.535
   },
   {
    "placed_at": "2026-11-28T15:55:20.561892+00:00",
@@ -11654,11 +11667,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-11-28T15:55:22.369237+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will San Jose Earthquakes win on 2026-11-28?",
@@ -11689,10 +11703,11 @@
     "kalshi": 0.7442
    },
    "intl_cost_per_share": 0.7399,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 10.92,
+   "profit": 3.03,
+   "settled_at": "2026-11-28T22:17:20.403167+00:00",
+   "topped_up_at": null,
+   "close": 0.715
   },
   {
    "placed_at": "2026-11-28T15:55:23.116909+00:00",
@@ -11726,6 +11741,190 @@
     "kalshi": 0.6069
    },
    "intl_cost_per_share": 0.5922,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:37.046774+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Seahawks",
+   "market": "Seahawks vs. 49ers",
+   "link": "https://polymarket.com/event/nfl-sea-sf-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xec6c71ce4962016f75c7c6fd05b087ec61305623a4f359336fb9e8d43134f29a",
+   "token_id": "69930278449666647421292749061373427611547422043372630829241501396207242586223",
+   "outcome_index": 0,
+   "ends": "2026-11-29T21:25:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.52,
+   "avg_price": 0.52,
+   "shares": 14.010258358662613,
+   "cost": 7.67,
+   "fees": 0.3847,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nfl-sea-sf-2026-11-29",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5475,
+    "kalshi": 0.5479
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:37.683118+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Oregon",
+   "market": "Spread: Oregon (-13.5)",
+   "link": "https://polymarket.com/event/cfb-wash-ore-2026-11-28",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6447ac3c8dde2440e7859f7774e302a3f1ab6f5381fc2ac4dc0653170a8e9d4d",
+   "token_id": "101659378316469709738844718824318462706746609804379925703734948737315815747039",
+   "outcome_index": 0,
+   "ends": "2026-11-29T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 14.540284360189574,
+   "cost": 7.67,
+   "fees": 0.3999,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-wash-ore-2026-11-28-pos-13pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5275,
+    "kalshi": 0.5279
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:38.144084+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Lightning",
+   "market": "Lightning vs. Panthers",
+   "link": "https://polymarket.com/event/nhl-tb-fla-2026-11-28",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x664d2a6fe56e8d2fedddd2fe2f41d8e6822aecaefd295185903c7e87936e0a23",
+   "token_id": "18464217005191302496825671636360707515041396366917923990318786579287317515312",
+   "outcome_index": 0,
+   "ends": "2026-11-28T23:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.4878,
+   "shares": 15.564063254466442,
+   "cost": 7.67,
+   "fees": 0.0778,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "b2af9e6645ecc294e03aeca355a8e97a",
+    "fee_rate": 0.02,
+    "event_id": 1704781755
+   },
+   "quotes": {
+    "prophetx": 0.4928,
+    "kalshi": 0.5079,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:38.873490+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Colorado State",
+   "market": "Spread: Boise State (-20.5)",
+   "link": "https://polymarket.com/event/cfb-boise-colst-2026-11-28",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x9d6d606f8ac3d3b12dd9993555d7d9c78c47e4a1232b48501b17084e17c6a197",
+   "token_id": "79925400961693426158232962862436375780462407965721319545071392414482733540116",
+   "outcome_index": 1,
+   "ends": "2026-11-28T23:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.46,
+   "avg_price": 0.455,
+   "shares": 15.903715134810943,
+   "cost": 7.67,
+   "fees": 0.4338,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-boise-colst-2026-11-28-neg-20pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4823
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-28T22:22:39.203031+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Tennessee",
+   "market": "Spread: Tennessee (-14.5)",
+   "link": "https://polymarket.com/event/cfb-tenn-vand-2026-11-28",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6219d6a86549d8b4aadf98683e17900c3896e82080838356eb4a59d94f451ca9",
+   "token_id": "80019439493456923391213015686504198723018249364057360023746631348466564029898",
+   "outcome_index": 0,
+   "ends": "2026-11-29T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.44,
+   "avg_price": 0.44,
+   "shares": 16.42032609440296,
+   "cost": 7.67,
+   "fees": 0.4451,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-tenn-vand-2026-11-28-neg-14pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4671
+   },
+   "intl_cost_per_share": 0.4624,
    "payout": null,
    "profit": null,
    "settled_at": null,

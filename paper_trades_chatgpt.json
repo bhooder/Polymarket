@@ -1746,7 +1746,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.625
   },
   {
    "placed_at": "2026-11-27T14:08:16.509450+00:00",

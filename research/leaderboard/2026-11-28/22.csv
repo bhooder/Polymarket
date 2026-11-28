@@ -1,0 +1,9 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+3ee9c2f0ec11,2026-11-28T22:22:46Z,status_change,0xd776f0a066,0xd776f0a066fd3014ecfac89cfd414440982bffeb,bomber,119,95804.47277227508,1599172.9209580002,scanned,off_board,,0.002,0.0,0,0,0,0
+f7834c7eb40f,2026-11-28T22:22:46Z,status_change,0x6db568e61e,0x6db568e61e5e3de7d87f831431b673f38ce2e279,PowerSupplyUnit,161,67920.73297499982,5044744.797921998,scanned,off_board,,0.0,3.1,0,12345.18,1,1
+8d3db56915b6,2026-11-28T22:22:46Z,status_change,0xd3a0b4e941,0xd3a0b4e941b557d33a8efd5a51c581e7c79cf136,0xd3A0b4E941B557D33A8EFd5a51c581e7c79cF136-1787996319116,177,62324.517465645185,3635568.4781300006,scanned,,,0.0,0.1,0,0,0,0
+a46d05184665,2026-11-28T22:22:46Z,status_change,0x492bb40869,0x492bb408693470df7d031ef48f3a5466055b45ee,dmoralez,187,59459.993181,9425977.876144001,scanned,off_board,,0.0,3.4,0,0,0,0
+2cee3d3da9ad,2026-11-28T22:22:46Z,status_change,0x2ada299aaa,0x2ada299aaaf27c806424ec6dcb0c169d1a9c2f28,,,,,off_board,scanned,,,,,,,
+bb79417e25bc,2026-11-28T22:22:46Z,status_change,0x413f29bc7f,0x413f29bc7f5ce2a2d8d28fb3a8b5d75199d247f3,,,,,off_board,scanned,,,,,,,
+c72d4993f909,2026-11-28T22:22:46Z,status_change,0x8fbc899fe2,0x8fbc899fe286351fb21f23c32710e3facb8a5c63,,,,,off_board,scanned,,,,,,,
+b9943b04c97b,2026-11-28T22:22:46Z,status_change,0xe674dede25,0xe674dede25584b64a53d85517008530d2ab15e2b,,,,,off_board,scanned,,,,,,,
