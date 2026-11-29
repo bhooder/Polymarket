@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 858.8379412753563,
+ "cash": 880.8433001678618,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -10649,7 +10649,7 @@
   },
   {
    "placed_at": "2026-11-28T02:43:50.241241+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AFC Bournemouth win on 2026-11-29?",
@@ -10678,10 +10678,11 @@
     "kalshi": 0.6268
    },
    "intl_cost_per_share": 0.6219,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -10.83,
+   "settled_at": "2026-11-29T20:22:58.865063+00:00",
+   "topped_up_at": null,
+   "close": 0.605
   },
   {
    "placed_at": "2026-11-28T02:43:50.820990+00:00",
@@ -11216,7 +11217,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:36.382524+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Everton FC vs. Liverpool FC: O/U 2.5",
@@ -11246,14 +11247,15 @@
     "polymarket_us": 0.3956
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 49.86,
+   "profit": 31.43,
+   "settled_at": "2026-11-29T20:22:58.888454+00:00",
+   "topped_up_at": null,
+   "close": 0.365
   },
   {
    "placed_at": "2026-11-29T11:57:37.164961+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Randers FC win on 2026-11-29?",
@@ -11282,10 +11284,11 @@
     "kalshi": 0.5873
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -20.06,
+   "settled_at": "2026-11-29T20:22:58.963839+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-11-29T11:57:37.987445+00:00",
@@ -11325,7 +11328,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:38.376878+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Newcastle United FC win on 2026-11-29?",
@@ -11354,14 +11357,15 @@
     "kalshi": 0.8594
    },
    "intl_cost_per_share": 0.8564,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -10.03,
+   "settled_at": "2026-11-29T20:22:59.012936+00:00",
+   "topped_up_at": null,
+   "close": 0.825
   },
   {
    "placed_at": "2026-11-29T11:57:39.071151+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will 1. FC Magdeburg win on 2026-11-29?",
@@ -11390,10 +11394,11 @@
     "kalshi": 0.3148
    },
    "intl_cost_per_share": 0.3003,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.32,
+   "settled_at": "2026-11-29T20:22:59.046134+00:00",
+   "topped_up_at": null,
+   "close": 0.295
   },
   {
    "placed_at": "2026-11-29T11:57:40.073916+00:00",
@@ -11435,7 +11440,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:40.575324+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Hull City AFC: O/U 2.5",
@@ -11465,6 +11470,80 @@
     "kalshi": 0.4573
    },
    "intl_cost_per_share": 0.4322,
+   "payout": 0.0,
+   "profit": -10.03,
+   "settled_at": "2026-11-29T20:22:59.198620+00:00",
+   "topped_up_at": null,
+   "close": 0.475
+  },
+  {
+   "placed_at": "2026-11-29T20:28:46.170592+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Jazz",
+   "market": "Suns vs. Jazz",
+   "link": "https://polymarket.com/event/nba-phx-uta-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 0.939,
+   "condition_id": "0x662c9f2f0737d292741294581be9195d303a4bf18b9b585b055579cf6d505164",
+   "token_id": "58718574761157591750386223574823458472215416260005955008566761977607553912207",
+   "outcome_index": 1,
+   "ends": "2026-11-29T22:00:00+00:00",
+   "bettors": 8,
+   "avg_bankroll_pct": 2.0,
+   "traders_entry": 0.36,
+   "avg_price": 0.37,
+   "shares": 47.03391256403419,
+   "cost": 18.17,
+   "fees": 0.77,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV29PHXUTA-UTA",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3864
+   },
+   "intl_cost_per_share": 0.3918,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:48.300041+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Bruins",
+   "market": "Canucks vs. Bruins",
+   "link": "https://polymarket.com/event/nhl-van-bos-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x862d4b52954e0b247df1ee6969accf95bcdf617fb7b5cad3c46de46f50bdd45f",
+   "token_id": "106916747053284829777446338370557528600489059687170396505518199961643208328155",
+   "outcome_index": 1,
+   "ends": "2026-11-29T22:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.0,
+   "traders_entry": 0.73,
+   "avg_price": 0.74,
+   "shares": 12.847260932116559,
+   "cost": 9.69,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLGAME-26NOV29VANBOS-BOS",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.754,
+    "polymarket_us": 0.7612
+   },
+   "intl_cost_per_share": 0.7399,
    "payout": null,
    "profit": null,
    "settled_at": null,

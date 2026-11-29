@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1098.920086033839,
+ "cash": 1142.30519986312,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -6759,7 +6759,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:27.485000+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Brighton & Hove Albion FC win on 2026-11-29?",
@@ -6789,6 +6789,45 @@
     "kalshi": 0.3966
    },
    "intl_cost_per_share": 0.3817,
+   "payout": 55.15,
+   "profit": 34.16,
+   "settled_at": "2026-11-29T20:22:57.767087+00:00",
+   "topped_up_at": null,
+   "close": 0.395
+  },
+  {
+   "placed_at": "2026-11-29T20:28:37.810933+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Cavaliers",
+   "market": "Heat vs. Cavaliers",
+   "link": "https://polymarket.com/event/nba-mia-cle-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xb44baeecc0fa83f75ac0a97c56e6df8c680bbcc3ec1a38c27eafe0055c7f5184",
+   "token_id": "63086340633867374166296916716767345159121388286341018941116828465599669741959",
+   "outcome_index": 1,
+   "ends": "2026-11-29T20:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 14.5,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 22.29413470889661,
+   "cost": 11.76,
+   "fees": 0.39,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV29MIACLE-CLE",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.5172,
+    "kalshi": 0.5275,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,

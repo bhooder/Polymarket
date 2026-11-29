@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 494.0714900733006,
+ "cash": 578.4534985004649,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -12019,7 +12019,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:42.412939+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Everton FC vs. Liverpool FC: O/U 2.5",
@@ -12049,14 +12049,15 @@
     "polymarket_us": 0.3956
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 36.66,
+   "profit": 23.11,
+   "settled_at": "2026-11-29T20:22:59.512983+00:00",
+   "topped_up_at": null,
+   "close": 0.365
   },
   {
    "placed_at": "2026-11-29T11:57:43.424426+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Liverpool FC win on 2026-11-29?",
@@ -12087,14 +12088,15 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 33.06,
+   "profit": 18.46,
+   "settled_at": "2026-11-29T20:22:59.513021+00:00",
+   "topped_up_at": null,
+   "close": 0.435
   },
   {
    "placed_at": "2026-11-29T11:57:44.155564+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Randers FC win on 2026-11-29?",
@@ -12123,14 +12125,15 @@
     "kalshi": 0.5873
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -14.59,
+   "settled_at": "2026-11-29T20:22:59.535278+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-11-29T11:57:45.165394+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Arsenal FC win on 2026-11-29?",
@@ -12160,14 +12163,15 @@
     "kalshi": 0.5377
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.05,
+   "profit": 6.75,
+   "settled_at": "2026-11-29T20:22:59.535311+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-29T11:57:45.654247+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Viking FK vs. V\u00e5lerenga Fotball: O/U 3.5",
@@ -12196,10 +12200,11 @@
     "kalshi": 0.3865
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.77,
+   "settled_at": "2026-11-29T20:22:59.586097+00:00",
+   "topped_up_at": null,
+   "close": 0.385
   },
   {
    "placed_at": "2026-11-29T11:57:47.239208+00:00",
@@ -12235,11 +12240,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-11-29T11:57:48.563672+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will 1. FC Magdeburg win on 2026-11-29?",
@@ -12268,14 +12274,15 @@
     "kalshi": 0.3151
    },
    "intl_cost_per_share": 0.3003,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -5.64,
+   "settled_at": "2026-11-29T20:22:59.685334+00:00",
+   "topped_up_at": null,
+   "close": 0.295
   },
   {
    "placed_at": "2026-11-29T11:57:51.268405+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Brighton & Hove Albion FC vs. Newcastle United FC: O/U 2.5",
@@ -12305,14 +12312,15 @@
     "kalshi": 0.4069
    },
    "intl_cost_per_share": 0.412,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 17.84,
+   "profit": 10.62,
+   "settled_at": "2026-11-29T20:22:59.685368+00:00",
+   "topped_up_at": null,
+   "close": 0.365
   },
   {
    "placed_at": "2026-11-29T11:57:52.424736+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Hull City AFC: O/U 2.5",
@@ -12343,10 +12351,11 @@
     "kalshi": 0.4576
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.3,
+   "settled_at": "2026-11-29T20:22:59.685377+00:00",
+   "topped_up_at": null,
+   "close": 0.475
   },
   {
    "placed_at": "2026-11-29T11:57:53.081140+00:00",
@@ -12383,7 +12392,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.845
   },
   {
    "placed_at": "2026-11-29T11:57:55.232229+00:00",
@@ -12419,7 +12429,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.885
   },
   {
    "placed_at": "2026-11-29T11:57:57.451497+00:00",
@@ -12460,7 +12471,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:58.384341+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will TSG 1899 Hoffenheim win on 2026-11-29?",
@@ -12491,14 +12502,15 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.3,
+   "settled_at": "2026-11-29T20:22:59.811843+00:00",
+   "topped_up_at": null,
+   "close": 0.535
   },
   {
    "placed_at": "2026-11-29T11:57:59.595022+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "AS Roma vs. AC Monza: O/U 4.5",
@@ -12528,14 +12540,15 @@
     "kalshi": 0.6953
    },
    "intl_cost_per_share": 0.6909,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 10.51,
+   "profit": 3.21,
+   "settled_at": "2026-11-29T20:22:59.883958+00:00",
+   "topped_up_at": null,
+   "close": 0.675
   },
   {
    "placed_at": "2026-11-29T11:58:00.137924+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Club Brugge win on 2026-11-29?",
@@ -12565,6 +12578,228 @@
     "polymarket_us": 0.3853
    },
    "intl_cost_per_share": 0.3614,
+   "payout": 17.23,
+   "profit": 10.75,
+   "settled_at": "2026-11-29T20:22:59.934842+00:00",
+   "topped_up_at": null,
+   "close": 0.375
+  },
+  {
+   "placed_at": "2026-11-29T20:28:50.019327+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Patriots vs. Chargers: O/U 36.5",
+   "link": "https://polymarket.com/event/nfl-ne-lac-2026-11-30",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x3866fab55d2bd8f60d5da77077335f1084d046908e4ad27790825f63d8e6e7d9",
+   "token_id": "36917240136079205995321282542913495401831238544111421607565906641274356579762",
+   "outcome_index": 1,
+   "ends": "2026-11-29T21:05:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.4975,
+   "shares": 15.143907496798343,
+   "cost": 7.61,
+   "fees": 0.0757,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "0abf5a3dc9f12cacdaf08028e56db184",
+    "fee_rate": 0.02,
+    "event_id": 1700008867
+   },
+   "quotes": {
+    "prophetx": 0.5025,
+    "kalshi": 0.528
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:51.443260+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Chargers",
+   "market": "Spread: Patriots (-10.5)",
+   "link": "https://polymarket.com/event/nfl-ne-lac-2026-11-30",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xa0f1dd9295266d178e639d3be008f875c37f77864c17a248aef627b76207d93d",
+   "token_id": "4554231499326770187042700251383561095137019167455472127170504461749599845015",
+   "outcome_index": 1,
+   "ends": "2026-11-29T21:05:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.78,
+   "avg_price": 0.7778,
+   "shares": 9.740992414664982,
+   "cost": 7.61,
+   "fees": 0.0337,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e3d4dd74582dc71a06b6e6f7e20d3c7a",
+    "fee_rate": 0.02,
+    "event_id": 1700008867
+   },
+   "quotes": {
+    "prophetx": 0.7812,
+    "kalshi": 0.7925
+   },
+   "intl_cost_per_share": 0.7886,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:52.601680+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Commanders vs. Cardinals: O/U 42.5",
+   "link": "https://polymarket.com/event/nfl-was-ari-2026-11-29",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x26ec557cda821fb9adaeb553f83a271a5b5d0af8aa756063ed2c2d1c3b906078",
+   "token_id": "37709696342827745147083740101018503920491852377960815781815693369547351910164",
+   "outcome_index": 1,
+   "ends": "2026-11-29T21:25:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.5169,
+   "shares": 14.581267719000135,
+   "cost": 7.61,
+   "fees": 0.0728,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "b3c9bbbe43be78c5d73f75aa6738f1ad",
+    "fee_rate": 0.02,
+    "event_id": 1700008896
+   },
+   "quotes": {
+    "prophetx": 0.5219,
+    "kalshi": 0.5377
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:53.835186+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Queens (NC) Royals vs. Houston Cougars: O/U 154.5",
+   "link": "https://polymarket.com/event/cbb-queen-hou-2026-11-29",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0xad057a3d3a9acab7a0184c1638bc21df186928e5c888a5cab2c5ddf26bec0cdd",
+   "token_id": "50792065117831975806328870076121283050333159423363846480094212688559601861042",
+   "outcome_index": 0,
+   "ends": "2026-11-29T21:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.52,
+   "shares": 13.900660509703062,
+   "cost": 7.61,
+   "fees": 0.3817,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-queen-hou-2026-11-29-154pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:54.450327+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Grizzlies",
+   "market": "Lakers vs. Grizzlies",
+   "link": "https://polymarket.com/event/nba-lal-mem-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 0.909,
+   "condition_id": "0x7a58bf7255ef1eab1b450b3dbc90d6549f0142be338d11625715133325a4eef3",
+   "token_id": "30033774999256034670215044089378310558605787656516791568171317236374424044785",
+   "outcome_index": 1,
+   "ends": "2026-11-29T21:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.35,
+   "avg_price": 0.35,
+   "shares": 18.883651021384164,
+   "cost": 6.92,
+   "fees": 0.31,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV29LALMEM-MEM",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3664,
+    "polymarket_us": 0.3853
+   },
+   "intl_cost_per_share": 0.3715,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-29T20:28:55.409934+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Spurs",
+   "market": "Spread: Spurs (-4.5)",
+   "link": "https://polymarket.com/event/nba-bos-sas-2026-11-29",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x88a3b36dea09c11d8be1a67a2f64201d02effbf83edad3972e345336c4b08cc2",
+   "token_id": "60641349867183720267298466904491976961088431345702496356832647471116677990012",
+   "outcome_index": 0,
+   "ends": "2026-11-29T21:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.4695,
+   "shares": 16.039119669237202,
+   "cost": 7.61,
+   "fees": 0.0799,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "a53d5dd1e101f68a9ea068d683235ffa",
+    "fee_rate": 0.02,
+    "event_id": 1704782531
+   },
+   "quotes": {
+    "prophetx": 0.4745,
+    "kalshi": 0.488
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
