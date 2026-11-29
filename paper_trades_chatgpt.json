@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 916.106069725997,
+ "cash": 929.6842709595421,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -1714,7 +1714,7 @@
   },
   {
    "placed_at": "2026-11-27T04:01:34.076660+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "USC",
    "market": "USC vs. UCLA",
@@ -1743,9 +1743,9 @@
     "kalshi": 0.6955
    },
    "intl_cost_per_share": 0.6909,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.58,
+   "profit": 4.14,
+   "settled_at": "2026-11-29T03:09:51.519721+00:00",
    "topped_up_at": null,
    "close": 0.625
   },

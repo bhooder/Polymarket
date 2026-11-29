@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 956.5692772841741,
+ "cash": 972.0220471216816,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -10953,7 +10953,7 @@
   },
   {
    "placed_at": "2026-11-28T15:55:05.221607+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "SMU",
    "market": "Spread: SMU (-7.5)",
@@ -10983,9 +10983,9 @@
     "polymarket_us": 0.5125
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.72,
+   "settled_at": "2026-11-29T03:06:38.463231+00:00",
    "topped_up_at": null,
    "close": 0.465
   },
@@ -11029,7 +11029,7 @@
   },
   {
    "placed_at": "2026-11-28T15:55:07.687788+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Cincinnati vs. BYU: O/U 55.5",
@@ -11058,15 +11058,15 @@
     "kalshi": 0.4877
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.73,
+   "settled_at": "2026-11-29T03:06:38.475074+00:00",
    "topped_up_at": null,
    "close": 0.44
   },
   {
    "placed_at": "2026-11-28T15:55:08.182167+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "USC",
    "market": "Spread: USC (-7.5)",
@@ -11096,9 +11096,9 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.412,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 25.8,
+   "profit": 15.31,
+   "settled_at": "2026-11-29T03:06:38.484987+00:00",
    "topped_up_at": null,
    "close": 0.375
   },
@@ -11137,7 +11137,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.505
   },
   {
    "placed_at": "2026-11-28T22:22:36.078462+00:00",
@@ -11171,6 +11172,43 @@
     "kalshi": 0.5577
    },
    "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null,
+   "close": 0.535
+  },
+  {
+   "placed_at": "2026-11-29T03:09:49.589820+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Trail Blazers",
+   "market": "Pelicans vs. Trail Blazers",
+   "link": "https://polymarket.com/event/nba-nop-por-2026-11-29",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x7a030bee953e55b46fde2219839be1343d677bfaf854e75170607d1247a161a7",
+   "token_id": "30659157990246066204566304196183150121353150391844514116532391636437065188000",
+   "outcome_index": 1,
+   "ends": "2026-11-29T23:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.1,
+   "traders_entry": 0.79,
+   "avg_price": 0.78,
+   "shares": 13.055357747104841,
+   "cost": 10.34,
+   "fees": 0.16,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV29NOPPOR-POR",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7923
+   },
+   "intl_cost_per_share": 0.7983,
    "payout": null,
    "profit": null,
    "settled_at": null,
