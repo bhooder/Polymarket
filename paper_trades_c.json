@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 943.945410162465,
+ "cash": 970.1699912070296,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -11293,7 +11293,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:37.987445+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Raiders vs. Browns: O/U 36.5",
@@ -11322,9 +11322,9 @@
     "prophetx": 0.4322
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 46.43,
+   "profit": 26.36,
+   "settled_at": "2026-11-30T11:32:13.300247+00:00",
    "topped_up_at": null,
    "close": 0.485
   },
@@ -11585,6 +11585,43 @@
     "kalshi": 0.7247
    },
    "intl_cost_per_share": 0.7203,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-30T11:35:23.343023+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Rockets",
+   "market": "Lakers vs. Rockets",
+   "link": "https://polymarket.com/event/nba-lal-hou-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x49feeb600a9d3896d9b6aa3b35d61475e2aec5241cc31ba09e5c88db0166fee0",
+   "token_id": "51666024630319955134405655802069692005461249812072641143551569369857161214636",
+   "outcome_index": 1,
+   "ends": "2026-12-01T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.8,
+   "traders_entry": 0.68,
+   "avg_price": 0.68,
+   "shares": 29.055049249746848,
+   "cost": 20.21,
+   "fees": 0.45,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV30LALHOU-HOU",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6955,
+    "polymarket_us": 0.7039
+   },
+   "intl_cost_per_share": 0.6909,
    "payout": null,
    "profit": null,
    "settled_at": null,

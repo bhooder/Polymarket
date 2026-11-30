@@ -1,0 +1,9 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+4eaaae83e556,2026-11-30T11:35:28Z,status_change,0x8a260ebadf,0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3,sinasinner,125,125924.32658700005,8312527.432031,scanned,,,0.0,0.1,0,0,0,0
+8a6e350d61a4,2026-11-30T11:35:28Z,status_change,0x56acab44cf,0x56acab44cfca2e88bb9b3406890aea7bfa0cd77e,dv-pm,137,113886.759185,1327803.361297,scanned,off_board,,0.0,2.2,0,3329.0143,2,0
+d9b1c893a8c5,2026-11-30T11:35:28Z,status_change,0x84cfffc3f1,0x84cfffc3f16dcc353094de30d4a45226eccd2f63,mooseborzoi,167,97913.94113038512,79427429.44923301,scanned,off_board,,0.0,90.5,1,188590.6919,53,10
+dc68139bd655,2026-11-30T11:35:28Z,status_change,0x6db568e61e,0x6db568e61e5e3de7d87f831431b673f38ce2e279,PowerSupplyUnit,176,94855.93945599985,5683568.031054999,scanned,off_board,,0.0,3.4,0,11440.79,1,1
+79ecf44bd6a6,2026-11-30T11:35:28Z,status_change,0x4c999cfdac,0x4c999cfdac664b015757d540653c30dc8e0720ea,,,,,off_board,scanned,,,,,,,
+a2b18bf093fd,2026-11-30T11:35:28Z,status_change,0x957c9c65be,0x957c9c65be08f98975d9c032ee54a861bb3d8330,,,,,off_board,scanned,,,,,,,
+d087b3d405b9,2026-11-30T11:35:28Z,status_change,0xa0f21e6d35,0xa0f21e6d351baa9185716b5c00c2925ed9621848,,,,,off_board,scanned,,,,,,,
+4aa6fc367338,2026-11-30T11:35:28Z,status_change,0xe1787252ab,0xe1787252abc9db4d5bfac51c253a68e0162ffe19,,,,,off_board,scanned,,,,,,,

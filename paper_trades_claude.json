@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 642.6532989132486,
+ "cash": 647.7460862484864,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -11983,7 +11983,7 @@
   },
   {
    "placed_at": "2026-11-29T03:09:51.094293+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Raiders",
    "market": "Raiders vs. Browns",
@@ -12014,9 +12014,9 @@
     "polymarket_us": 0.3335
    },
    "intl_cost_per_share": 0.3207,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.23,
+   "profit": 13.92,
+   "settled_at": "2026-11-30T11:32:13.549987+00:00",
    "topped_up_at": null,
    "close": 0.275
   },
@@ -12883,6 +12883,81 @@
     "polymarket_us": 0.6943
    },
    "intl_cost_per_share": 0.6614,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-30T11:35:24.267616+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Getafe CF win on 2026-11-30?",
+   "link": "https://polymarket.com/event/lal-esp-get-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x3d5745abec7418505383f551a6e6f19786d3c842cc08c4eb2d2f6677e5114b9f",
+   "token_id": "72280646706547000649579463858001588514554796389399482798584414780323376865201",
+   "outcome_index": 1,
+   "ends": "2026-11-30T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.78,
+   "avg_price": 0.77,
+   "shares": 9.588577812512272,
+   "cost": 7.57,
+   "fees": 0.1868,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "atc-lal-esp-get-2026-11-30-get",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.7895,
+    "kalshi": 0.7926
+   },
+   "intl_cost_per_share": 0.7886,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-30T11:35:24.926086+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AC Milan win on 2026-11-30?",
+   "link": "https://polymarket.com/event/sea-cag-mil-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x1d208b05a0913787d15267c5105ccb996a5484c40b6241652723a1b7b5fae17d",
+   "token_id": "5626401258712855051321541522130150942659593083317732751479303494938914222635",
+   "outcome_index": 1,
+   "ends": "2026-11-30T19:45:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 15.836175186640638,
+   "cost": 7.56,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEAGAME-26NOV30CAGACM-ACM",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4701,
+    "kalshi": 0.4777,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,

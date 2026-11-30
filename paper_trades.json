@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1187.3304514429446,
+ "cash": 1163.6031593239413,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -6834,6 +6834,79 @@
    "settled_at": "2026-11-30T02:05:57.429737+00:00",
    "topped_up_at": null,
    "close": 0.505
+  },
+  {
+   "placed_at": "2026-11-30T11:35:19.634094+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will RCD Espanyol de Barcelona win on 2026-11-30?",
+   "link": "https://polymarket.com/event/lal-esp-get-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x389ed50b73baf609e57f479a97a3da551b4b740db1f72d0a80e255b24a262875",
+   "token_id": "110433618422623226514090216865885379725527639141942159887983022385087191867745",
+   "outcome_index": 1,
+   "ends": "2026-11-30T20:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 15.0,
+   "traders_entry": 0.53,
+   "avg_price": 0.54,
+   "shares": 21.277817247590548,
+   "cost": 11.86,
+   "fees": 0.37,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGAGAME-26NOV30ESPGET-ESP",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5574,
+    "polymarket_us": 0.5673
+   },
+   "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-30T11:35:20.067670+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Panthers",
+   "market": "Spread: Buccaneers (-2.5)",
+   "link": "https://polymarket.com/event/nfl-car-tb-2026-12-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x35f14720e382df5ec8dddda113ba188d17fdf183108909a334c576babeefd55f",
+   "token_id": "22655042967370559072579956643937541145083729180510566150178754006728055434288",
+   "outcome_index": 1,
+   "ends": "2026-12-01T01:15:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 29.8,
+   "traders_entry": 0.41,
+   "avg_price": 0.42,
+   "shares": 27.13635906024912,
+   "cost": 11.87,
+   "fees": 0.47,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26NOV30CARTB-TB3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4373
+   },
+   "intl_cost_per_share": 0.4322,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }
