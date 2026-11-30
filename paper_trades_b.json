@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 604.5818377528323,
+ "cash": 707.6356444821944,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -21731,7 +21731,7 @@
   },
   {
    "placed_at": "2026-11-28T06:43:56.072511+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "49ers",
    "market": "Seahawks vs. 49ers",
@@ -21761,10 +21761,11 @@
     "kalshi": 0.5076
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 18.21,
+   "profit": 8.97,
+   "settled_at": "2026-11-30T02:05:57.676932+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-11-28T15:54:54.295815+00:00",
@@ -22295,7 +22296,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-11-29T03:09:48.532388+00:00",
@@ -22336,7 +22338,7 @@
   },
   {
    "placed_at": "2026-11-29T03:09:48.756677+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Trail Blazers",
    "market": "Pelicans vs. Trail Blazers",
@@ -22365,10 +22367,11 @@
     "kalshi": 0.7925
    },
    "intl_cost_per_share": 0.7983,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 10.4,
+   "profit": 2.15,
+   "settled_at": "2026-11-30T02:05:57.778998+00:00",
+   "topped_up_at": null,
+   "close": 0.815
   },
   {
    "placed_at": "2026-11-29T11:57:28.201958+00:00",
@@ -22521,7 +22524,7 @@
   },
   {
    "placed_at": "2026-11-29T11:57:32.366061+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Grizzlies",
    "market": "Lakers vs. Grizzlies",
@@ -22552,10 +22555,11 @@
     "kalshi": 0.4169
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.76,
+   "settled_at": "2026-11-30T02:05:57.904715+00:00",
+   "topped_up_at": null,
+   "close": 0.355
   },
   {
    "placed_at": "2026-11-29T11:57:32.975585+00:00",
@@ -22635,7 +22639,7 @@
   },
   {
    "placed_at": "2026-11-29T20:28:38.825204+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Jazz",
    "market": "Suns vs. Jazz",
@@ -22665,14 +22669,15 @@
     "kalshi": 0.3864
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 37.12,
+   "profit": 22.78,
+   "settled_at": "2026-11-30T02:05:57.983398+00:00",
+   "topped_up_at": null,
+   "close": 0.365
   },
   {
    "placed_at": "2026-11-29T20:28:40.723638+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Cavaliers",
    "market": "Heat vs. Cavaliers",
@@ -22702,14 +22707,15 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.28,
+   "settled_at": "2026-11-30T02:05:58.004219+00:00",
+   "topped_up_at": null,
+   "close": 0.505
   },
   {
    "placed_at": "2026-11-29T20:28:41.602771+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Over",
    "market": "Heat vs. Cavaliers: O/U 239.5",
@@ -22739,14 +22745,15 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 27.43,
+   "profit": 12.14,
+   "settled_at": "2026-11-30T02:05:58.102874+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-29T20:28:42.651058+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Commanders vs. Cardinals: O/U 42.5",
@@ -22776,14 +22783,15 @@
     "kalshi": 0.5376
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.29,
+   "settled_at": "2026-11-30T02:05:58.102907+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-11-29T20:28:43.121810+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Seahawks vs. 49ers: O/U 40.5",
@@ -22812,14 +22820,15 @@
     "kalshi": 0.5176
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.28,
+   "settled_at": "2026-11-30T02:05:58.174871+00:00",
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-11-29T20:28:44.066036+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Patriots vs. Chargers: O/U 36.5",
@@ -22849,14 +22858,15 @@
     "kalshi": 0.528
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.93,
+   "profit": 7.28,
+   "settled_at": "2026-11-30T02:05:58.174906+00:00",
+   "topped_up_at": null,
+   "close": 0.515
   },
   {
    "placed_at": "2026-11-29T20:28:44.698627+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Bruins",
    "market": "Canucks vs. Bruins",
@@ -22886,6 +22896,81 @@
     "polymarket_us": 0.7612
    },
    "intl_cost_per_share": 0.7399,
+   "payout": 10.14,
+   "profit": 2.5,
+   "settled_at": "2026-11-30T02:05:58.261482+00:00",
+   "topped_up_at": null,
+   "close": 0.735
+  },
+  {
+   "placed_at": "2026-11-30T02:11:01.166873+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will Atalanta BC win on 2026-11-30?",
+   "link": "https://polymarket.com/event/sea-lec-ata-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x4a8a9a9e4264b974ef9e3d52ab01d1b82a59bdd9de5256fa520ddf4768b22973",
+   "token_id": "91454226430503676268834934089551494697363524835841624416691715494199988713611",
+   "outcome_index": 0,
+   "ends": "2026-11-30T17:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.0,
+   "traders_entry": 0.52,
+   "avg_price": 0.53,
+   "shares": 13.846342136172746,
+   "cost": 7.59,
+   "fees": 0.25,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEAGAME-26NOV30LECATA-ATA",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.5355,
+    "kalshi": 0.5481,
+    "polymarket_us": 0.5574
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-11-30T02:11:01.612721+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Galatasaray SK win on 2026-11-30?",
+   "link": "https://polymarket.com/event/tur-bes-gal-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xce706365b2ceb52355f9bd1e9f417d83de193d03cc99e7e5f0a006b1b8745b3c",
+   "token_id": "8306840715973212932773060146270956390527375763479130124355948623045566173711",
+   "outcome_index": 1,
+   "ends": "2026-11-30T18:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.5,
+   "traders_entry": 0.7,
+   "avg_price": 0.71,
+   "shares": 10.463644357569509,
+   "cost": 7.59,
+   "fees": 0.16,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSUPERLIGGAME-26NOV30BESGAL-GAL",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7253
+   },
+   "intl_cost_per_share": 0.7203,
    "payout": null,
    "profit": null,
    "settled_at": null,
