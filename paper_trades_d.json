@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1056.053091629357,
+ "cash": 1082.3514563998901,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -881,7 +881,7 @@
   },
   {
    "placed_at": "2026-12-01T00:23:45.128662+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Panthers",
    "market": "Panthers vs. Buccaneers",
@@ -911,10 +911,11 @@
     "kalshi": 0.3967
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 26.3,
+   "profit": 16.29,
+   "settled_at": "2026-12-01T16:19:29.353831+00:00",
+   "topped_up_at": null,
+   "close": 0.375
   }
  ]
 }

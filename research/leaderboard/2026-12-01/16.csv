@@ -1,0 +1,17 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+dc37b44bc6ac,2026-12-01T16:22:15Z,status_change,0x4f53058cc6,0x4f53058cc60f2a4bcdfe5670b2da90196e1367d3,lsiflsliggjriek,84,119750.40358399996,572799.823216,scanned,,,0.0,0.1,0,0,0,0
+8d2dfa7f1a0b,2026-12-01T16:22:15Z,status_change,0x033eeb3efe,0x033eeb3efed4a42059faace467c5c3f6eb2e1bb9,whosay,141,66923.166716418,2227540.9739510003,scanned,,,0.0,1.7,0,10523.0119,1,0
+025a9c65b900,2026-12-01T16:22:15Z,status_change,0xa974826f82,0xa974826f82380f9bb3d5b9c722c50f82fb1aef79,tmoneeey,142,66842.09912755208,1091810.769854,scanned,,,0.002,0.1,0,82060.9038,7,0
+df74e4aa8971,2026-12-01T16:22:15Z,status_change,0xd202bf6d89,0xd202bf6d89dc6bab1b9f00ead175f75466348973,meoooow,151,61933.53263235994,1091167.120327,scanned,,,0.0,0.4,0,0,0,0
+a014e3b5ea33,2026-12-01T16:22:15Z,status_change,0x16bb9951a3,0x16bb9951a36fce71e2ef57890b786145e0ba8492,0x16bb9951a36fce71e2ef57890b786145e0ba8492,169,58018.74516799994,2082782.997762,scanned,off_board,,0.0,0.3,0,54735.377,1,0
+9b44c89e1798,2026-12-01T16:22:15Z,status_change,0xb26dfdf2cc,0xb26dfdf2cc201fd70bdcddedf0f7e3defdc4bcba,aboveasura,183,51841.654545575,167997.18038,scanned,,,0.065,,,23396.5509,1,0
+4e6b4fe8f249,2026-12-01T16:22:15Z,status_change,0x0a456e285d,0x0a456e285ddde702dcc188e55703a4345fd560a3,eoireo,192,50660.2276,239800.61121300003,scanned,,,0.0,,,0,0,0
+c690ae8eed8b,2026-12-01T16:22:15Z,status_change,0x292f242d62,0x292f242d62653d674ffbb5a0782f035069067fc2,jackpeter888,193,50385.270915000234,5213674.090433001,scanned,,,0.0,1.0,0,0,0,0
+fe527b5cf3f9,2026-12-01T16:22:15Z,status_change,0x218a948f85,0x218a948f85c07a9bd06c77bb3a712833b691ab1b,,,,,off_board,scanned,,,,,,,
+f267ed7968d6,2026-12-01T16:22:15Z,status_change,0x32b484581f,0x32b484581fc5606de9c1e43af4636b6be9bc8b21,,,,,off_board,scanned,,,,,,,
+1b27db71eea8,2026-12-01T16:22:15Z,status_change,0x49f268b2bf,0x49f268b2bf6a036aecc080958cf7b1af5759506a,,,,,off_board,scanned,,,,,,,
+c1a58dc8df44,2026-12-01T16:22:15Z,status_change,0x5c035da7d3,0x5c035da7d3df55a0458706830c542eda097a31bb,,,,,off_board,scanned,,,,,,,
+666553cbca31,2026-12-01T16:22:15Z,status_change,0x6db568e61e,0x6db568e61e5e3de7d87f831431b673f38ce2e279,,,,,off_board,scanned,,,,,,,
+3f1d6f443ce5,2026-12-01T16:22:15Z,status_change,0x9b89ef1f34,0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244,,,,,off_board,scanned,,,,,,,
+4e2514bd3439,2026-12-01T16:22:15Z,status_change,0xa927cdfebe,0xa927cdfebebe4ba309386f12201f4fb0bccb8d9f,,,,,off_board,scanned,,,,,,,
+2f3fdb6bae14,2026-12-01T16:22:15Z,status_change,0xabb20e32dc,0xabb20e32dc571cfccd5aa8c419ecabb8d252bf29,,,,,off_board,scanned,,,,,,,

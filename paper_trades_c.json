@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 894.303942149784,
+ "cash": 876.6964946608182,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -11593,7 +11593,7 @@
   },
   {
    "placed_at": "2026-11-30T11:35:23.343023+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Rockets",
    "market": "Lakers vs. Rockets",
@@ -11623,14 +11623,15 @@
     "polymarket_us": 0.7039
    },
    "intl_cost_per_share": 0.6909,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 29.06,
+   "profit": 8.85,
+   "settled_at": "2026-12-01T16:19:29.230093+00:00",
+   "topped_up_at": null,
+   "close": 0.645
   },
   {
    "placed_at": "2026-12-01T00:23:36.898086+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Buccaneers",
    "market": "Spread: Buccaneers (-4.5)",
@@ -11660,14 +11661,15 @@
     "kalshi": 0.4675
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -20.28,
+   "settled_at": "2026-12-01T16:19:29.238102+00:00",
+   "topped_up_at": null,
+   "close": 0.435
   },
   {
    "placed_at": "2026-12-01T00:23:37.959523+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Mavericks",
    "market": "Spread: Celtics (-1.5)",
@@ -11698,14 +11700,15 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -20.28,
+   "settled_at": "2026-12-01T16:19:29.238123+00:00",
+   "topped_up_at": null,
+   "close": 0.445
   },
   {
    "placed_at": "2026-12-01T00:23:39.410236+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Panthers vs. Buccaneers: O/U 42.5",
@@ -11735,14 +11738,15 @@
     "kalshi": 0.4774
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -20.28,
+   "settled_at": "2026-12-01T16:19:29.238129+00:00",
+   "topped_up_at": null,
+   "close": 0.455
   },
   {
    "placed_at": "2026-12-01T00:23:41.719415+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Kings",
    "market": "Spread: Pelicans (-1.5)",
@@ -11772,14 +11776,15 @@
     "kalshi": 0.4977
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -20.28,
+   "settled_at": "2026-12-01T16:19:29.238134+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-12-01T00:23:44.054820+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "FlyQuest",
    "market": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore Stage 2",
@@ -11809,6 +11814,155 @@
     "polymarket_us": 0.3335
    },
    "intl_cost_per_share": 0.3309,
+   "payout": 0.0,
+   "profit": -8.32,
+   "settled_at": "2026-12-01T16:19:29.251034+00:00",
+   "topped_up_at": null,
+   "close": 0.265
+  },
+  {
+   "placed_at": "2026-12-01T16:22:08.561402+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Pacers",
+   "market": "Spread: Cavaliers (-3.5)",
+   "link": "https://polymarket.com/event/nba-ind-cle-2026-12-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xd42f0c4f48b9e2949fa359411dd98dc58fc93e294ee17ebd2c08bfeb778f1b80",
+   "token_id": "6302959462156245382984702036366764367387906466690187359353058434069825845662",
+   "outcome_index": 1,
+   "ends": "2026-12-02T00:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 3.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 35.37487701258595,
+   "cost": 18.66,
+   "fees": 0.62,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC01INDCLE-CLE4",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5275,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-01T16:22:09.022770+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Knicks",
+   "market": "Spread: Knicks (-8.5)",
+   "link": "https://polymarket.com/event/nba-nyk-chi-2026-12-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x83ea8cb4e90f58c8e9b6f7853e72aea9c28e85b5a8c9857dbc24314a4b4063c4",
+   "token_id": "114162471333848618434931611492606079545473940207484299313247794338936446921007",
+   "outcome_index": 0,
+   "ends": "2026-12-02T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.1,
+   "traders_entry": 0.48,
+   "avg_price": 0.49,
+   "shares": 18.38449003237483,
+   "cost": 9.34,
+   "fees": 0.33,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC01NYKCHI-NYK9",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.5025,
+    "kalshi": 0.5079
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-01T16:22:09.252127+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Hawks",
+   "market": "Spread: Heat (-1.5)",
+   "link": "https://polymarket.com/event/nba-atl-mia-2026-12-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xe0f65682a66cad0559c785279ee8ce4496e2db0056deb57670778bdb6495a313",
+   "token_id": "22989693145388688400209738427811302274828708132754537009446740786039324780200",
+   "outcome_index": 1,
+   "ends": "2026-12-02T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.2,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 17.687438506292974,
+   "cost": 9.33,
+   "fees": 0.31,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC01ATLMIA-MIA2",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5275,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-01T16:22:09.475389+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Trail Blazers",
+   "market": "Spread: Trail Blazers (-3.5)",
+   "link": "https://polymarket.com/event/nba-min-por-2026-12-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x023853d05542193de99671027b1710b8a69ec43e4f74aea44585ad3e00746602",
+   "token_id": "80402504667178438572236149632066162182996766097600041164429843323386769157622",
+   "outcome_index": 0,
+   "ends": "2026-12-02T04:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.1,
+   "traders_entry": 0.47,
+   "avg_price": 0.48,
+   "shares": 18.754824392126594,
+   "cost": 9.33,
+   "fees": 0.33,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC01MINPOR-POR4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4976,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
