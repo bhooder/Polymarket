@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 938.6110670094382,
+ "cash": 929.1375335784963,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -1969,6 +1969,44 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null,
+   "close": 0.365
+  },
+  {
+   "placed_at": "2026-12-01T00:24:04.800725+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Rockets",
+   "market": "Lakers vs. Rockets",
+   "link": "https://polymarket.com/event/nba-lal-hou-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x49feeb600a9d3896d9b6aa3b35d61475e2aec5241cc31ba09e5c88db0166fee0",
+   "token_id": "51666024630319955134405655802069692005461249812072641143551569369857161214636",
+   "outcome_index": 1,
+   "ends": "2026-12-01T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 50.0,
+   "traders_entry": 0.68,
+   "avg_price": 0.65,
+   "shares": 14.220820662987576,
+   "cost": 9.47,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26NOV30LALHOU-HOU",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6662,
+    "polymarket_us": 0.675
+   },
+   "intl_cost_per_share": 0.6614,
    "payout": null,
    "profit": null,
    "settled_at": null,

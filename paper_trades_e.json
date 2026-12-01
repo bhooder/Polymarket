@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1051.5237905229064,
+ "cash": 1041.6537905229065,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -652,6 +652,43 @@
    "settled_at": "2026-11-27T22:28:22.255201+00:00",
    "topped_up_at": null,
    "close": 0.665
+  },
+  {
+   "placed_at": "2026-12-01T00:23:46.477564+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Panthers",
+   "market": "Panthers vs. Buccaneers",
+   "link": "https://polymarket.com/event/nfl-car-tb-2026-12-01",
+   "market_type": "moneyline",
+   "size_multiplier": 0.939,
+   "condition_id": "0xe5b053ad780524af3cb1789a70e5269db7cd9ecbe1f25b4d4f02bce3ed896bbc",
+   "token_id": "85340161720019873838486164968554865535415648825540419709314361747889257815275",
+   "outcome_index": 0,
+   "ends": "2026-12-01T01:15:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 62.7,
+   "traders_entry": 0.37,
+   "avg_price": 0.3759,
+   "shares": 25.93055547304322,
+   "cost": 9.87,
+   "fees": 0.1217,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "7aea62144d006c2b9464c6ee1da42f00",
+    "fee_rate": 0.02,
+    "event_id": 1700008836
+   },
+   "quotes": {
+    "prophetx": 0.3806,
+    "kalshi": 0.3969
+   },
+   "intl_cost_per_share": 0.3918,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }

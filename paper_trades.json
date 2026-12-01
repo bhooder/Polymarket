@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1163.6031593239413,
+ "cash": 1160.9409765715318,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -6837,7 +6837,7 @@
   },
   {
    "placed_at": "2026-11-30T11:35:19.634094+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will RCD Espanyol de Barcelona win on 2026-11-30?",
@@ -6867,10 +6867,11 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 21.28,
+   "profit": 9.42,
+   "settled_at": "2026-12-01T00:19:29.032083+00:00",
+   "topped_up_at": null,
+   "close": 0.535
   },
   {
    "placed_at": "2026-11-30T11:35:20.067670+00:00",
@@ -6903,6 +6904,44 @@
     "kalshi": 0.4373
    },
    "intl_cost_per_share": 0.4322,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-01T00:23:24.474329+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Rockets",
+   "market": "Lakers vs. Rockets",
+   "link": "https://polymarket.com/event/nba-lal-hou-2026-11-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x49feeb600a9d3896d9b6aa3b35d61475e2aec5241cc31ba09e5c88db0166fee0",
+   "token_id": "51666024630319955134405655802069692005461249812072641143551569369857161214636",
+   "outcome_index": 1,
+   "ends": "2026-12-01T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 50.0,
+   "traders_entry": 0.68,
+   "avg_price": 0.6479,
+   "shares": 36.69247187595014,
+   "cost": 23.94,
+   "fees": 0.1674,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "3e5024ffc6f68877585803f439b58186",
+    "fee_rate": 0.02,
+    "event_id": 1704783182
+   },
+   "quotes": {
+    "prophetx": 0.6524,
+    "kalshi": 0.6661,
+    "polymarket_us": 0.675
+   },
+   "intl_cost_per_share": 0.6614,
    "payout": null,
    "profit": null,
    "settled_at": null,
