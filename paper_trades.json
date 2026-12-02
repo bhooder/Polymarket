@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1224.769807507731,
+ "cash": 1200.269807507731,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -6948,6 +6948,43 @@
    "settled_at": "2026-12-01T16:19:28.792643+00:00",
    "topped_up_at": null,
    "close": 0.645
+  },
+  {
+   "placed_at": "2026-12-02T14:03:36.230095+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Chelsea FC win on 2026-12-02?",
+   "link": "https://polymarket.com/event/epl-che-cry-2026-12-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d",
+   "token_id": "14901197053991954497360859654010932947890144810420174960901734230318444973934",
+   "outcome_index": 1,
+   "ends": "2026-12-02T19:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 23.4,
+   "traders_entry": 0.39,
+   "avg_price": 0.4,
+   "shares": 60.52371541501976,
+   "cost": 24.5,
+   "fees": 0.2905,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "6e0a8dce675143c003c5c9c2c1074efb",
+    "fee_rate": 0.02,
+    "event_id": 90114193
+   },
+   "quotes": {
+    "prophetx": 0.4048,
+    "kalshi": 0.4271
+   },
+   "intl_cost_per_share": 0.4221,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }
