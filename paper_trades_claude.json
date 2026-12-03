@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 573.8407619801768,
+ "cash": 618.1268121151544,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -13351,7 +13351,7 @@
   },
   {
    "placed_at": "2026-12-02T14:03:54.756439+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Real Madrid CF win on 2026-12-02?",
@@ -13381,14 +13381,15 @@
     "kalshi": 0.325
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -12.33,
+   "settled_at": "2026-12-03T16:27:38.451171+00:00",
+   "topped_up_at": null,
+   "close": 0.295
   },
   {
    "placed_at": "2026-12-02T14:03:55.268510+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "76ers",
    "market": "Spread: Nuggets (-6.5)",
@@ -13418,14 +13419,15 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 29.26,
+   "profit": 14.4,
+   "settled_at": "2026-12-03T16:27:38.466243+00:00",
+   "topped_up_at": null,
+   "close": 0.435
   },
   {
    "placed_at": "2026-12-02T14:03:55.942219+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hull City AFC vs. Nottingham Forest FC: O/U 5.5",
@@ -13454,14 +13456,15 @@
     "polymarket_us": 0.9642
    },
    "intl_cost_per_share": 0.9619,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 7.71,
+   "profit": 0.28,
+   "settled_at": "2026-12-03T16:27:38.559012+00:00",
+   "topped_up_at": null,
+   "close": 0.955
   },
   {
    "placed_at": "2026-12-02T14:03:56.817347+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will FC Barcelona win on 2026-12-02?",
@@ -13490,14 +13493,15 @@
     "kalshi": 0.3251
    },
    "intl_cost_per_share": 0.3207,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.02,
+   "settled_at": "2026-12-03T16:27:38.586768+00:00",
+   "topped_up_at": null,
+   "close": 0.325
   },
   {
    "placed_at": "2026-12-02T14:03:58.487324+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Greet Minnen",
    "market": "Angers: Sonay Kartal vs Greet Minnen",
@@ -13526,14 +13530,15 @@
     "kalshi": 0.3049
    },
    "intl_cost_per_share": 0.3003,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -5.74,
+   "settled_at": "2026-12-03T16:27:38.630378+00:00",
+   "topped_up_at": null,
+   "close": 0.295
   },
   {
    "placed_at": "2026-12-02T14:03:59.355365+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Heart of Midlothian FC win on 2026-12-02?",
@@ -13562,14 +13567,15 @@
     "kalshi": 0.3762
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.74,
+   "settled_at": "2026-12-03T16:27:38.645485+00:00",
+   "topped_up_at": null,
+   "close": 0.335
   },
   {
    "placed_at": "2026-12-02T14:03:59.964390+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Newcastle United FC vs. Manchester United FC: O/U 3.5",
@@ -13599,14 +13605,15 @@
     "kalshi": 0.417
    },
    "intl_cost_per_share": 0.412,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.35,
+   "settled_at": "2026-12-03T16:27:38.645512+00:00",
+   "topped_up_at": null,
+   "close": 0.405
   },
   {
    "placed_at": "2026-12-02T14:04:01.031899+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Santos FC win on 2026-12-02?",
@@ -13636,14 +13643,15 @@
     "polymarket_us": 0.5832
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 12.74,
+   "profit": 5.31,
+   "settled_at": "2026-12-03T16:27:38.709322+00:00",
+   "topped_up_at": null,
+   "close": 0.575
   },
   {
    "placed_at": "2026-12-02T14:04:04.169036+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "New England Revolution vs. Philadelphia Union: O/U 2.5",
@@ -13673,14 +13681,15 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 13.4,
+   "profit": 5.97,
+   "settled_at": "2026-12-03T16:27:38.709348+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-12-02T14:04:07.513531+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Pistons",
    "market": "Grizzlies vs. Pistons",
@@ -13710,6 +13719,156 @@
     "polymarket_us": 0.7231
    },
    "intl_cost_per_share": 0.7105,
+   "payout": 10.53,
+   "profit": 3.11,
+   "settled_at": "2026-12-03T16:27:38.741179+00:00",
+   "topped_up_at": null,
+   "close": 0.605
+  },
+  {
+   "placed_at": "2026-12-03T16:31:42.707911+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Tottenham Hotspur FC win on 2026-12-03?",
+   "link": "https://polymarket.com/event/epl-tot-ful-2026-12-03",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e",
+   "token_id": "15182260216271709937929616550127989764339828538179184242942168735492562653098",
+   "outcome_index": 1,
+   "ends": "2026-12-03T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.4545,
+   "shares": 15.973741007194244,
+   "cost": 7.34,
+   "fees": 0.0792,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "38cd6e8bfe60f1a861dcd207769d5d49",
+    "fee_rate": 0.02,
+    "event_id": 90114194
+   },
+   "quotes": {
+    "prophetx": 0.4595,
+    "kalshi": 0.4776,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-03T16:31:43.943881+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Wizards vs. Heat: O/U 231.5",
+   "link": "https://polymarket.com/event/nba-was-mia-2026-12-03",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0xa6dd9ba5269bdac5eebc0f4c2e736da467802b2e9b9d5f10bbf749e3da5ab29e",
+   "token_id": "54806161636410073439321265412242541310449632771483420159491516995037246326007",
+   "outcome_index": 1,
+   "ends": "2026-12-04T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.52,
+   "shares": 13.637919742795903,
+   "cost": 7.33,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC03WASMIA-232",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5376,
+    "polymarket_us": 0.5574
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-03T16:31:44.433544+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Capitals vs. Oilers: O/U 3.5",
+   "link": "https://polymarket.com/event/nhl-wsh-edm-2026-12-03",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x42850bf28aae2031b18acf08bacf31c02b43aea5dc1c84cb4cfb558a7ccef80f",
+   "token_id": "58021392818133468080614677895102157065776594315870989129953510579155333440317",
+   "outcome_index": 0,
+   "ends": "2026-12-04T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.9,
+   "avg_price": 0.91,
+   "shares": 8.00451660036277,
+   "cost": 7.33,
+   "fees": 0.05,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLTOTAL-26DEC03WSHEDM-4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.9146,
+    "kalshi": 0.9162
+   },
+   "intl_cost_per_share": 0.9141,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-03T16:31:45.248767+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Devils",
+   "market": "Spread: Senators (-1.5)",
+   "link": "https://polymarket.com/event/nhl-nj-ott-2026-12-03",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x1e86f296a247a4ad9a6449b92dcd7e14bd2bce4adbe6fdf535b8ed40369b3323",
+   "token_id": "113085238342171932043966433218691479534620044415387515240399063248699774319159",
+   "outcome_index": 1,
+   "ends": "2026-12-04T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.66,
+   "avg_price": 0.66,
+   "shares": 10.847881037371172,
+   "cost": 7.34,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLSPREAD-26DEC03NJOTT-OTT2",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6766,
+    "polymarket_us": 0.6847
+   },
+   "intl_cost_per_share": 0.6811,
    "payout": null,
    "profit": null,
    "settled_at": null,

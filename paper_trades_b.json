@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 619.5827023281042,
+ "cash": 720.017583100154,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -23513,7 +23513,7 @@
   },
   {
    "placed_at": "2026-12-02T14:03:36.988854+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "76ers",
    "market": "Spread: Nuggets (-6.5)",
@@ -23543,14 +23543,15 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 29.75,
+   "profit": 14.64,
+   "settled_at": "2026-12-03T16:27:37.523760+00:00",
+   "topped_up_at": null,
+   "close": 0.435
   },
   {
    "placed_at": "2026-12-02T14:03:37.742247+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Chelsea FC win on 2026-12-02?",
@@ -23580,14 +23581,15 @@
     "kalshi": 0.427
    },
    "intl_cost_per_share": 0.4221,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -15.11,
+   "settled_at": "2026-12-03T16:27:37.523796+00:00",
+   "topped_up_at": null,
+   "close": 0.415
   },
   {
    "placed_at": "2026-12-02T14:03:38.861804+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Real Madrid CF win on 2026-12-02?",
@@ -23617,14 +23619,15 @@
     "kalshi": 0.3252
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -12.4,
+   "settled_at": "2026-12-03T16:27:37.523806+00:00",
+   "topped_up_at": null,
+   "close": 0.295
   },
   {
    "placed_at": "2026-12-02T14:03:39.705630+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Club Atl\u00e9tico de Madrid win on 2026-12-02?",
@@ -23653,14 +23656,15 @@
     "kalshi": 0.8686
    },
    "intl_cost_per_share": 0.8757,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 17.39,
+   "profit": 2.29,
+   "settled_at": "2026-12-03T16:27:37.550793+00:00",
+   "topped_up_at": null,
+   "close": 0.845
   },
   {
    "placed_at": "2026-12-02T14:03:40.662219+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Over",
    "market": "San Jose Earthquakes vs. Houston Dynamo: O/U 2.5",
@@ -23690,14 +23694,15 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 30.8,
+   "profit": 15.69,
+   "settled_at": "2026-12-03T16:27:37.550822+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-12-02T14:03:41.260632+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Magic",
    "market": "Magic vs. Mavericks",
@@ -23727,14 +23732,15 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 30.35,
+   "profit": 15.24,
+   "settled_at": "2026-12-03T16:27:37.579928+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-12-02T14:03:41.954561+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Newcastle United FC win on 2026-12-02?",
@@ -23764,10 +23770,11 @@
     "kalshi": 0.6274
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.56,
+   "settled_at": "2026-12-03T16:27:37.579951+00:00",
+   "topped_up_at": null,
+   "close": 0.595
   },
   {
    "placed_at": "2026-12-02T14:03:44.315570+00:00",
@@ -23803,11 +23810,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.33
   },
   {
    "placed_at": "2026-12-02T14:03:44.867462+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Nuggets vs. 76ers: O/U 226.5",
@@ -23837,14 +23845,15 @@
     "kalshi": 0.4978
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.2,
+   "profit": 7.64,
+   "settled_at": "2026-12-03T16:27:37.739265+00:00",
+   "topped_up_at": null,
+   "close": 0.445
   },
   {
    "placed_at": "2026-12-02T14:03:45.743413+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Heart of Midlothian FC win on 2026-12-02?",
@@ -23873,6 +23882,116 @@
     "kalshi": 0.3766
    },
    "intl_cost_per_share": 0.3715,
+   "payout": 0.0,
+   "profit": -6.79,
+   "settled_at": "2026-12-03T16:27:37.770144+00:00",
+   "topped_up_at": null,
+   "close": 0.335
+  },
+  {
+   "placed_at": "2026-12-03T16:31:38.634698+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Jazz vs. Trail Blazers: O/U 225.5",
+   "link": "https://polymarket.com/event/nba-uta-por-2026-12-03",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x2fdcc5ebdc3540b393158135dd13afe8ece2cb8863aee8dde0fbca767ecf902d",
+   "token_id": "76230211961658453326067553140011374811741275418426005697922925310055781981303",
+   "outcome_index": 1,
+   "ends": "2026-12-04T03:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 10.4,
+   "traders_entry": 0.52,
+   "avg_price": 0.51,
+   "shares": 14.307269544120905,
+   "cost": 7.69,
+   "fees": 0.3933,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nba-uta-por-2026-12-03-225pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-03T16:31:39.180348+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Tottenham Hotspur FC vs. Fulham FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-tot-ful-2026-12-03-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x3a2eed3f8cffa6cdb7b5605086320696bba78de687c9696c1410567c8fc116d1",
+   "token_id": "114573751588974094692368426916025253887758772409002258282864367897016520227283",
+   "outcome_index": 0,
+   "ends": "2026-12-03T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 5.9,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 14.84057971014493,
+   "cost": 7.68,
+   "fees": 0.26,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLTOTAL-26DEC03TOTFUL-3",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5175,
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-03T16:31:39.882005+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Princeton Tigers vs. Vermont Catamounts: O/U 137.5",
+   "link": "https://polymarket.com/event/cbb-prnce-verm-2026-12-03",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x92fc1cc7a6af39bcf1db8be9abae439feb91040f3cd1b641c08ed3c53bbbeb37",
+   "token_id": "14085060472455424060408454353268898742137292978645069106393958606089597415539",
+   "outcome_index": 1,
+   "ends": "2026-12-03T23:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.5,
+   "traders_entry": 0.49,
+   "avg_price": 0.4986,
+   "shares": 14.616155450236969,
+   "cost": 7.69,
+   "fees": 0.4019,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-prnce-verm-2026-12-03-137pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5261
+   },
+   "intl_cost_per_share": 0.5025,
    "payout": null,
    "profit": null,
    "settled_at": null,

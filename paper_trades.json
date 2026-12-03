@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1200.269807507731,
+ "cash": 1188.269807507731,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -6951,7 +6951,7 @@
   },
   {
    "placed_at": "2026-12-02T14:03:36.230095+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Chelsea FC win on 2026-12-02?",
@@ -6981,6 +6981,44 @@
     "kalshi": 0.4271
    },
    "intl_cost_per_share": 0.4221,
+   "payout": 0.0,
+   "profit": -24.5,
+   "settled_at": "2026-12-03T16:27:37.200846+00:00",
+   "topped_up_at": null,
+   "close": 0.415
+  },
+  {
+   "placed_at": "2026-12-03T16:31:37.666548+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Trail Blazers",
+   "market": "Spread: Trail Blazers (-10.5)",
+   "link": "https://polymarket.com/event/nba-uta-por-2026-12-03",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x5bd1443996c66b858ace4cd1dab8af8ff89919396dfb61ed0b93f46e530a51eb",
+   "token_id": "3247606767850426987983203631249322336681035233777383065666924755354577682333",
+   "outcome_index": 0,
+   "ends": "2026-12-04T03:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 20.3,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 22.748815165876778,
+   "cost": 12.0,
+   "fees": 0.6256,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nba-uta-por-2026-12-03-pos-10pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5275,
+    "kalshi": 0.5276
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,
