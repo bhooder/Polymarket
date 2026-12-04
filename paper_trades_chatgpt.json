@@ -2015,7 +2015,7 @@
   },
   {
    "placed_at": "2026-12-03T16:31:46.244730+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Jazz vs. Trail Blazers: O/U 225.5",
@@ -2044,10 +2044,11 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.43,
+   "settled_at": "2026-12-04T09:02:30.629209+00:00",
+   "topped_up_at": null,
+   "close": 0.455
   }
  ]
 }

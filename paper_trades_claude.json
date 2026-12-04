@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 618.1268121151544,
+ "cash": 639.4314807333548,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -13727,7 +13727,7 @@
   },
   {
    "placed_at": "2026-12-03T16:31:42.707911+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Tottenham Hotspur FC win on 2026-12-03?",
@@ -13758,14 +13758,15 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.97,
+   "profit": 8.63,
+   "settled_at": "2026-12-04T08:59:19.365068+00:00",
+   "topped_up_at": null,
+   "close": 0.495
   },
   {
    "placed_at": "2026-12-03T16:31:43.943881+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Wizards vs. Heat: O/U 231.5",
@@ -13795,14 +13796,15 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.33,
+   "settled_at": "2026-12-04T08:59:19.396973+00:00",
+   "topped_up_at": null,
+   "close": 0.515
   },
   {
    "placed_at": "2026-12-03T16:31:44.433544+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Capitals vs. Oilers: O/U 3.5",
@@ -13832,14 +13834,15 @@
     "kalshi": 0.9162
    },
    "intl_cost_per_share": 0.9141,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 8.0,
+   "profit": 0.67,
+   "settled_at": "2026-12-04T08:59:19.430050+00:00",
+   "topped_up_at": null,
+   "close": 0.895
   },
   {
    "placed_at": "2026-12-03T16:31:45.248767+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Devils",
    "market": "Spread: Senators (-1.5)",
@@ -13869,6 +13872,81 @@
     "polymarket_us": 0.6847
    },
    "intl_cost_per_share": 0.6811,
+   "payout": 10.85,
+   "profit": 3.51,
+   "settled_at": "2026-12-04T08:59:19.461386+00:00",
+   "topped_up_at": null,
+   "close": 0.655
+  },
+  {
+   "placed_at": "2026-12-04T09:02:29.459116+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AS Roma win on 2026-12-04?",
+   "link": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
+   "token_id": "6797090688303711967885336284682629263616373825992142525965029415544980987825",
+   "outcome_index": 1,
+   "ends": "2026-12-04T19:45:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.4695,
+   "shares": 15.575439468549659,
+   "cost": 7.39,
+   "fees": 0.0776,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "f51cbe5bc69fbb2d5f036713bc6febf4",
+    "fee_rate": 0.02,
+    "event_id": 90111245
+   },
+   "quotes": {
+    "prophetx": 0.4745,
+    "kalshi": 0.4878,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-04T09:02:30.412224+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will Sheffield United FC win on 2026-12-04?",
+   "link": "https://polymarket.com/event/elc-she-whu-2026-12-04",
+   "market_type": "moneyline",
+   "size_multiplier": 0.831,
+   "condition_id": "0x3d13fac41881db3de532f21057378a97edb897b4e35e5fbee088dc436db3de64",
+   "token_id": "20791065853851600992707230277265319070816199593906375843620210163489762709600",
+   "outcome_index": 0,
+   "ends": "2026-12-04T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.31,
+   "avg_price": 0.32,
+   "shares": 18.285843833524247,
+   "cost": 6.13,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-SHU",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3353
+   },
+   "intl_cost_per_share": 0.3309,
    "payout": null,
    "profit": null,
    "settled_at": null,

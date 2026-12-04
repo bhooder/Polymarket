@@ -12312,7 +12312,7 @@
   },
   {
    "placed_at": "2026-12-03T16:31:40.907574+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Tottenham Hotspur FC vs. Fulham FC: O/U 2.5",
@@ -12342,14 +12342,15 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.54,
+   "settled_at": "2026-12-04T08:59:19.084756+00:00",
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-12-03T16:31:41.206115+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Princeton Tigers vs. Vermont Catamounts: O/U 137.5",
@@ -12378,10 +12379,11 @@
     "polymarket_us": 0.5264
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.54,
+   "settled_at": "2026-12-04T08:59:19.142737+00:00",
+   "topped_up_at": null,
+   "close": 0.475
   }
  ]
 }
