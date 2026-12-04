@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 933.9283542414839,
+ "cash": 924.5942425419172,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2049,6 +2049,43 @@
    "settled_at": "2026-12-04T09:02:30.629209+00:00",
    "topped_up_at": null,
    "close": 0.455
+  },
+  {
+   "placed_at": "2026-12-04T17:55:17.442877+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AS Roma win on 2026-12-04?",
+   "link": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
+   "token_id": "6797090688303711967885336284682629263616373825992142525965029415544980987825",
+   "outcome_index": 1,
+   "ends": "2026-12-04T19:45:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 10.4,
+   "traders_entry": 0.46,
+   "avg_price": 0.45,
+   "shares": 19.964692665703744,
+   "cost": 9.33,
+   "fees": 0.35,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEAGAME-26DEC04BFCROM-ROM",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4675,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }
