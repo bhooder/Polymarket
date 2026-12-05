@@ -2090,7 +2090,7 @@
   },
   {
    "placed_at": "2026-12-05T08:29:57.357478+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Miami (FL)",
    "market": "Wake Forest vs. Miami (FL)",
@@ -2119,9 +2119,9 @@
     "kalshi": 0.5971
    },
    "intl_cost_per_share": 0.5922,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.44,
+   "settled_at": "2026-12-05T23:30:28.049398+00:00",
    "topped_up_at": null,
    "close": 0.605
   },

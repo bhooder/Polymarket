@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 883.3450024635723,
+ "cash": 866.260662336564,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12461,7 +12461,7 @@
   },
   {
    "placed_at": "2026-12-05T08:29:50.618417+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Wake Forest",
    "market": "Spread: Miami (FL) (-2.5)",
@@ -12491,15 +12491,15 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.07,
+   "profit": 10.49,
+   "settled_at": "2026-12-05T23:25:50.497651+00:00",
    "topped_up_at": null,
    "close": 0.445
   },
   {
    "placed_at": "2026-12-05T17:30:14.003368+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will NEC win on 2026-12-05?",
@@ -12528,10 +12528,11 @@
     "polymarket_us": 0.597
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.59,
+   "settled_at": "2026-12-05T23:25:50.565220+00:00",
+   "topped_up_at": null,
+   "close": 0.595
   },
   {
    "placed_at": "2026-12-05T17:30:14.315174+00:00",
@@ -12573,7 +12574,7 @@
   },
   {
    "placed_at": "2026-12-05T17:30:14.572987+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will CD Santa Clara win on 2026-12-05?",
@@ -12602,6 +12603,155 @@
     "kalshi": 0.8975
    },
    "intl_cost_per_share": 0.8949,
+   "payout": 10.68,
+   "profit": 1.09,
+   "settled_at": "2026-12-05T23:25:50.597606+00:00",
+   "topped_up_at": null,
+   "close": 0.885
+  },
+  {
+   "placed_at": "2026-12-05T23:30:22.789457+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Avalanche",
+   "market": "Avalanche vs. Rangers",
+   "link": "https://polymarket.com/event/nhl-col-nyr-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xdcb74ab8a1597b5eb3bd39e22c43aa8999738a9e69bdcc3563f488d91a16dc9f",
+   "token_id": "32895678622160255660176197205682797934860421265454448211059662860545314138043",
+   "outcome_index": 0,
+   "ends": "2026-12-06T00:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 4.3,
+   "traders_entry": 0.58,
+   "avg_price": 0.59,
+   "shares": 15.585241214448702,
+   "cost": 9.61,
+   "fees": 0.4147,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nhl-col-nyr-2026-12-05",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.6166,
+    "kalshi": 0.6173
+   },
+   "intl_cost_per_share": 0.6021,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T23:30:23.811118+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will New England Revolution win on 2026-12-05?",
+   "link": "https://polymarket.com/event/mls-ner-clb-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02b3a751eff7d5bca7990434b655f0acd6000300000000000000000000000000",
+   "token_id": "1222046122429048712304173204220630717938219639463243985241024352458834444289",
+   "outcome_index": 1,
+   "ends": "2026-12-06T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 2.4,
+   "traders_entry": 0.62,
+   "avg_price": 0.6296,
+   "shares": 15.150713667820067,
+   "cost": 9.61,
+   "fees": 0.0707,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "49a3bdac07b6d01fa328d4a954b49d8e",
+    "fee_rate": 0.02,
+    "event_id": 90124320
+   },
+   "quotes": {
+    "prophetx": 0.6343,
+    "polymarket_us": 0.6556
+   },
+   "intl_cost_per_share": 0.6318,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T23:30:24.244853+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Grizzlies",
+   "market": "Grizzlies vs. Trail Blazers",
+   "link": "https://polymarket.com/event/nba-mem-por-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 0.979,
+   "condition_id": "0xf775fc1971ac41ce9cdf4133ca8ecb06b9e93729432057b3874741389aa0fda0",
+   "token_id": "105357367018688163534064993601026067469903232743861309726869258154901471096506",
+   "outcome_index": 0,
+   "ends": "2026-12-06T03:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 2.3,
+   "traders_entry": 0.39,
+   "avg_price": 0.4,
+   "shares": 22.068480300187616,
+   "cost": 9.41,
+   "fees": 0.5826,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nba-mem-por-2026-12-05",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4264,
+    "kalshi": 0.4273
+   },
+   "intl_cost_per_share": 0.412,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T23:30:24.599925+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Avalanche vs. Rangers: O/U 6.5",
+   "link": "https://polymarket.com/event/nhl-col-nyr-2026-12-05",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x4340ba878d16491031af7110374c0a908f77211b8d52a7bc9550047ef8dd734c",
+   "token_id": "66727568890472539561330183679986049720562355391449334207036521934023251405764",
+   "outcome_index": 1,
+   "ends": "2026-12-06T00:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 0.8,
+   "traders_entry": 0.54,
+   "avg_price": 0.55,
+   "shares": 33.84303529722821,
+   "cost": 19.2,
+   "fees": 0.59,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLTOTAL-26DEC05COLNYR-7",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5674,
+    "polymarket_us": 0.5871
+   },
+   "intl_cost_per_share": 0.5624,
    "payout": null,
    "profit": null,
    "settled_at": null,

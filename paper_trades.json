@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1139.4698304513247,
+ "cash": 1158.7143181296644,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7066,7 +7066,7 @@
   },
   {
    "placed_at": "2026-12-04T09:02:27.388372+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Ian Machado Garry",
    "market": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
@@ -7095,9 +7095,9 @@
     "kalshi": 0.6171
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 19.24,
+   "profit": 7.36,
+   "settled_at": "2026-12-05T23:25:49.374681+00:00",
    "topped_up_at": null,
    "close": 0.565
   },
@@ -7177,7 +7177,7 @@
   },
   {
    "placed_at": "2026-12-05T00:36:38.403512+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Gabriel Santos",
    "market": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
@@ -7207,15 +7207,15 @@
     "kalshi": 0.4875
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -23.91,
+   "settled_at": "2026-12-05T23:25:49.423363+00:00",
    "topped_up_at": null,
    "close": 0.475
   },
   {
    "placed_at": "2026-12-05T08:29:48.426715+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Miami (FL)",
    "market": "Wake Forest vs. Miami (FL)",
@@ -7244,9 +7244,9 @@
     "kalshi": 0.5972
    },
    "intl_cost_per_share": 0.5922,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -23.98,
+   "settled_at": "2026-12-05T23:25:49.470004+00:00",
    "topped_up_at": null,
    "close": 0.605
   }
