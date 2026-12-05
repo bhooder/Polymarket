@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 889.2436700501335,
+ "cash": 921.6888707507062,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12424,7 +12424,7 @@
   },
   {
    "placed_at": "2026-12-05T00:36:40.523469+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "North Dakota State",
    "market": "Spread: New Mexico (-6.5)",
@@ -12453,6 +12453,44 @@
     "polymarket_us": 0.4264
    },
    "intl_cost_per_share": 0.412,
+   "payout": 42.03,
+   "profit": 24.11,
+   "settled_at": "2026-12-05T08:27:28.449331+00:00",
+   "topped_up_at": null,
+   "close": 0.39
+  },
+  {
+   "placed_at": "2026-12-05T08:29:50.618417+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Wake Forest",
+   "market": "Spread: Miami (FL) (-2.5)",
+   "link": "https://polymarket.com/event/cfb-wake-mia-2026-12-05",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x966ce1d62127095a4594487d6caf15a1581c4d714d8174d7db4f8906853cf55c",
+   "token_id": "70162886445139745279190891972574050965459099615159528767102626845226545115356",
+   "outcome_index": 1,
+   "ends": "2026-12-05T17:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.3,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 20.067534165081653,
+   "cost": 9.58,
+   "fees": 0.35,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4774,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,

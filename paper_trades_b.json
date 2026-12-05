@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 692.4105571780132,
+ "cash": 717.0101126652396,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -24078,7 +24078,7 @@
   },
   {
    "placed_at": "2026-12-04T17:55:11.858437+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Texas Tech",
    "market": "Spread: Utah (-2.5)",
@@ -24107,14 +24107,15 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 13.88,
+   "profit": 6.42,
+   "settled_at": "2026-12-05T08:27:28.252359+00:00",
+   "topped_up_at": null,
+   "close": 0.545
   },
   {
    "placed_at": "2026-12-05T00:36:39.140750+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "North Dakota State",
    "market": "Spread: New Mexico (-6.5)",
@@ -24143,14 +24144,15 @@
     "polymarket_us": 0.4264
    },
    "intl_cost_per_share": 0.412,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 33.94,
+   "profit": 19.47,
+   "settled_at": "2026-12-05T08:27:28.277071+00:00",
+   "topped_up_at": null,
+   "close": 0.39
   },
   {
    "placed_at": "2026-12-05T00:36:39.904088+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Kraken",
    "market": "Kraken vs. Ducks",
@@ -24181,6 +24183,117 @@
     "polymarket_us": 0.375
    },
    "intl_cost_per_share": 0.3512,
+   "payout": 0.0,
+   "profit": -6.48,
+   "settled_at": "2026-12-05T08:27:28.277120+00:00",
+   "topped_up_at": null,
+   "close": 0.335
+  },
+  {
+   "placed_at": "2026-12-05T08:29:49.065769+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Miami (FL)",
+   "market": "Wake Forest vs. Miami (FL)",
+   "link": "https://polymarket.com/event/cfb-wake-mia-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x2082a0e48c2028cf29b51e24e427b178780fe82b71cbacbdbd893ec93b6a60f0",
+   "token_id": "11675313163332615865032285999788562637848575344311065933757602191521825976494",
+   "outcome_index": 1,
+   "ends": "2026-12-05T17:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 28.1,
+   "traders_entry": 0.58,
+   "avg_price": 0.58,
+   "shares": 12.946945994653731,
+   "cost": 7.74,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5978
+   },
+   "intl_cost_per_share": 0.5922,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T08:29:50.086227+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Al Riyadh Saudi Club win on 2026-12-05?",
+   "link": "https://polymarket.com/event/spl-riy-haz-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x21df5e98d1c7eec63cc77937e91439da8709d847882b25566e6a7d8300bf7b2b",
+   "token_id": "15824251106787566783191307740895354370668186495276006189681359697387863785840",
+   "outcome_index": 1,
+   "ends": "2026-12-05T14:40:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.1,
+   "traders_entry": 0.57,
+   "avg_price": 0.58,
+   "shares": 12.946945994653731,
+   "cost": 7.74,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSAUDIPLGAME-26DEC05RIYHAZ-RIY",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5978,
+    "polymarket_us": 0.6068
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T08:29:50.379675+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "49ers",
+   "market": "49ers vs. Giants",
+   "link": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x9af6f5fe109b62382866f6c9d8b05e24d7da6d3a189e1eef79218fe0f0793e0b",
+   "token_id": "50514095924159794241857677416980342738121273066626698526200082212098918141414",
+   "outcome_index": 0,
+   "ends": "2026-12-06T18:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.5,
+   "traders_entry": 0.72,
+   "avg_price": 0.73,
+   "shares": 10.392620567170884,
+   "cost": 7.74,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLGAME-26DEC06SFNYG-SF",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7444,
+    "polymarket_us": 0.7469
+   },
+   "intl_cost_per_share": 0.7301,
    "payout": null,
    "profit": null,
    "settled_at": null,
