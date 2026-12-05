@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 527.473016137408,
+ "cash": 545.7152930768009,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -13956,7 +13956,7 @@
   },
   {
    "placed_at": "2026-12-04T17:55:13.166954+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Como 1907 win on 2026-12-05?",
@@ -13986,13 +13986,14 @@
     "polymarket_us": 0.3543
    },
    "intl_cost_per_share": 0.3411,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 36.44,
+   "profit": 23.83,
+   "settled_at": "2026-12-05T17:27:00.301353+00:00",
    "topped_up_at": "2026-12-05T08:29:50.909657+00:00",
    "top_up_bettors": 2,
    "top_up_avg_bankroll_pct": 0.0,
-   "top_up_size_multiplier": 0.85
+   "top_up_size_multiplier": 0.85,
+   "close": 0.325
   },
   {
    "placed_at": "2026-12-04T17:55:13.420853+00:00",
@@ -14029,7 +14030,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.515
   },
   {
    "placed_at": "2026-12-04T17:55:13.626352+00:00",
@@ -14178,7 +14180,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.595
   },
   {
    "placed_at": "2026-12-05T00:36:41.977958+00:00",
@@ -14214,11 +14217,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.475
   },
   {
    "placed_at": "2026-12-05T00:36:42.669119+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will AFC Bournemouth win on 2026-12-05?",
@@ -14247,10 +14251,11 @@
     "kalshi": 0.7247
    },
    "intl_cost_per_share": 0.7203,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.4,
+   "settled_at": "2026-12-05T17:27:00.413735+00:00",
+   "topped_up_at": null,
+   "close": 0.715
   },
   {
    "placed_at": "2026-12-05T00:36:44.241228+00:00",
@@ -14291,7 +14296,7 @@
   },
   {
    "placed_at": "2026-12-05T08:29:51.350161+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Yes",
    "market": "Will Real Racing Club win on 2026-12-05?",
@@ -14321,10 +14326,11 @@
     "polymarket_us": 0.4468
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -14.91,
+   "settled_at": "2026-12-05T17:27:00.444597+00:00",
+   "topped_up_at": null,
+   "close": 0.415
   },
   {
    "placed_at": "2026-12-05T08:29:51.784989+00:00",
@@ -14360,7 +14366,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.605
   },
   {
    "placed_at": "2026-12-05T08:29:52.108248+00:00",
@@ -14432,11 +14439,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.535
   },
   {
    "placed_at": "2026-12-05T08:29:53.221542+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Dundee FC win on 2026-12-05?",
@@ -14465,14 +14473,15 @@
     "kalshi": 0.6371
    },
    "intl_cost_per_share": 0.6318,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.45,
+   "settled_at": "2026-12-05T17:27:00.536644+00:00",
+   "topped_up_at": null,
+   "close": 0.575
   },
   {
    "placed_at": "2026-12-05T08:29:53.590156+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Al Riyadh Saudi Club win on 2026-12-05?",
@@ -14502,14 +14511,15 @@
     "polymarket_us": 0.6068
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 12.46,
+   "profit": 5.01,
+   "settled_at": "2026-12-05T17:27:00.546211+00:00",
+   "topped_up_at": null,
+   "close": 0.615
   },
   {
    "placed_at": "2026-12-05T08:29:54.481877+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Wolverhampton Wanderers FC win on 2026-12-05?",
@@ -14538,14 +14548,15 @@
     "kalshi": 0.4676
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.44,
+   "settled_at": "2026-12-05T17:27:00.575137+00:00",
+   "topped_up_at": null,
+   "close": 0.455
   },
   {
    "placed_at": "2026-12-05T08:29:55.299697+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Liverpool FC win on 2026-12-05?",
@@ -14575,10 +14586,11 @@
     "kalshi": 0.5477
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 13.97,
+   "profit": 6.52,
+   "settled_at": "2026-12-05T17:27:00.575193+00:00",
+   "topped_up_at": null,
+   "close": 0.515
   },
   {
    "placed_at": "2026-12-05T08:29:55.715456+00:00",
@@ -14648,6 +14660,225 @@
     "polymarket_us": 0.4468
    },
    "intl_cost_per_share": 0.4221,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:15.592296+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Le Havre AC win on 2026-12-05?",
+   "link": "https://polymarket.com/event/fl1-rcl-hac-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x90cce3ac119344d7f4d86736cd8e935821fa7609a2ca5144c6faac95f3bc4e29",
+   "token_id": "14736045527411981318328130335003669701191747864810441405813076054131282553508",
+   "outcome_index": 1,
+   "ends": "2026-12-05T19:45:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.89,
+   "avg_price": 0.9,
+   "shares": 8.198168376917137,
+   "cost": 7.44,
+   "fees": 0.06,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLIGUE1GAME-26DEC05RCLHAC-HAC",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.9065,
+    "kalshi": 0.9073
+   },
+   "intl_cost_per_share": 0.9045,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:15.812497+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "SMU Mustangs vs. DePaul Blue Demons: O/U 146.5",
+   "link": "https://polymarket.com/event/cbb-smu-depaul-2026-12-05",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0xe8a6cba2a7af26edd0a1446cdb3fc9dfceaf2b2add32a9ef06ac8f6f49cd7701",
+   "token_id": "71874175039064041260295156303568243242924704004296351530817791271727839070727",
+   "outcome_index": 0,
+   "ends": "2026-12-05T22:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.44,
+   "shares": 15.927930396656848,
+   "cost": 7.44,
+   "fees": 0.4317,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-smu-depaul-2026-12-05-146pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4671
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:16.205952+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Toledo Rockets",
+   "market": "Spread: Toledo Rockets (-3.5)",
+   "link": "https://polymarket.com/event/cbb-kentst-toledo-2026-12-05",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xa067a5437f07d475f5d613185eff616441d2bf149631b4334a37ac5e5586ed71",
+   "token_id": "87151994692744589640680614326083814110601349321702119638430069016418838964447",
+   "outcome_index": 0,
+   "ends": "2026-12-05T23:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.44,
+   "avg_price": 0.43,
+   "shares": 16.28147697505914,
+   "cost": 7.44,
+   "fees": 0.439,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-kentst-toledo-2026-12-05-pos-3pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.457
+   },
+   "intl_cost_per_share": 0.4423,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:16.377320+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Washington Huskies",
+   "market": "Washington Huskies vs. Utah Utes",
+   "link": "https://polymarket.com/event/cbb-wash-utah-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x25c1e78909deae31d3910a7e9052a155fc296124a2c8e9e5b598e46e6ae58eba",
+   "token_id": "37819585248289545468115471269645629357908332701432864232552605002824223942868",
+   "outcome_index": 0,
+   "ends": "2026-12-05T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 15.56386000485978,
+   "cost": 7.44,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAMBGAME-26DEC05WASHUTAH-WASH",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.478
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:16.600962+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Cincinnati Bearcats",
+   "market": "Spread: Cincinnati Bearcats (-4.5)",
+   "link": "https://polymarket.com/event/cbb-xav-cin-2026-12-05",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xb89e29768048505f505ddf861b3e4a6f5d753c7c4b19ae77bde74c7d8e964d30",
+   "token_id": "86418198562685775054752736857510485118164113675756885826597223374681566274644",
+   "outcome_index": 0,
+   "ends": "2026-12-06T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.47,
+   "shares": 15.242995505060144,
+   "cost": 7.43,
+   "fees": 0.27,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAMBSPREAD-26DEC05XAVCIN-CIN5",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4877,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T17:30:16.840614+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Oregon Ducks",
+   "market": "Spread: USC Trojans (-4.5)",
+   "link": "https://polymarket.com/event/cbb-usc-ore-2026-12-05",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xb786f369620693284fc15fbb9655e3b4840711fbd78bb5dbcc67c1403370f9ef",
+   "token_id": "827878824456474243470426321401350885324573271939819612378406531119802001652",
+   "outcome_index": 1,
+   "ends": "2026-12-05T21:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.46,
+   "shares": 15.56386000485978,
+   "cost": 7.44,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAMBSPREAD-26DEC05USCORE-USC5",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.478,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.463,
    "payout": null,
    "profit": null,
    "settled_at": null,
