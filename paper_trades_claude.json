@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 603.6024625382262,
+ "cash": 589.5515918644218,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -13880,7 +13880,7 @@
   },
   {
    "placed_at": "2026-12-04T09:02:29.459116+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AS Roma win on 2026-12-04?",
@@ -13911,14 +13911,15 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.58,
+   "profit": 8.19,
+   "settled_at": "2026-12-05T00:33:22.985821+00:00",
+   "topped_up_at": null,
+   "close": 0.505
   },
   {
    "placed_at": "2026-12-04T09:02:30.412224+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Sheffield United FC win on 2026-12-04?",
@@ -13947,10 +13948,11 @@
     "kalshi": 0.3353
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.13,
+   "settled_at": "2026-12-05T00:33:23.021755+00:00",
+   "topped_up_at": null,
+   "close": 0.335
   },
   {
    "placed_at": "2026-12-04T17:55:13.166954+00:00",
@@ -14096,7 +14098,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.535
   },
   {
    "placed_at": "2026-12-04T17:55:16.679571+00:00",
@@ -14130,6 +14133,152 @@
     "polymarket_us": 0.457
    },
    "intl_cost_per_share": 0.4423,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T00:36:41.542104+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Israel Adesanya",
+   "market": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "link": "https://polymarket.com/event/ufc-isr-rom-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0147652515bd332a760e8d6aaca6bf2bea000000000000000000000000000000",
+   "token_id": "578457066370974643036345021678323610728916912068393302712987699146567712768",
+   "outcome_index": 0,
+   "ends": "2026-12-05T15:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.61,
+   "avg_price": 0.62,
+   "shares": 11.626226252647324,
+   "cost": 7.41,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.6343,
+    "kalshi": 0.6372
+   },
+   "intl_cost_per_share": 0.6318,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T00:36:41.977958+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Gabriel Santos",
+   "market": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "link": "https://polymarket.com/event/ufc-gab6-luk12-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xf70e408c3133ace7f030db0ba600b78cc7a4bef027a84aebca6b0e8f6752fac3",
+   "token_id": "84693267925103262908598693026389629341625453290844799432665845875464021596281",
+   "outcome_index": 0,
+   "ends": "2026-12-05T15:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 15.181449089831098,
+   "cost": 7.41,
+   "fees": 0.27,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUFCFIGHT-26DEC05RILSAN-SAN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4878
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T00:36:42.669119+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will AFC Bournemouth win on 2026-12-05?",
+   "link": "https://polymarket.com/event/epl-bou-hul-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xc3863032001056d762bdfe6cc314332c722f2cd520e54b3cae5e831868fe5b29",
+   "token_id": "104836975324970326743729865844982230446728474496784094816798816870700824818870",
+   "outcome_index": 0,
+   "ends": "2026-12-05T15:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.71,
+   "avg_price": 0.71,
+   "shares": 10.21516731477762,
+   "cost": 7.4,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC05BOUHUL-BOU",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7247
+   },
+   "intl_cost_per_share": 0.7203,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T00:36:44.241228+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pistons",
+   "market": "Spread: Celtics (-3.5)",
+   "link": "https://polymarket.com/event/nba-bos-det-2026-12-05",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x40cda320314d9636110d7939711e2f2ff3b4978ab4ab5b8615535a89953eb49d",
+   "token_id": "93136765806077326374765399221894641150830168941281874213924839648551271316494",
+   "outcome_index": 1,
+   "ends": "2026-12-06T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.47,
+   "shares": 14.897436876886054,
+   "cost": 7.41,
+   "fees": 0.4082,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nba-bos-det-2026-12-05-neg-3pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4974,
+    "kalshi": 0.4975
+   },
+   "intl_cost_per_share": 0.4825,
    "payout": null,
    "profit": null,
    "settled_at": null,

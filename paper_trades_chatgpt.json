@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 924.5942425419172,
+ "cash": 944.558935207621,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2052,7 +2052,7 @@
   },
   {
    "placed_at": "2026-12-04T17:55:17.442877+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AS Roma win on 2026-12-04?",
@@ -2082,10 +2082,11 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 19.96,
+   "profit": 10.63,
+   "settled_at": "2026-12-05T00:36:44.457264+00:00",
+   "topped_up_at": null,
+   "close": 0.505
   }
  ]
 }

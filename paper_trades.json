@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1121.6972672348795,
+ "cash": 1147.8907758729636,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7027,7 +7027,7 @@
   },
   {
    "placed_at": "2026-12-04T09:02:26.563633+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will AS Roma win on 2026-12-04?",
@@ -7058,10 +7058,11 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 50.1,
+   "profit": 26.33,
+   "settled_at": "2026-12-05T00:33:22.166280+00:00",
+   "topped_up_at": null,
+   "close": 0.505
   },
   {
    "placed_at": "2026-12-04T09:02:27.388372+00:00",
@@ -7101,7 +7102,7 @@
   },
   {
    "placed_at": "2026-12-04T17:55:10.080999+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Paris Saint-Germain FC win on 2026-12-04?",
@@ -7130,10 +7131,11 @@
     "prophetx": 0.3218
    },
    "intl_cost_per_share": 0.3207,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -19.05,
+   "settled_at": "2026-12-05T00:33:22.262073+00:00",
+   "topped_up_at": null,
+   "close": 0.265
   },
   {
    "placed_at": "2026-12-04T17:55:10.311639+00:00",
@@ -7166,6 +7168,43 @@
     "kalshi": 0.7635
    },
    "intl_cost_per_share": 0.7496,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-05T00:36:38.403512+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Gabriel Santos",
+   "market": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "link": "https://polymarket.com/event/ufc-gab6-luk12-2026-12-05",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xf70e408c3133ace7f030db0ba600b78cc7a4bef027a84aebca6b0e8f6752fac3",
+   "token_id": "84693267925103262908598693026389629341625453290844799432665845875464021596281",
+   "outcome_index": 0,
+   "ends": "2026-12-05T15:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 36.4,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 49.03197746580584,
+   "cost": 23.91,
+   "fees": 0.86,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUFCFIGHT-26DEC05RILSAN-SAN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4789,
+    "kalshi": 0.4875
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
