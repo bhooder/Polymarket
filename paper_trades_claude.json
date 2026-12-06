@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 537.898702778815,
+ "cash": 532.6567712150181,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -15046,7 +15046,7 @@
   },
   {
    "placed_at": "2026-12-06T13:48:19.014016+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Newcastle United FC win on 2026-12-06?",
@@ -15077,10 +15077,11 @@
     "polymarket_us": 0.5871
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.51,
+   "settled_at": "2026-12-06T21:32:15.508373+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-12-06T13:48:20.751168+00:00",
@@ -15117,11 +15118,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-12-06T13:48:21.629321+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Athletic Club win on 2026-12-06?",
@@ -15150,6 +15152,81 @@
     "prophetx": 0.8511
    },
    "intl_cost_per_share": 0.8564,
+   "payout": 7.65,
+   "profit": 1.14,
+   "settled_at": "2026-12-06T21:32:15.587881+00:00",
+   "topped_up_at": null,
+   "close": 0.845
+  },
+  {
+   "placed_at": "2026-12-06T21:38:32.800141+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Texans",
+   "market": "Spread: Texans (-2.5)",
+   "link": "https://polymarket.com/event/nfl-hou-pit-2026-12-07",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xaf31affaf21cb14b694ee1e064821b4013ca1cca0f1f7dc50e399a6924a5fa0d",
+   "token_id": "64132857712946765516027419158977019420861300838421844064520214283984226050257",
+   "outcome_index": 0,
+   "ends": "2026-12-07T01:20:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.4854,
+   "shares": 13.151652892561984,
+   "cost": 6.45,
+   "fees": 0.0657,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "057f5e497ed0f5b84a59fb6278ace4c7",
+    "fee_rate": 0.02,
+    "event_id": 1700052354
+   },
+   "quotes": {
+    "prophetx": 0.4904,
+    "kalshi": 0.5081
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T21:38:33.377784+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Jazz",
+   "market": "Spread: Jazz (-4.5)",
+   "link": "https://polymarket.com/event/nba-mil-uta-2026-12-06",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x4ff9d1baab18a1cefaf9bb33eac4ec7e9a03d682ec865f962d268dfaef7cb313",
+   "token_id": "29012849727230591114386031044404446642651793154246919170860841071485175541183",
+   "outcome_index": 0,
+   "ends": "2026-12-06T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.44,
+   "avg_price": 0.45,
+   "shares": 13.780559567752638,
+   "cost": 6.44,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC06MILUTA-UTA5",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4674,
+    "polymarket_us": 0.4772
+   },
+   "intl_cost_per_share": 0.4624,
    "payout": null,
    "profit": null,
    "settled_at": null,

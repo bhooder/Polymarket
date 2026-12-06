@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 799.9025167538455,
+ "cash": 790.6825167538454,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12797,11 +12797,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.795
   },
   {
    "placed_at": "2026-12-06T04:19:40.252288+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Falcons",
    "market": "Spread: Lions (-5.5)",
@@ -12831,13 +12832,14 @@
     "kalshi": 0.4777
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -18.88,
+   "settled_at": "2026-12-06T21:32:15.140097+00:00",
    "topped_up_at": "2026-12-06T13:48:11.618920+00:00",
    "top_up_bettors": 7,
    "top_up_avg_bankroll_pct": 2.0,
-   "top_up_size_multiplier": 1.0
+   "top_up_size_multiplier": 1.0,
+   "close": 0.455
   },
   {
    "placed_at": "2026-12-06T04:19:40.997179+00:00",
@@ -12911,7 +12913,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.925
   },
   {
    "placed_at": "2026-12-06T04:19:44.471965+00:00",
@@ -13023,7 +13026,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.655
   },
   {
    "placed_at": "2026-12-06T13:48:14.753233+00:00",
@@ -13094,6 +13098,43 @@
     "kalshi": 0.8214
    },
    "intl_cost_per_share": 0.808,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T21:38:30.319272+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Predators vs. Blues: O/U 6.5",
+   "link": "https://polymarket.com/event/nhl-nsh-stl-2026-12-06",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x2049ad8ac23b5fe37e70af3ab36d964672c404fc5dedaaa79874b62b47bb1cdf",
+   "token_id": "31741239496041476179351476542580117392420394891087827239307533915265603802625",
+   "outcome_index": 1,
+   "ends": "2026-12-06T22:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.3,
+   "traders_entry": 0.49,
+   "avg_price": 0.4975,
+   "shares": 18.34780908284898,
+   "cost": 9.22,
+   "fees": 0.0917,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "7e4a9af24da6fcd476633f067824c831",
+    "fee_rate": 0.02,
+    "event_id": 1704802732
+   },
+   "quotes": {
+    "prophetx": 0.5025,
+    "kalshi": 0.518
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,

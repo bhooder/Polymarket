@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 916.3265801963981,
+ "cash": 925.7515062223855,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2127,7 +2127,7 @@
   },
   {
    "placed_at": "2026-12-05T17:30:17.281841+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Lions vs. Falcons: O/U 54.5",
@@ -2156,14 +2156,15 @@
     "prophetx": 0.4835
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.45,
+   "settled_at": "2026-12-06T21:38:33.565234+00:00",
+   "topped_up_at": null,
+   "close": 0.525
   },
   {
    "placed_at": "2026-12-06T13:48:24.812770+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Packers",
    "market": "Spread: Packers (-6.5)",
@@ -2191,6 +2192,45 @@
    "quotes": {
     "kalshi": 0.4976,
     "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": 18.77,
+   "profit": 9.43,
+   "settled_at": "2026-12-06T21:38:33.648722+00:00",
+   "topped_up_at": null,
+   "close": 0.495
+  },
+  {
+   "placed_at": "2026-12-06T21:38:35.694259+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will FC Barcelona win on 2026-12-08?",
+   "link": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
+   "token_id": "49238889836327974925630023294643625210614445858635720833845399479548862292968",
+   "outcome_index": 0,
+   "ends": "2026-12-08T20:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 13.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.4902,
+   "shares": 18.88148291925466,
+   "cost": 9.35,
+   "fees": 0.0944,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "c8af7864d0fc19b3539117a98815676f",
+    "fee_rate": 0.02,
+    "event_id": 90122529
+   },
+   "quotes": {
+    "prophetx": 0.4952,
+    "kalshi": 0.5079,
+    "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.4925,
    "payout": null,
