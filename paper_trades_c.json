@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 866.260662336564,
+ "cash": 825.0246654489492,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12570,7 +12570,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-12-05T17:30:14.572987+00:00",
@@ -12611,7 +12612,7 @@
   },
   {
    "placed_at": "2026-12-05T23:30:22.789457+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Avalanche",
    "market": "Avalanche vs. Rangers",
@@ -12641,10 +12642,11 @@
     "kalshi": 0.6173
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.59,
+   "profit": 5.98,
+   "settled_at": "2026-12-06T04:14:58.607232+00:00",
+   "topped_up_at": null,
+   "close": 0.615
   },
   {
    "placed_at": "2026-12-05T23:30:23.811118+00:00",
@@ -12681,7 +12683,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.625
   },
   {
    "placed_at": "2026-12-05T23:30:24.244853+00:00",
@@ -12718,11 +12721,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.405
   },
   {
    "placed_at": "2026-12-05T23:30:24.599925+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Avalanche vs. Rangers: O/U 6.5",
@@ -12752,6 +12756,191 @@
     "polymarket_us": 0.5871
    },
    "intl_cost_per_share": 0.5624,
+   "payout": 0.0,
+   "profit": -19.2,
+   "settled_at": "2026-12-06T04:14:58.713358+00:00",
+   "topped_up_at": null,
+   "close": 0.545
+  },
+  {
+   "placed_at": "2026-12-06T04:19:38.872758+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Bills",
+   "market": "Bills vs. Patriots",
+   "link": "https://polymarket.com/event/nfl-buf-ne-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xc8f1e6417c20725c352687c360f76b00bf9cde06dac085e1ee7510d74062d465",
+   "token_id": "65731603112410404200067182090355984434065482511410095664913434866178043260015",
+   "outcome_index": 0,
+   "ends": "2026-12-06T21:25:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 6.1,
+   "traders_entry": 0.8,
+   "avg_price": 0.7925,
+   "shares": 23.378067532852853,
+   "cost": 18.95,
+   "fees": 0.4229,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nfl-buf-ne-2026-12-06",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.8106,
+    "kalshi": 0.8116
+   },
+   "intl_cost_per_share": 0.808,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T04:19:40.252288+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Falcons",
+   "market": "Spread: Lions (-5.5)",
+   "link": "https://polymarket.com/event/nfl-det-atl-2026-12-06",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xf4b039431a1bff6bbca92cc090e04b08f2b932650c2138efe9fc0e044be8a158",
+   "token_id": "26536788645547236674633855549471925951939060636895647514526351464793838813270",
+   "outcome_index": 1,
+   "ends": "2026-12-06T18:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.7,
+   "traders_entry": 0.47,
+   "avg_price": 0.45,
+   "shares": 19.843889150819848,
+   "cost": 9.47,
+   "fees": 0.5402,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nfl-det-atl-2026-12-06-neg-5pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4772,
+    "kalshi": 0.4777
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T04:19:40.997179+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Gangwon FC win on 2026-12-06?",
+   "link": "https://polymarket.com/event/kor-gwo-seo-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xb72be84fc9167ec4dc35ea469242100ceafe282250a4401ff26d977a00223443",
+   "token_id": "57069424588186562016004533143027932346052967185424492583374478814528512929020",
+   "outcome_index": 1,
+   "ends": "2026-12-06T05:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.6,
+   "traders_entry": 0.52,
+   "avg_price": 0.49,
+   "shares": 18.640651201100315,
+   "cost": 9.46,
+   "fees": 0.33,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXKLEAGUEGAME-26DEC06GAWSEO-GAW",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5077
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T04:19:42.345343+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Broncos",
+   "market": "Dolphins vs. Broncos",
+   "link": "https://polymarket.com/event/nfl-mia-den-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x09c878c4fabe924033a5fbcc3eb9b45c1a0c60454f8965da236c7b7732bdea9a",
+   "token_id": "44151008685073622427299951054908079620657347027333053236552407472368391051796",
+   "outcome_index": 1,
+   "ends": "2026-12-06T21:05:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.8,
+   "traders_entry": 0.91,
+   "avg_price": 0.92,
+   "shares": 10.225346753830722,
+   "cost": 9.47,
+   "fees": 0.06,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLGAME-26DEC06MIADEN-DEN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9259,
+    "polymarket_us": 0.9281
+   },
+   "intl_cost_per_share": 0.9237,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T04:19:44.471965+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Paris Saint-Germain FC win on 2026-12-08?",
+   "link": "https://polymarket.com/event/ucl-ast-psg-2026-12-08",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
+   "token_id": "19433886358919938754905759794288623170308091484860216790655532107786140784929",
+   "outcome_index": 1,
+   "ends": "2026-12-08T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.9,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 18.66171648379367,
+   "cost": 9.47,
+   "fees": 0.5124,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "atc-ucl-ast-psg-2026-12-08-psg",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.4976,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.5025,
    "payout": null,
    "profit": null,
    "settled_at": null,

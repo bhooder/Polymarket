@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 537.7221300267007,
+ "cash": 557.4216639717035,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -14259,7 +14259,7 @@
   },
   {
    "placed_at": "2026-12-05T00:36:44.241228+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pistons",
    "market": "Spread: Celtics (-3.5)",
@@ -14289,10 +14289,11 @@
     "kalshi": 0.4975
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.41,
+   "settled_at": "2026-12-06T04:14:59.053001+00:00",
+   "topped_up_at": null,
+   "close": 0.435
   },
   {
    "placed_at": "2026-12-05T08:29:51.350161+00:00",
@@ -14371,7 +14372,7 @@
   },
   {
    "placed_at": "2026-12-05T08:29:52.108248+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Texas",
    "market": "Spread: Georgia (-8.5)",
@@ -14400,9 +14401,9 @@
     "polymarket_us": 0.5325
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.45,
+   "settled_at": "2026-12-06T04:14:59.162088+00:00",
    "topped_up_at": null,
    "close": 0.525
   },
@@ -14665,7 +14666,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.405
   },
   {
    "placed_at": "2026-12-05T17:30:15.592296+00:00",
@@ -14707,7 +14709,7 @@
   },
   {
    "placed_at": "2026-12-05T17:30:15.812497+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "SMU Mustangs vs. DePaul Blue Demons: O/U 146.5",
@@ -14736,15 +14738,15 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.44,
+   "settled_at": "2026-12-06T04:14:59.350240+00:00",
    "topped_up_at": null,
    "close": 0.445
   },
   {
    "placed_at": "2026-12-05T17:30:16.205952+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Toledo Rockets",
    "market": "Spread: Toledo Rockets (-3.5)",
@@ -14773,9 +14775,9 @@
     "polymarket_us": 0.457
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.44,
+   "settled_at": "2026-12-06T04:14:59.465512+00:00",
    "topped_up_at": null,
    "close": 0.42
   },
@@ -14818,7 +14820,7 @@
   },
   {
    "placed_at": "2026-12-05T17:30:16.600962+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Cincinnati Bearcats",
    "market": "Spread: Cincinnati Bearcats (-4.5)",
@@ -14848,10 +14850,11 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 15.24,
+   "profit": 7.81,
+   "settled_at": "2026-12-06T04:14:59.548258+00:00",
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-12-05T17:30:16.840614+00:00",
@@ -14893,7 +14896,7 @@
   },
   {
    "placed_at": "2026-12-05T23:30:26.650672+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Avalanche",
    "market": "Avalanche vs. Rangers",
@@ -14923,10 +14926,11 @@
     "kalshi": 0.617
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 11.17,
+   "profit": 4.28,
+   "settled_at": "2026-12-06T04:14:59.659885+00:00",
+   "topped_up_at": null,
+   "close": 0.615
   },
   {
    "placed_at": "2026-12-05T23:30:27.163517+00:00",
@@ -14997,6 +15001,43 @@
     "polymarket_us": 0.5125
    },
    "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null,
+   "close": 0.465
+  },
+  {
+   "placed_at": "2026-12-06T04:19:45.563280+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will Sanfrecce Hiroshima win on 2026-12-06?",
+   "link": "https://polymarket.com/event/jap-san-vis-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6f6dc5a3eb3814e007d070bf6bf93e943e5abeae43cf4b7b4c0c7d8205f477c0",
+   "token_id": "34544128760498440025491218559347307175426268004998678746049790713388841137290",
+   "outcome_index": 0,
+   "ends": "2026-12-06T05:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 12.720547950399341,
+   "cost": 6.72,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXJLEAGUEGAME-26DEC06SANVIK-SAN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5281
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,
