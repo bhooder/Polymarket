@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 557.4216639717035,
+ "cash": 537.898702778815,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -14633,7 +14633,7 @@
   },
   {
    "placed_at": "2026-12-05T08:29:57.007268+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Trail Blazers",
    "market": "Spread: Trail Blazers (-6.5)",
@@ -14663,9 +14663,9 @@
     "polymarket_us": 0.4468
    },
    "intl_cost_per_share": 0.4221,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.44,
+   "settled_at": "2026-12-06T13:43:51.352970+00:00",
    "topped_up_at": null,
    "close": 0.405
   },
@@ -14970,7 +14970,7 @@
   },
   {
    "placed_at": "2026-12-05T23:30:27.798021+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Indiana",
    "market": "Spread: Indiana (-14.5)",
@@ -15001,15 +15001,15 @@
     "polymarket_us": 0.5125
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.89,
+   "settled_at": "2026-12-06T13:43:51.417698+00:00",
    "topped_up_at": null,
    "close": 0.465
   },
   {
    "placed_at": "2026-12-06T04:19:45.563280+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Sanfrecce Hiroshima win on 2026-12-06?",
@@ -15038,6 +15038,118 @@
     "kalshi": 0.5281
    },
    "intl_cost_per_share": 0.5225,
+   "payout": 0.0,
+   "profit": -6.72,
+   "settled_at": "2026-12-06T13:43:51.477636+00:00",
+   "topped_up_at": null,
+   "close": 0.515
+  },
+  {
+   "placed_at": "2026-12-06T13:48:19.014016+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will Newcastle United FC win on 2026-12-06?",
+   "link": "https://polymarket.com/event/epl-new-sun-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0ecf706aa71df0fa529fd9acf277bc33e0b187df0dd3b57bdd5c4efd9ceedb37",
+   "token_id": "25668702237033808452903337190147671490974052833528487654961644900856732168321",
+   "outcome_index": 0,
+   "ends": "2026-12-06T14:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.55,
+   "avg_price": 0.5595,
+   "shares": 11.534359935357426,
+   "cost": 6.51,
+   "fees": 0.0569,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "3c955efe2b146e9bc481607e0421c052",
+    "fee_rate": 0.02,
+    "event_id": 90114200
+   },
+   "quotes": {
+    "prophetx": 0.5644,
+    "kalshi": 0.5778,
+    "polymarket_us": 0.5871
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T13:48:20.751168+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "ADO Den Haag vs. SBV Excelsior: O/U 3.5",
+   "link": "https://polymarket.com/event/ere-ado-exc-2026-12-06-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ad69d5fa9f59856b1c207b545514c7de000000000000000000000000000000",
+   "token_id": "758707843018605567934802398503180472671763827258355349822643179123007029248",
+   "outcome_index": 0,
+   "ends": "2026-12-06T15:45:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.38,
+   "avg_price": 0.34,
+   "shares": 18.273415273201618,
+   "cost": 6.5,
+   "fees": 0.29,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEREDIVISIETOTAL-26DEC06ADOEXC-4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3559,
+    "polymarket_us": 0.375
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T13:48:21.629321+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Athletic Club win on 2026-12-06?",
+   "link": "https://polymarket.com/event/lal-bil-rea-2026-12-06",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xd84050d880fffebe970b6b088883af38ba2e633915ff7ff1abf672cbd0da6091",
+   "token_id": "18887063289287027878912303879589594756051426381142624776084230579539582058025",
+   "outcome_index": 1,
+   "ends": "2026-12-06T15:15:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.84,
+   "avg_price": 0.8485,
+   "shares": 7.649320241691843,
+   "cost": 6.51,
+   "fees": 0.0197,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "64bbc7f91604c7d4bd322e46a783bd63",
+    "fee_rate": 0.02,
+    "event_id": 90117265
+   },
+   "quotes": {
+    "prophetx": 0.8511
+   },
+   "intl_cost_per_share": 0.8564,
    "payout": null,
    "profit": null,
    "settled_at": null,

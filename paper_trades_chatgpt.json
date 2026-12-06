@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 925.6685446888721,
+ "cash": 916.3265801963981,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2154,6 +2154,43 @@
    },
    "quotes": {
     "prophetx": 0.4835
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-06T13:48:24.812770+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Packers",
+   "market": "Spread: Packers (-6.5)",
+   "link": "https://polymarket.com/event/nfl-gb-no-2026-12-06",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xbfd38ebb2e49b0dc3c7b999db2eefc0fd876c55624eb1c101f596881a8b99eaa",
+   "token_id": "109722534222729919398138966477490652439777689470367430508326109421164818420133",
+   "outcome_index": 0,
+   "ends": "2026-12-06T18:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 10.7,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 18.774926025987394,
+   "cost": 9.34,
+   "fees": 0.33,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC06GBNO-GB7",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4976,
+    "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
    "payout": null,
