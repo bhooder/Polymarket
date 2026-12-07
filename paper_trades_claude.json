@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 532.6567712150181,
+ "cash": 539.9872812056346,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -14934,7 +14934,7 @@
   },
   {
    "placed_at": "2026-12-05T23:30:27.163517+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Knicks",
    "market": "Wizards vs. Knicks",
@@ -14963,10 +14963,11 @@
     "kalshi": 0.8309
    },
    "intl_cost_per_share": 0.8274,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.88,
+   "settled_at": "2026-12-07T02:51:21.271872+00:00",
+   "topped_up_at": null,
+   "close": 0.775
   },
   {
    "placed_at": "2026-12-05T23:30:27.798021+00:00",
@@ -15193,11 +15194,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.475
   },
   {
    "placed_at": "2026-12-06T21:38:33.377784+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Jazz",
    "market": "Spread: Jazz (-4.5)",
@@ -15227,6 +15229,43 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
+   "payout": 13.78,
+   "profit": 7.34,
+   "settled_at": "2026-12-07T02:51:21.341050+00:00",
+   "topped_up_at": null,
+   "close": 0.415
+  },
+  {
+   "placed_at": "2026-12-07T02:54:56.960191+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Warriors",
+   "market": "Warriors vs. Pelicans",
+   "link": "https://polymarket.com/event/nba-gsw-nop-2026-12-07",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x8ab6b2b677fd2370d0110aa326d02abb27d30962dd344ff2004f058d2219f827",
+   "token_id": "67046925213573070770122668701901970444652140442452768676064670841232776877037",
+   "outcome_index": 0,
+   "ends": "2026-12-08T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.58,
+   "avg_price": 0.59,
+   "shares": 10.627202673112189,
+   "cost": 6.45,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC07GSWNOP-GSW",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6069
+   },
+   "intl_cost_per_share": 0.5922,
    "payout": null,
    "profit": null,
    "settled_at": null,

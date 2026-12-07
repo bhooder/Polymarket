@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 790.6825167538454,
+ "cash": 830.9549385147791,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12764,7 +12764,7 @@
   },
   {
    "placed_at": "2026-12-06T04:19:38.872758+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Bills",
    "market": "Bills vs. Patriots",
@@ -12794,9 +12794,9 @@
     "kalshi": 0.8116
    },
    "intl_cost_per_share": 0.808,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -18.95,
+   "settled_at": "2026-12-07T02:51:20.871308+00:00",
    "topped_up_at": null,
    "close": 0.795
   },
@@ -12880,7 +12880,7 @@
   },
   {
    "placed_at": "2026-12-06T04:19:42.345343+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Broncos",
    "market": "Dolphins vs. Broncos",
@@ -12910,9 +12910,9 @@
     "polymarket_us": 0.9281
    },
    "intl_cost_per_share": 0.9237,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.23,
+   "profit": 0.76,
+   "settled_at": "2026-12-07T02:51:20.901859+00:00",
    "topped_up_at": null,
    "close": 0.925
   },
@@ -12955,7 +12955,7 @@
   },
   {
    "placed_at": "2026-12-06T13:48:13.699243+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Jazz",
    "market": "Spread: Jazz (-3.5)",
@@ -12986,14 +12986,15 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 38.91,
+   "profit": 20.1,
+   "settled_at": "2026-12-07T02:51:20.975313+00:00",
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-12-06T13:48:14.106059+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Eagles",
    "market": "Eagles vs. Cardinals",
@@ -13023,9 +13024,9 @@
     "polymarket_us": 0.6799
    },
    "intl_cost_per_share": 0.6712,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -18.8,
+   "settled_at": "2026-12-07T02:51:20.992219+00:00",
    "topped_up_at": null,
    "close": 0.655
   },
@@ -13065,11 +13066,12 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.875
   },
   {
    "placed_at": "2026-12-06T13:48:15.214021+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Knicks",
    "market": "Wizards vs. Knicks",
@@ -13098,14 +13100,15 @@
     "kalshi": 0.8214
    },
    "intl_cost_per_share": 0.808,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -9.41,
+   "settled_at": "2026-12-07T02:51:21.057842+00:00",
+   "topped_up_at": null,
+   "close": 0.775
   },
   {
    "placed_at": "2026-12-06T21:38:30.319272+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Predators vs. Blues: O/U 6.5",
@@ -13133,6 +13136,44 @@
    "quotes": {
     "prophetx": 0.5025,
     "kalshi": 0.518
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": 0.0,
+   "profit": -9.22,
+   "settled_at": "2026-12-07T02:51:21.057880+00:00",
+   "topped_up_at": null,
+   "close": 0.495
+  },
+  {
+   "placed_at": "2026-12-07T02:54:56.335087+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Heat",
+   "market": "Heat vs. Pacers",
+   "link": "https://polymarket.com/event/nba-mia-ind-2026-12-07",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0xa628ba058d24ce78575a196e8c37fd4525f614b581678428bf89f2d3d6b5d81e",
+   "token_id": "81125731121479672355337069419438520398377428347988745418843544734943830454857",
+   "outcome_index": 0,
+   "ends": "2026-12-08T00:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.6,
+   "traders_entry": 0.5,
+   "avg_price": 0.5,
+   "shares": 16.796208530805686,
+   "cost": 8.86,
+   "fees": 0.4619,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nba-mia-ind-2026-12-07",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5275,
+    "kalshi": 0.5279
    },
    "intl_cost_per_share": 0.5125,
    "payout": null,
