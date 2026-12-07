@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 539.9872812056346,
+ "cash": 533.6048156422613,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -15161,7 +15161,7 @@
   },
   {
    "placed_at": "2026-12-06T21:38:32.800141+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Texans",
    "market": "Spread: Texans (-2.5)",
@@ -15191,9 +15191,9 @@
     "kalshi": 0.5081
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.45,
+   "settled_at": "2026-12-07T12:24:33.668249+00:00",
    "topped_up_at": null,
    "close": 0.475
   },
@@ -15266,6 +15266,42 @@
     "kalshi": 0.6069
    },
    "intl_cost_per_share": 0.5922,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-07T12:27:16.033867+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Seahawks",
+   "market": "Spread: Cowboys (-6.5)",
+   "link": "https://polymarket.com/event/nfl-dal-sea-2026-12-08",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x1186bfd153b1728a8967513b5a0219802121da129a3f3abd0f87328fb39d9079",
+   "token_id": "112724626259165353394076725086241864820409780482296349861797154546324339318224",
+   "outcome_index": 1,
+   "ends": "2026-12-08T01:15:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.86,
+   "avg_price": 0.87,
+   "shares": 7.2672017969808085,
+   "cost": 6.38,
+   "fees": 0.06,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC07DALSEA-DAL7",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8783
+   },
+   "intl_cost_per_share": 0.8853,
    "payout": null,
    "profit": null,
    "settled_at": null,

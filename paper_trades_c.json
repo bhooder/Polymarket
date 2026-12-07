@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 830.9549385147791,
+ "cash": 832.6777768545433,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -13032,7 +13032,7 @@
   },
   {
    "placed_at": "2026-12-06T13:48:14.753233+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Kings vs. Nuggets",
@@ -13063,9 +13063,9 @@
     "polymarket_us": 0.8916
    },
    "intl_cost_per_share": 0.8853,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.59,
+   "profit": 1.19,
+   "settled_at": "2026-12-07T12:24:33.351837+00:00",
    "topped_up_at": null,
    "close": 0.875
   },
@@ -13147,7 +13147,7 @@
   {
    "placed_at": "2026-12-07T02:54:56.335087+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Heat",
    "market": "Heat vs. Pacers",
    "link": "https://polymarket.com/event/nba-mia-ind-2026-12-07",
@@ -13160,10 +13160,10 @@
    "bettors": 4,
    "avg_bankroll_pct": 1.6,
    "traders_entry": 0.5,
-   "avg_price": 0.5,
-   "shares": 16.796208530805686,
-   "cost": 8.86,
-   "fees": 0.4619,
+   "avg_price": 0.4898,
+   "shares": 34.27555649397885,
+   "cost": 17.73,
+   "fees": 0.9418,
    "venue": "polymarket_us",
    "venue_ref": {
     "venue": "polymarket_us",
@@ -13179,7 +13179,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-07T12:27:14.638557+00:00",
+   "top_up_bettors": 5,
+   "top_up_avg_bankroll_pct": 2.5,
+   "top_up_size_multiplier": 1.0
   }
  ]
 }

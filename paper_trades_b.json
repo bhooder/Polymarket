@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 656.3771367508771,
+ "cash": 650.2463315148597,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -25099,7 +25099,7 @@
   },
   {
    "placed_at": "2026-12-06T13:48:05.739528+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Kings vs. Nuggets",
@@ -25130,9 +25130,9 @@
     "polymarket_us": 0.8916
    },
    "intl_cost_per_share": 0.8853,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.43,
+   "profit": 0.94,
+   "settled_at": "2026-12-07T12:24:33.075473+00:00",
    "topped_up_at": null,
    "close": 0.875
   },
@@ -25366,7 +25366,7 @@
   {
    "placed_at": "2026-12-07T02:54:55.997208+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Heat",
    "market": "Heat vs. Pacers",
    "link": "https://polymarket.com/event/nba-mia-ind-2026-12-07",
@@ -25379,10 +25379,10 @@
    "bettors": 4,
    "avg_bankroll_pct": 1.6,
    "traders_entry": 0.5,
-   "avg_price": 0.5,
-   "shares": 13.781990521327014,
-   "cost": 7.27,
-   "fees": 0.379,
+   "avg_price": 0.4898,
+   "shares": 28.128061904855834,
+   "cost": 14.55,
+   "fees": 0.7729,
    "venue": "polymarket_us",
    "venue_ref": {
     "venue": "polymarket_us",
@@ -25393,6 +25393,46 @@
    "quotes": {
     "polymarket_us": 0.5275,
     "kalshi": 0.5282
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": "2026-12-07T12:27:13.549933+00:00",
+   "top_up_bettors": 5,
+   "top_up_avg_bankroll_pct": 2.5,
+   "top_up_size_multiplier": 1.0
+  },
+  {
+   "placed_at": "2026-12-07T12:27:14.432204+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Seahawks",
+   "market": "Spread: Seahawks (-6.5)",
+   "link": "https://polymarket.com/event/nfl-dal-sea-2026-12-08",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x12cb451ff61b8b636e5c2ff844a35dc127507f52d51f7c39e8b87fa81df71f68",
+   "token_id": "2551267662801572570053168255222151718401289215027698779863520547456319611861",
+   "outcome_index": 0,
+   "ends": "2026-12-08T01:15:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 41.5,
+   "traders_entry": 0.51,
+   "avg_price": 0.4975,
+   "shares": 14.48720717170722,
+   "cost": 7.28,
+   "fees": 0.0724,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "cb932415d648b507745c43250dda640e",
+    "fee_rate": 0.02,
+    "event_id": 1700053028
+   },
+   "quotes": {
+    "prophetx": 0.5025,
+    "kalshi": 0.5281
    },
    "intl_cost_per_share": 0.5125,
    "payout": null,
