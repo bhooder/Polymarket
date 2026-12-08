@@ -25401,7 +25401,8 @@
    "topped_up_at": "2026-12-07T12:27:13.549933+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 2.5,
-   "top_up_size_multiplier": 1.0
+   "top_up_size_multiplier": 1.0,
+   "close": 0.395
   },
   {
    "placed_at": "2026-12-07T12:27:14.432204+00:00",
@@ -25438,7 +25439,8 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": null,
+   "close": 0.475
   }
  ]
 }
