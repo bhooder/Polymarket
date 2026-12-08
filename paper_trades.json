@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1123.9543181296644,
+ "cash": 1146.4326409550017,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7290,7 +7290,7 @@
   },
   {
    "placed_at": "2026-12-07T12:27:13.323043+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Seahawks",
    "market": "Spread: Seahawks (-6.5)",
@@ -7320,11 +7320,48 @@
     "kalshi": 0.5275
    },
    "intl_cost_per_share": 0.5125,
+   "payout": 46.11,
+   "profit": 22.94,
+   "settled_at": "2026-12-08T13:38:13.319590+00:00",
+   "topped_up_at": null,
+   "close": 0.475
+  },
+  {
+   "placed_at": "2026-12-08T13:40:21.354366+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Paris Saint-Germain FC win on 2026-12-08?",
+   "link": "https://polymarket.com/event/ucl-ast-psg-2026-12-08",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
+   "token_id": "19433886358919938754905759794288623170308091484860216790655532107786140784929",
+   "outcome_index": 1,
+   "ends": "2026-12-08T20:00:00+00:00",
+   "bettors": 8,
+   "avg_bankroll_pct": 28.3,
+   "traders_entry": 0.51,
+   "avg_price": 0.5146,
+   "shares": 45.480890783744556,
+   "cost": 23.63,
+   "fees": 0.2272,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "56bc74250a6377b3653236600128e73b",
+    "fee_rate": 0.02,
+    "event_id": 90122526
+   },
+   "quotes": {
+    "prophetx": 0.5196,
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5325,
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null,
-   "close": 0.475
+   "topped_up_at": null
   }
  ]
 }

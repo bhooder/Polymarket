@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 832.6777768545433,
+ "cash": 823.9777768545432,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -12919,7 +12919,7 @@
   {
    "placed_at": "2026-12-06T04:19:44.471965+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "No",
    "market": "Will Paris Saint-Germain FC win on 2026-12-08?",
    "link": "https://polymarket.com/event/ucl-ast-psg-2026-12-08",
@@ -12932,10 +12932,10 @@
    "bettors": 4,
    "avg_bankroll_pct": 0.9,
    "traders_entry": 0.48,
-   "avg_price": 0.48,
-   "shares": 18.66171648379367,
-   "cost": 9.47,
-   "fees": 0.5124,
+   "avg_price": 0.4984,
+   "shares": 34.55340458292857,
+   "cost": 18.17,
+   "fees": 0.9487,
    "venue": "polymarket_us",
    "venue_ref": {
     "venue": "polymarket_us",
@@ -12951,7 +12951,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-08T13:40:22.658291+00:00",
+   "top_up_bettors": 8,
+   "top_up_avg_bankroll_pct": 28.3,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2026-12-06T13:48:13.699243+00:00",
@@ -13146,7 +13149,7 @@
   },
   {
    "placed_at": "2026-12-07T02:54:56.335087+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Heat",
    "market": "Heat vs. Pacers",
@@ -13176,9 +13179,9 @@
     "kalshi": 0.5279
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -17.73,
+   "settled_at": "2026-12-08T13:38:13.928104+00:00",
    "topped_up_at": "2026-12-07T12:27:14.638557+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 2.5,

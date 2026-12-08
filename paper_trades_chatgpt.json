@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 916.4015062223855,
+ "cash": 935.0080154333007,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2240,7 +2240,7 @@
   },
   {
    "placed_at": "2026-12-07T12:27:17.926841+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Seahawks",
    "market": "Spread: Seahawks (-6.5)",
@@ -2270,9 +2270,9 @@
     "kalshi": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 18.61,
+   "profit": 9.26,
+   "settled_at": "2026-12-08T13:40:24.553215+00:00",
    "topped_up_at": null,
    "close": 0.475
   }
