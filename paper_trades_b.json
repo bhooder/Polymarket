@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 657.5235386865669,
+ "cash": 666.430274328707,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -24872,7 +24872,7 @@
   },
   {
    "placed_at": "2026-12-06T04:19:38.284822+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Paris Saint-Germain FC win on 2026-12-08?",
@@ -24902,13 +24902,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 28.01,
+   "profit": 13.27,
+   "settled_at": "2026-12-09T00:20:26.387592+00:00",
    "topped_up_at": "2026-12-08T13:40:21.483246+00:00",
    "top_up_bettors": 8,
    "top_up_avg_bankroll_pct": 28.3,
-   "top_up_size_multiplier": 1.0
+   "top_up_size_multiplier": 1.0,
+   "close": 0.505
   },
   {
    "placed_at": "2026-12-06T13:48:01.625912+00:00",
@@ -25444,6 +25445,80 @@
    "settled_at": "2026-12-08T13:38:13.702378+00:00",
    "topped_up_at": null,
    "close": 0.475
+  },
+  {
+   "placed_at": "2026-12-09T00:23:08.071469+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Blackhawks",
+   "market": "Blackhawks vs. Penguins",
+   "link": "https://polymarket.com/event/nhl-chi-pit-2026-12-08",
+   "market_type": "moneyline",
+   "size_multiplier": 0.802,
+   "condition_id": "0x1bc5b23627d4c7a1a6869e30b39156b367e227d1b79b27f0b1ac6cc6e9d97a80",
+   "token_id": "113667433781470968273480661230791272325030575970392840299143256542897292195355",
+   "outcome_index": 0,
+   "ends": "2026-12-09T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.4,
+   "traders_entry": 0.3,
+   "avg_price": 0.31,
+   "shares": 36.18762174088308,
+   "cost": 11.77,
+   "fees": 0.55,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLGAME-26DEC08CHIPIT-CHI",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3252,
+    "polymarket_us": 0.3335
+   },
+   "intl_cost_per_share": 0.3207,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-09T00:23:08.676498+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will FC Porto win on 2026-12-09?",
+   "link": "https://polymarket.com/event/ucl-liv-por-2026-12-09",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x920f070b1723c610bcb0a2cf65d5c13cfcfcef3d45a67cd6791805f9b552efed",
+   "token_id": "15050008404490715353747646622887863421542873316321965152874852816865339210541",
+   "outcome_index": 1,
+   "ends": "2026-12-09T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.8,
+   "traders_entry": 0.85,
+   "avg_price": 0.85,
+   "shares": 8.533923217975959,
+   "cost": 7.33,
+   "fees": 0.08,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUCLGAME-26DEC09LFCFCP-FCP",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8594,
+    "polymarket_us": 0.864
+   },
+   "intl_cost_per_share": 0.866,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }

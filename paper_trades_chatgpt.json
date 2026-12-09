@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 935.0080154333007,
+ "cash": 953.8894983525553,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2202,7 +2202,7 @@
   },
   {
    "placed_at": "2026-12-06T21:38:35.694259+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will FC Barcelona win on 2026-12-08?",
@@ -2233,10 +2233,11 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 18.88,
+   "profit": 9.53,
+   "settled_at": "2026-12-09T00:23:11.185298+00:00",
+   "topped_up_at": null,
+   "close": 0.465
   },
   {
    "placed_at": "2026-12-07T12:27:17.926841+00:00",
