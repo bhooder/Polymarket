@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 953.8894983525553,
+ "cash": 944.3494983525553,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2276,6 +2276,43 @@
    "settled_at": "2026-12-08T13:40:24.553215+00:00",
    "topped_up_at": null,
    "close": 0.475
+  },
+  {
+   "placed_at": "2026-12-09T11:49:56.378618+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Como 1907 win on 2026-12-09?",
+   "link": "https://polymarket.com/event/ucl-bet-com-2026-12-09",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6510b771f097fe8de5d1c864717c5345a266787bc36aac1b8d15dc290d36f4f1",
+   "token_id": "31782336319940481557173146270887558780338371354403901946661548944112479571733",
+   "outcome_index": 1,
+   "ends": "2026-12-09T17:45:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 36.5,
+   "traders_entry": 0.62,
+   "avg_price": 0.6124,
+   "shares": 15.4581441090555,
+   "cost": 9.54,
+   "fees": 0.0734,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "24044cfb414b90f1004f5caa7332511f",
+    "fee_rate": 0.02,
+    "event_id": 90122533
+   },
+   "quotes": {
+    "prophetx": 0.6172,
+    "kalshi": 0.6367
+   },
+   "intl_cost_per_share": 0.6318,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }

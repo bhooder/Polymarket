@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 842.579809755991,
+ "cash": 825.7281771816954,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -13191,7 +13191,7 @@
   },
   {
    "placed_at": "2026-12-09T00:23:09.211820+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Blackhawks",
    "market": "Blackhawks vs. Penguins",
@@ -13221,10 +13221,11 @@
     "polymarket_us": 0.3335
    },
    "intl_cost_per_share": 0.3207,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.09,
+   "settled_at": "2026-12-09T11:46:08.833652+00:00",
+   "topped_up_at": null,
+   "close": 0.305
   },
   {
    "placed_at": "2026-12-09T00:23:09.525060+00:00",
@@ -13258,6 +13259,79 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-09T11:49:50.392306+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
+   "link": "https://polymarket.com/event/ucl-psv-atm-2026-12-09",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3",
+   "token_id": "19517925615964217386205303051467805199622693469769572681620815680267229853564",
+   "outcome_index": 1,
+   "ends": "2026-12-09T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 4.5,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 17.649234529782582,
+   "cost": 8.78,
+   "fees": 0.31,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUCLGAME-26DEC09PSVATM-ATM",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4976,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-09T11:49:50.942987+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Real Betis Balompi\u00e9 vs. Como 1907: O/U 2.5",
+   "link": "https://polymarket.com/event/ucl-bet-com-2026-12-09-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 0.919,
+   "condition_id": "0xccf41eaedfe3a4d359b3874bacd5964cb1496a011d0615f694531a1e3d47dbc4",
+   "token_id": "15101206363872821380674895314372045138356901365132525075250067601094217795149",
+   "outcome_index": 1,
+   "ends": "2026-12-09T17:45:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.7,
+   "traders_entry": 0.36,
+   "avg_price": 0.3623,
+   "shares": 21.99271322266743,
+   "cost": 8.07,
+   "fees": 0.1016,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "4d584c59938a670409e18340a0d46bec",
+    "fee_rate": 0.02,
+    "event_id": 90122533
+   },
+   "quotes": {
+    "prophetx": 0.3669
+   },
+   "intl_cost_per_share": 0.3817,
    "payout": null,
    "profit": null,
    "settled_at": null,
