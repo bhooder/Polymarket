@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1154.557148964223,
+ "cash": 1193.9478704832104,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7367,7 +7367,7 @@
   },
   {
    "placed_at": "2026-12-09T00:23:07.722806+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Real Madrid CF win on 2026-12-09?",
@@ -7398,14 +7398,15 @@
     "polymarket_us": 0.6943
    },
    "intl_cost_per_share": 0.6811,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -24.3,
+   "settled_at": "2026-12-10T01:48:11.677435+00:00",
+   "topped_up_at": null,
+   "close": 0.675
   },
   {
    "placed_at": "2026-12-09T11:49:45.533461+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Como 1907 win on 2026-12-09?",
@@ -7435,14 +7436,15 @@
     "kalshi": 0.6365
    },
    "intl_cost_per_share": 0.6318,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 39.39,
+   "profit": 15.08,
+   "settled_at": "2026-12-10T01:48:11.677484+00:00",
+   "topped_up_at": null,
+   "close": 0.605
   },
   {
    "placed_at": "2026-12-09T11:49:46.856817+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will FK Shakhtar Donetsk win on 2026-12-09?",
@@ -7472,10 +7474,11 @@
     "kalshi": 0.4373
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -12.15,
+   "settled_at": "2026-12-10T01:48:11.677494+00:00",
+   "topped_up_at": null,
+   "close": 0.395
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 825.7281771816954,
+ "cash": 865.3701249341455,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -13229,7 +13229,7 @@
   },
   {
    "placed_at": "2026-12-09T00:23:09.525060+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will FC Porto win on 2026-12-09?",
@@ -13259,14 +13259,15 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -8.86,
+   "settled_at": "2026-12-10T01:48:12.367240+00:00",
+   "topped_up_at": null,
+   "close": 0.815
   },
   {
    "placed_at": "2026-12-09T11:49:50.392306+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
@@ -13296,14 +13297,15 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 17.65,
+   "profit": 8.87,
+   "settled_at": "2026-12-10T01:48:12.383496+00:00",
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-12-09T11:49:50.942987+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Real Betis Balompi\u00e9 vs. Como 1907: O/U 2.5",
@@ -13332,10 +13334,11 @@
     "prophetx": 0.3669
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 21.99,
+   "profit": 13.92,
+   "settled_at": "2026-12-10T01:48:12.383537+00:00",
+   "topped_up_at": null,
+   "close": 0.405
   }
  ]
 }

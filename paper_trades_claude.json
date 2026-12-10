@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 529.7661803320547,
+ "cash": 528.0224621142387,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -15536,7 +15536,7 @@
   },
   {
    "placed_at": "2026-12-09T11:49:52.032757+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Arsenal FC win on 2026-12-09?",
@@ -15567,14 +15567,15 @@
     "polymarket_us": 0.6068
    },
    "intl_cost_per_share": 0.5922,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 11.05,
+   "profit": 4.63,
+   "settled_at": "2026-12-10T01:48:12.628391+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-12-09T11:49:53.117494+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Arsenal FC vs. Real Madrid CF: O/U 5.5",
@@ -15604,10 +15605,11 @@
     "polymarket_us": 0.9372
    },
    "intl_cost_per_share": 0.9333,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -6.42,
+   "settled_at": "2026-12-10T01:48:12.670962+00:00",
+   "topped_up_at": null,
+   "close": 0.915
   },
   {
    "placed_at": "2026-12-09T11:49:55.388552+00:00",
@@ -15640,6 +15642,80 @@
     "kalshi": 0.5281
    },
    "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-10T01:51:48.835340+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Roque Concei\u00e7\u00e3o",
+   "market": "UFC 335: Roque Concei\u00e7\u00e3o vs. Nilson Rojas (Flyweight, Early Prelims)",
+   "link": "https://polymarket.com/event/ufc-roq1-nilroj-2026-12-12",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x28ca0cba629ac1f4e08325c311bdbd0ebef4be38e8cd2998c0d06b453e1b4145",
+   "token_id": "74113185610946518408391442569024225331342612180750951218354905473579867832952",
+   "outcome_index": 0,
+   "ends": "2026-12-12T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.67,
+   "avg_price": 0.6721,
+   "shares": 9.459918964010487,
+   "cost": 6.4,
+   "fees": 0.0417,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "93abdc14ec26e011049ba837c2b5e6af",
+    "fee_rate": 0.02,
+    "event_id": 10947
+   },
+   "quotes": {
+    "prophetx": 0.6765,
+    "kalshi": 0.6843
+   },
+   "intl_cost_per_share": 0.7007,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-10T01:51:51.103414+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "NIP",
+   "market": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "link": "https://polymarket.com/event/cs2-g2-nip-2026-12-10",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x011c6f3f15e3ed821678a3113714decee5000000000000000000000000000000",
+   "token_id": "502552361023517102230756314287625256444144134239040715517961465258187948033",
+   "outcome_index": 1,
+   "ends": "2026-12-10T09:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.42,
+   "avg_price": 0.42,
+   "shares": 14.62068586804316,
+   "cost": 6.39,
+   "fees": 0.25,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXCS2GAME-26DEC100400NIPG2-NIP",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4371,
+    "polymarket_us": 0.4468
+   },
+   "intl_cost_per_share": 0.4423,
    "payout": null,
    "profit": null,
    "settled_at": null,

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 645.3635008821612,
+ "cash": 690.3486811017124,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -25486,7 +25486,7 @@
   },
   {
    "placed_at": "2026-12-09T00:23:08.676498+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will FC Porto win on 2026-12-09?",
@@ -25516,14 +25516,15 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 0.0,
+   "profit": -7.33,
+   "settled_at": "2026-12-10T01:48:12.094319+00:00",
+   "topped_up_at": null,
+   "close": 0.815
   },
   {
    "placed_at": "2026-12-09T11:49:48.087512+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Arsenal FC win on 2026-12-09?",
@@ -25554,14 +25555,15 @@
     "polymarket_us": 0.6068
    },
    "intl_cost_per_share": 0.5922,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 12.42,
+   "profit": 5.2,
+   "settled_at": "2026-12-10T01:48:12.094360+00:00",
+   "topped_up_at": null,
+   "close": 0.555
   },
   {
    "placed_at": "2026-12-09T11:49:48.794840+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
@@ -25591,14 +25593,15 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 14.49,
+   "profit": 7.27,
+   "settled_at": "2026-12-10T01:48:12.139478+00:00",
+   "topped_up_at": null,
+   "close": 0.485
   },
   {
    "placed_at": "2026-12-09T11:49:49.540977+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Real Betis Balompi\u00e9 vs. Como 1907: O/U 2.5",
@@ -25627,10 +25630,11 @@
     "prophetx": 0.3669
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
-   "topped_up_at": null
+   "payout": 18.07,
+   "profit": 11.44,
+   "settled_at": "2026-12-10T01:48:12.139524+00:00",
+   "topped_up_at": null,
+   "close": 0.405
   }
  ]
 }
