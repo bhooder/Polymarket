@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1193.9478704832104,
+ "cash": 1182.0128121174516,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7479,6 +7479,43 @@
    "settled_at": "2026-12-10T01:48:11.677494+00:00",
    "topped_up_at": null,
    "close": 0.395
+  },
+  {
+   "placed_at": "2026-12-10T16:03:12.462556+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Thunder",
+   "market": "Thunder vs. Suns",
+   "link": "https://polymarket.com/event/nba-okc-phx-2026-12-10",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
+   "token_id": "96577198317843361573227209963136887887243806604031829216072676311730408190337",
+   "outcome_index": 0,
+   "ends": "2026-12-11T02:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 16.2,
+   "traders_entry": 0.59,
+   "avg_price": 0.6,
+   "shares": 19.34176394293126,
+   "cost": 11.94,
+   "fees": 0.33,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC10OKCPHX-OKC",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.6111,
+    "kalshi": 0.6171
+   },
+   "intl_cost_per_share": 0.612,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }

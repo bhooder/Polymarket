@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 528.0224621142387,
+ "cash": 515.3508781110014,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -15686,7 +15686,7 @@
   },
   {
    "placed_at": "2026-12-10T01:51:51.103414+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "NIP",
    "market": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
@@ -15716,6 +15716,79 @@
     "polymarket_us": 0.4468
    },
    "intl_cost_per_share": 0.4423,
+   "payout": 0.0,
+   "profit": -6.39,
+   "settled_at": "2026-12-10T16:00:53.521478+00:00",
+   "topped_up_at": null,
+   "close": 0.405
+  },
+  {
+   "placed_at": "2026-12-10T16:03:20.000992+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Thunder",
+   "market": "Thunder vs. Suns",
+   "link": "https://polymarket.com/event/nba-okc-phx-2026-12-10",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
+   "token_id": "96577198317843361573227209963136887887243806604031829216072676311730408190337",
+   "outcome_index": 0,
+   "ends": "2026-12-11T02:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.6,
+   "avg_price": 0.6,
+   "shares": 10.262645914396886,
+   "cost": 6.34,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC10OKCPHX-OKC",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6175
+   },
+   "intl_cost_per_share": 0.612,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-10T16:03:20.488927+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will FC Energie Cottbus win on 2026-12-12?",
+   "link": "https://polymarket.com/event/bl2-dyn-fce-2026-12-12",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0242af22438b76661f7c5e28d277e41194000300000000000000000000000200",
+   "token_id": "1022446332804076259169572903351382691563419483914906145999081552314328154625",
+   "outcome_index": 1,
+   "ends": "2026-12-12T19:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.78,
+   "avg_price": 0.78,
+   "shares": 7.992303146922016,
+   "cost": 6.33,
+   "fees": 0.1,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXBUNDESLIGA2GAME-26DEC12SGDCOT-COT",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7925
+   },
+   "intl_cost_per_share": 0.7886,
    "payout": null,
    "profit": null,
    "settled_at": null,
