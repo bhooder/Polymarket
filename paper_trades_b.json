@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 594.3045145720848,
+ "cash": 653.9753897992907,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -25638,7 +25638,7 @@
   },
   {
    "placed_at": "2026-12-10T16:03:12.753298+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Be\u015fikta\u015f JK win on 2026-12-10?",
@@ -25667,14 +25667,14 @@
     "kalshi": 0.8783
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.82,
+   "profit": 2.04,
+   "settled_at": "2026-12-11T08:00:50.519629+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:12.959381+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Thunder",
    "market": "Thunder vs. Suns",
@@ -25703,14 +25703,14 @@
     "kalshi": 0.6171
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.95,
+   "profit": 9.17,
+   "settled_at": "2026-12-11T08:00:50.526593+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:13.286565+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will OFI win on 2026-12-10?",
@@ -25740,14 +25740,14 @@
     "polymarket_us": 0.9732
    },
    "intl_cost_per_share": 0.9648,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.19,
+   "profit": 0.41,
+   "settled_at": "2026-12-11T08:00:50.612644+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:13.478587+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Celtic FC win on 2026-12-10?",
@@ -25776,14 +25776,14 @@
     "kalshi": 0.5875
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.78,
+   "settled_at": "2026-12-11T08:00:50.699146+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:13.985932+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will AC Milan win on 2026-12-10?",
@@ -25812,14 +25812,14 @@
     "kalshi": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.77,
+   "settled_at": "2026-12-11T08:00:50.825122+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:14.675554+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Bulls vs. Magic: O/U 219.5",
@@ -25850,14 +25850,14 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.79,
+   "profit": 8.4,
+   "settled_at": "2026-12-11T08:00:50.911935+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:15.909936+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Nuggets vs. Warriors",
@@ -25887,14 +25887,14 @@
     "kalshi": 0.5279
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.39,
+   "settled_at": "2026-12-11T08:00:50.941595+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:16.140392+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "AFC Bournemouth vs. FC Viktoria Plze\u0148: O/U 3.5",
@@ -25923,6 +25923,118 @@
     "polymarket_us": 0.4468
    },
    "intl_cost_per_share": 0.4322,
+   "payout": 16.54,
+   "profit": 9.15,
+   "settled_at": "2026-12-11T08:00:51.096223+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-11T08:04:01.825811+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Udinese Calcio vs. Frosinone Calcio: O/U 2.5",
+   "link": "https://polymarket.com/event/sea-udi-fro-2026-12-11-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 0.959,
+   "condition_id": "0x016340bdc579537d055b034c646ef48729000000000000000000000000000000",
+   "token_id": "627677535988873256746827256736479202517939586259612546607500152554435641345",
+   "outcome_index": 1,
+   "ends": "2026-12-11T19:45:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 11.5,
+   "traders_entry": 0.38,
+   "avg_price": 0.39,
+   "shares": 34.45197748448923,
+   "cost": 14.02,
+   "fees": 0.58,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEATOTAL-26DEC11UDIFRO-3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4068,
+    "polymarket_us": 0.4162
+   },
+   "intl_cost_per_share": 0.4019,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-11T08:04:02.651218+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Frosinone Calcio win on 2026-12-11?",
+   "link": "https://polymarket.com/event/sea-udi-fro-2026-12-11",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0285a1c606ca80d22107f126bdd117357b000300000000000000000000000200",
+   "token_id": "1140732876728510006404695172818619422940939404401992753840793427573529903617",
+   "outcome_index": 1,
+   "ends": "2026-12-11T19:45:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 14.5,
+   "traders_entry": 0.56,
+   "avg_price": 0.57,
+   "shares": 12.432790548354188,
+   "cost": 7.31,
+   "fees": 0.22,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEAGAME-26DEC11UDIFRO-FRO",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5877,
+    "polymarket_us": 0.6068
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-11T08:04:03.847294+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Elche CF vs. Sevilla FC: O/U 2.5",
+   "link": "https://polymarket.com/event/lal-elc-sev-2026-12-11-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d44f7d02ab8381d11ac257b4c25f0fb6000000000000000000000000000000",
+   "token_id": "827433034552194941533910739852918373470793086560996713042351318292204879872",
+   "outcome_index": 0,
+   "ends": "2026-12-11T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 4.1,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 14.106280193236715,
+   "cost": 7.3,
+   "fees": 0.25,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGATOTAL-26DEC11ELCSEV-3",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.51,
+    "kalshi": 0.5177,
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,

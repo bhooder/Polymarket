@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 950.2131696643071,
+ "cash": 970.7342203249822,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2317,7 +2317,7 @@
   },
   {
    "placed_at": "2026-12-10T16:03:21.165125+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Bulls vs. Magic: O/U 219.5",
@@ -2347,9 +2347,9 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.52,
+   "profit": 10.93,
+   "settled_at": "2026-12-11T08:04:10.421160+00:00",
    "topped_up_at": null
   }
  ]

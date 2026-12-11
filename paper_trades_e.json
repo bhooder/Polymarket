@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1056.904968564043,
+ "cash": 1074.203930950554,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -693,7 +693,7 @@
   },
   {
    "placed_at": "2026-12-10T16:03:19.607853+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Thunder",
    "market": "Thunder vs. Suns",
@@ -722,9 +722,9 @@
     "kalshi": 0.6173
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.3,
+   "profit": 6.62,
+   "settled_at": "2026-12-11T08:00:51.262955+00:00",
    "topped_up_at": null
   }
  ]

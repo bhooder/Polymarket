@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 776.0957006357118,
+ "cash": 836.7315718670985,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -13342,7 +13342,7 @@
   },
   {
    "placed_at": "2026-12-10T16:03:16.566812+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Be\u015fikta\u015f JK win on 2026-12-10?",
@@ -13371,14 +13371,14 @@
     "kalshi": 0.8784
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.33,
+   "profit": 2.47,
+   "settled_at": "2026-12-11T08:00:51.187865+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:16.966667+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Thunder",
    "market": "Thunder vs. Suns",
@@ -13408,14 +13408,14 @@
     "kalshi": 0.6169
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 28.94,
+   "profit": 11.09,
+   "settled_at": "2026-12-11T08:00:51.193956+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:17.212805+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will OFI win on 2026-12-10?",
@@ -13445,14 +13445,14 @@
     "polymarket_us": 0.9732
    },
    "intl_cost_per_share": 0.9648,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.18,
+   "profit": 0.26,
+   "settled_at": "2026-12-11T08:00:51.221850+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:17.379336+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Celtic FC win on 2026-12-10?",
@@ -13481,14 +13481,14 @@
     "kalshi": 0.5874
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -17.86,
+   "settled_at": "2026-12-11T08:00:51.227932+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:17.670316+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AC Milan win on 2026-12-10?",
@@ -13517,14 +13517,14 @@
     "kalshi": 0.518
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.93,
+   "settled_at": "2026-12-11T08:00:51.233880+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:18.207998+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Bulls vs. Magic: O/U 219.5",
@@ -13555,14 +13555,14 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 19.09,
+   "profit": 10.16,
+   "settled_at": "2026-12-11T08:00:51.240337+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-10T16:03:19.010757+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Nuggets vs. Warriors",
@@ -13591,6 +13591,44 @@
     "kalshi": 0.5277
    },
    "intl_cost_per_share": 0.5225,
+   "payout": 0.0,
+   "profit": -8.92,
+   "settled_at": "2026-12-11T08:00:51.245365+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-11T08:04:04.992165+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Udinese Calcio vs. Frosinone Calcio: O/U 2.5",
+   "link": "https://polymarket.com/event/sea-udi-fro-2026-12-11-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 0.959,
+   "condition_id": "0x016340bdc579537d055b034c646ef48729000000000000000000000000000000",
+   "token_id": "627677535988873256746827256736479202517939586259612546607500152554435641345",
+   "outcome_index": 1,
+   "ends": "2026-12-11T19:45:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 11.5,
+   "traders_entry": 0.38,
+   "avg_price": 0.3876,
+   "shares": 43.074421810384436,
+   "cost": 16.9,
+   "fees": 0.2045,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "22134564d961096fc3c38ead3321c566",
+    "fee_rate": 0.02,
+    "event_id": 1704814762
+   },
+   "quotes": {
+    "prophetx": 0.3923,
+    "kalshi": 0.4069,
+    "polymarket_us": 0.4162
+   },
+   "intl_cost_per_share": 0.4019,
    "payout": null,
    "profit": null,
    "settled_at": null,
