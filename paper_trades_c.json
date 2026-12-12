@@ -13598,7 +13598,7 @@
   },
   {
    "placed_at": "2026-12-11T08:04:04.992165+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Udinese Calcio vs. Frosinone Calcio: O/U 2.5",
@@ -13629,9 +13629,9 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -16.9,
+   "settled_at": "2026-12-12T01:25:08.910848+00:00",
    "topped_up_at": null
   }
  ]

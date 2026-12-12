@@ -25930,7 +25930,7 @@
   },
   {
    "placed_at": "2026-12-11T08:04:01.825811+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Udinese Calcio vs. Frosinone Calcio: O/U 2.5",
@@ -25960,14 +25960,14 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.02,
+   "settled_at": "2026-12-12T01:25:08.648260+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-11T08:04:02.651218+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Frosinone Calcio win on 2026-12-11?",
@@ -25997,14 +25997,14 @@
     "polymarket_us": 0.6068
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.31,
+   "settled_at": "2026-12-12T01:25:08.676923+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-11T08:04:03.847294+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Elche CF vs. Sevilla FC: O/U 2.5",
@@ -26035,9 +26035,9 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.3,
+   "settled_at": "2026-12-12T01:25:08.709373+00:00",
    "topped_up_at": null
   }
  ]
