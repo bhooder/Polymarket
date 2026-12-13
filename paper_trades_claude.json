@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 456.27872940229537,
+ "cash": 468.8239394038836,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -16124,7 +16124,7 @@
   },
   {
    "placed_at": "2026-12-12T16:05:12.313538+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "SSC Napoli vs. AC Milan: O/U 2.5",
@@ -16153,9 +16153,9 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-13T22:02:06.680355+00:00",
    "topped_up_at": null
   },
   {
@@ -16638,7 +16638,7 @@
   },
   {
    "placed_at": "2026-12-13T06:25:55.308079+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Virginia Cavaliers",
    "market": "Spread: Virginia Cavaliers (-28.5)",
@@ -16667,9 +16667,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.55,
+   "profit": 6.31,
+   "settled_at": "2026-12-13T22:02:07.007391+00:00",
    "topped_up_at": null
   }
  ],

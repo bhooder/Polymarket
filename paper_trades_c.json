@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 787.7653001050377,
+ "cash": 832.4130416068286,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -13928,7 +13928,7 @@
   },
   {
    "placed_at": "2026-12-13T06:25:43.230271+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Manchester United FC win on 2026-12-13?",
@@ -13957,14 +13957,14 @@
     "kalshi": 0.5675
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 30.88,
+   "profit": 13.36,
+   "settled_at": "2026-12-13T22:02:06.225894+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-13T06:25:43.633064+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AFC Bournemouth win on 2026-12-13?",
@@ -13993,14 +13993,14 @@
     "kalshi": 0.8406
    },
    "intl_cost_per_share": 0.8371,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.42,
+   "profit": 1.66,
+   "settled_at": "2026-12-13T22:02:06.241966+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-13T06:25:44.562487+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Jets",
    "market": "Broncos vs. Jets",
@@ -14031,14 +14031,14 @@
     "kalshi": 0.4271
    },
    "intl_cost_per_share": 0.4221,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.76,
+   "settled_at": "2026-12-13T22:02:06.307040+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-13T06:25:45.602739+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bears",
    "market": "Spread: Bears (-14.5)",
@@ -14069,14 +14069,14 @@
     "polymarket_us": 0.5871
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.76,
+   "settled_at": "2026-12-13T22:02:06.321880+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-13T06:25:46.548029+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AC Milan win on 2026-12-13?",
@@ -14106,6 +14106,42 @@
     "kalshi": 0.7249
    },
    "intl_cost_per_share": 0.7105,
+   "payout": 12.11,
+   "profit": 3.35,
+   "settled_at": "2026-12-13T22:02:06.389515+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-13T22:05:01.743167+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will CD Guadalajara win on 2026-12-13?",
+   "link": "https://polymarket.com/event/mex-gua-caz-2026-12-13",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02035b360733e63c27f9fad10c790d73f0000300000000000000000000000000",
+   "token_id": "910555753874082095316853583556886350568684368511476079080463094976866156545",
+   "outcome_index": 1,
+   "ends": "2026-12-14T02:07:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.1,
+   "traders_entry": 0.56,
+   "avg_price": 0.54,
+   "shares": 15.716161811879696,
+   "cost": 8.77,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLIGAMXGAME-26DEC13CDGCRA-CDG",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5578
+   },
+   "intl_cost_per_share": 0.5524,
    "payout": null,
    "profit": null,
    "settled_at": null,
