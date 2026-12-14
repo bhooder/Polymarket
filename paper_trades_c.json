@@ -14113,7 +14113,7 @@
   },
   {
    "placed_at": "2026-12-13T22:05:01.743167+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will CD Guadalajara win on 2026-12-13?",
@@ -14142,9 +14142,9 @@
     "kalshi": 0.5578
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.77,
+   "settled_at": "2026-12-14T09:57:52.040052+00:00",
    "topped_up_at": null
   }
  ]

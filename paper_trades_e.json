@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1074.203930950554,
+ "cash": 1063.4720769071614,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -725,6 +725,43 @@
    "payout": 17.3,
    "profit": 6.62,
    "settled_at": "2026-12-11T08:00:51.262955+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-14T10:00:57.874015+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Hull City AFC win on 2026-12-14?",
+   "link": "https://polymarket.com/event/epl-hul-tot-2026-12-14",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02daab52419e48a8806118f6f475d85420000300000000000000000000000000",
+   "token_id": "1290980773539561599066455610082941609089612607976536915715796146325586706433",
+   "outcome_index": 1,
+   "ends": "2026-12-14T20:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 48.7,
+   "traders_entry": 0.8,
+   "avg_price": 0.8,
+   "shares": 13.227317554240631,
+   "cost": 10.73,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC14HULTOT-HUL",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8113,
+    "polymarket_us": 0.8176
+   },
+   "intl_cost_per_share": 0.8177,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

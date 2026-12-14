@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 652.3257911651372,
+ "cash": 662.6914831729345,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -26626,7 +26626,7 @@
   },
   {
    "placed_at": "2026-12-13T06:25:39.708183+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Spurs",
    "market": "Clippers vs. Spurs",
@@ -26656,9 +26656,9 @@
     "kalshi": 0.7156
    },
    "intl_cost_per_share": 0.7105,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.37,
+   "profit": 3.01,
+   "settled_at": "2026-12-14T09:57:51.699862+00:00",
    "topped_up_at": null
   },
   {
@@ -26774,7 +26774,7 @@
   },
   {
    "placed_at": "2026-12-13T22:04:59.940195+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will CD Guadalajara win on 2026-12-13?",
@@ -26803,9 +26803,9 @@
     "kalshi": 0.5576
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.59,
+   "settled_at": "2026-12-14T09:57:51.781506+00:00",
    "topped_up_at": null
   }
  ]
