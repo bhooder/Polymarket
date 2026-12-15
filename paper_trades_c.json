@@ -13891,7 +13891,7 @@
   },
   {
    "placed_at": "2026-12-12T16:05:08.991957+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Tottenham Hotspur FC win on 2026-12-14?",
@@ -13921,9 +13921,9 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.63,
+   "settled_at": "2026-12-15T07:31:44.736543+00:00",
    "topped_up_at": null
   },
   {
