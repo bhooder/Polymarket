@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1177.9345760603828,
+ "cash": 1200.930233939101,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7557,7 +7557,7 @@
   },
   {
    "placed_at": "2026-12-15T07:33:42.172960+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Tulsa",
    "market": "Spread: Tulsa (-4.5)",
@@ -7587,9 +7587,9 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.0,
+   "profit": 11.1,
+   "settled_at": "2026-12-16T03:07:52.519235+00:00",
    "topped_up_at": null
   }
  ]

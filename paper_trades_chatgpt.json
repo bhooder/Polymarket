@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 970.7342203249822,
+ "cash": 961.0242203249821,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2350,6 +2350,44 @@
    "payout": 20.52,
    "profit": 10.93,
    "settled_at": "2026-12-11T08:04:10.421160+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T03:10:03.941264+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Trail Blazers",
+   "market": "Nuggets vs. Trail Blazers",
+   "link": "https://polymarket.com/event/nba-den-por-2026-12-15",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x6c4147a4e23b69b1e16b246950eb02a86d9fd5ae90fc7631b1f39768287d2517",
+   "token_id": "72420773589657708176131664277664398829069826981063618767241788325833355971589",
+   "outcome_index": 1,
+   "ends": "2026-12-16T04:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 11.4,
+   "traders_entry": 0.45,
+   "avg_price": 0.4484,
+   "shares": 21.4170402732192,
+   "cost": 9.71,
+   "fees": 0.1059,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "917b1d249dd0b6f3752560309796e087",
+    "fee_rate": 0.02,
+    "event_id": 1704872327
+   },
+   "quotes": {
+    "prophetx": 0.4534,
+    "kalshi": 0.4673,
+    "polymarket_us": 0.4772
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
