@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 789.4315808732273,
+ "cash": 792.7557602234133,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14149,7 +14149,7 @@
   },
   {
    "placed_at": "2026-12-16T14:22:43.475142+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Sunderland AFC: O/U 2.5",
@@ -14178,14 +14178,14 @@
     "kalshi": 0.4876
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.62,
+   "profit": 9.03,
+   "settled_at": "2026-12-16T22:15:06.451438+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T14:22:44.690470+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will BK H\u00e4cken FF win on 2026-12-16?",
@@ -14214,14 +14214,14 @@
     "polymarket_us": 0.9911
    },
    "intl_cost_per_share": 0.9838,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.35,
+   "profit": 0.15,
+   "settled_at": "2026-12-16T22:15:06.485633+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T14:22:45.361812+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Oud-Heverlee Leuven Women win on 2026-12-16?",
@@ -14251,14 +14251,14 @@
     "polymarket_us": 0.9911
    },
    "intl_cost_per_share": 0.9829,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.75,
+   "profit": 0.15,
+   "settled_at": "2026-12-16T22:15:06.496973+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T14:22:46.605967+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Liverpool FC win on 2026-12-16?",
@@ -14287,6 +14287,115 @@
     "kalshi": 0.5375
    },
    "intl_cost_per_share": 0.5225,
+   "payout": 0.0,
+   "profit": -8.59,
+   "settled_at": "2026-12-16T22:15:06.506046+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T22:17:14.002319+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Warriors",
+   "market": "Warriors vs. Pacers",
+   "link": "https://polymarket.com/event/nba-gsw-ind-2026-12-16",
+   "market_type": "moneyline",
+   "size_multiplier": 0.879,
+   "condition_id": "0x1951d258087bdaf00e0c25407ade527d5698d7aa2e890fb9623198367081ffa9",
+   "token_id": "98907593001477892954204136796949476549701879116258810649096918247603003966850",
+   "outcome_index": 0,
+   "ends": "2026-12-17T00:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 5.1,
+   "traders_entry": 0.38,
+   "avg_price": 0.35,
+   "shares": 41.31994261119082,
+   "cost": 15.12,
+   "fees": 0.66,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC16GSWIND-GSW",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.366
+   },
+   "intl_cost_per_share": 0.3614,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T22:17:14.216620+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Over",
+   "market": "Clippers vs. Hornets: O/U 212.5",
+   "link": "https://polymarket.com/event/nba-lac-cha-2026-12-16",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0xe443446dce054a2150423b9ccccb8b49c4c798cec88ba8d3874d7f52b2ed2a03",
+   "token_id": "85260645860049332745716698569112636761761279059223839612897648285519904065446",
+   "outcome_index": 0,
+   "ends": "2026-12-17T00:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 2.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.46,
+   "shares": 35.3153138363799,
+   "cost": 17.21,
+   "fees": 0.965,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nba-lac-cha-2026-12-16-212pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T22:17:14.488108+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Nets",
+   "market": "Mavericks vs. Nets",
+   "link": "https://polymarket.com/event/nba-dal-bkn-2026-12-16",
+   "market_type": "moneyline",
+   "size_multiplier": 0.939,
+   "condition_id": "0x7fb9e8ec739ac0fdfabb812fc2cc6ae13d0f6ee8573144e77db2377f72fe3e81",
+   "token_id": "40251181554589931174832160415932600087057850584069134012807518106202127645661",
+   "outcome_index": 1,
+   "ends": "2026-12-17T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 0.8,
+   "traders_entry": 0.38,
+   "avg_price": 0.38,
+   "shares": 20.35350019672528,
+   "cost": 8.07,
+   "fees": 0.34,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC16DALBKN-BKN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3967,
+    "polymarket_us": 0.4059
+   },
+   "intl_cost_per_share": 0.3918,
    "payout": null,
    "profit": null,
    "settled_at": null,

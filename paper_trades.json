@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1188.9295078760406,
+ "cash": 1213.5480739676586,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7594,7 +7594,7 @@
   },
   {
    "placed_at": "2026-12-16T14:22:34.526675+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Sunderland AFC: O/U 2.5",
@@ -7623,9 +7623,9 @@
     "kalshi": 0.4875
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 24.62,
+   "profit": 12.62,
+   "settled_at": "2026-12-16T22:15:05.931185+00:00",
    "topped_up_at": null
   }
  ]
