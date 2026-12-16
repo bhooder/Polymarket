@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 495.7629946693046,
+ "cash": 463.021202416462,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -16971,7 +16971,7 @@
   },
   {
    "placed_at": "2026-12-15T07:33:42.849562+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Cavaliers",
    "market": "Spurs vs. Cavaliers",
@@ -17000,9 +17000,9 @@
     "kalshi": 0.3864
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.12,
+   "settled_at": "2026-12-16T14:19:22.986104+00:00",
    "topped_up_at": null
   },
   {
@@ -17327,6 +17327,187 @@
    },
    "quotes": {
     "kalshi": 0.4781
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:49.616899+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "South Florida Bulls",
+   "market": "Spread: Alabama Crimson Tide (-7.5)",
+   "link": "https://polymarket.com/event/cbb-ala-sfl-2026-12-16",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x5a0385d010bc3d4af7c8436f93019fac0771d3ed554ecc2a1df476168b01ac1e",
+   "token_id": "2338873711706055368880633736113573660410262435374683761441466962082548631353",
+   "outcome_index": 1,
+   "ends": "2026-12-17T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.49,
+   "shares": 12.65727387442052,
+   "cost": 6.55,
+   "fees": 0.3479,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-ala-sfl-2026-12-16-neg-7pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.5025,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:52.038349+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "South Alabama vs. Fresno State: O/U 55.5",
+   "link": "https://polymarket.com/event/cfb-sala-frest-2026-12-16",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b8a63977dfe0601216afb3b75637a76d000000000000000000000000000000",
+   "token_id": "778559947737276510988008065732221765702379176189523166982080447848481030144",
+   "outcome_index": 0,
+   "ends": "2026-12-17T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.4651,
+   "shares": 13.933444546709618,
+   "cost": 6.55,
+   "fees": 0.0693,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "b5575c5a247fd966b902d73002f78cab",
+    "fee_rate": 0.02,
+    "event_id": 1704803572
+   },
+   "quotes": {
+    "prophetx": 0.4701
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:52.626528+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Louisiana Tech Bulldogs vs. Troy Trojans: O/U 132.5",
+   "link": "https://polymarket.com/event/cbb-loutch-troy-2026-12-16",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x1701c57e843e1b3cb3039d4fe929078bfef4733248b935cadcc8cf2531d2682d",
+   "token_id": "92768264712323019360449532041565411567172497270259085653632246250658152345001",
+   "outcome_index": 0,
+   "ends": "2026-12-17T01:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.53,
+   "avg_price": 0.49,
+   "shares": 12.65727387442052,
+   "cost": 6.55,
+   "fees": 0.3479,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-loutch-troy-2026-12-16-132pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:53.211243+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Albany Great Danes vs. St. Bonaventure Bonnies: O/U 147.5",
+   "link": "https://polymarket.com/event/cbb-albny-stbon-2026-12-16",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x277ed9845181de39fb892235da2ea91d5cd8336594eeaca510fc94b5810668d0",
+   "token_id": "68148688870916770706949825973683833380024761680214387338726704913212173005883",
+   "outcome_index": 1,
+   "ends": "2026-12-17T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.59,
+   "avg_price": 0.59,
+   "shares": 10.62261497967107,
+   "cost": 6.55,
+   "fees": 0.2827,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-albny-stbon-2026-12-16-147pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.6166
+   },
+   "intl_cost_per_share": 0.6172,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:54.601030+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Knicks",
+   "market": "Spread: Knicks (-7.5)",
+   "link": "https://polymarket.com/event/nba-nyk-nop-2026-12-16",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0xf6952ef7b445a497be3db7895a720d8f1bad40f74ef18a6fef676ff5164c3475",
+   "token_id": "75554893519428144968198412153655495326443151469494627564346028870529294025878",
+   "outcome_index": 0,
+   "ends": "2026-12-17T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 13.699548375744678,
+   "cost": 6.54,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC16NYKNOP-NYK8",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4775
    },
    "intl_cost_per_share": 0.4724,
    "payout": null,

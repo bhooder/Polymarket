@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 961.0242203249821,
+ "cash": 951.4176394745338,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2354,7 +2354,7 @@
   },
   {
    "placed_at": "2026-12-16T03:10:03.941264+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Trail Blazers",
    "market": "Nuggets vs. Trail Blazers",
@@ -2385,6 +2385,42 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
+   "payout": 0.0,
+   "profit": -9.71,
+   "settled_at": "2026-12-16T14:22:55.211828+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:55.709526+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Crystal Palace FC vs. Sunderland AFC: O/U 2.5",
+   "link": "https://polymarket.com/event/efl-cry-sun-2026-12-16-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x012ac4f94ae13df8fee6cded3ad305dd88000000000000000000000000000000",
+   "token_id": "527879888500418402242117117074503317472823988351219177477929935540089520129",
+   "outcome_index": 1,
+   "ends": "2026-12-16T19:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 16.8,
+   "traders_entry": 0.49,
+   "avg_price": 0.47,
+   "shares": 19.694852873294398,
+   "cost": 9.61,
+   "fees": 0.35,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEFLCUPTOTAL-26DEC16CRYSUN-3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4878
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,

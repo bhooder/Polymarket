@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 662.6914831729345,
+ "cash": 620.0505461169425,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -26806,6 +26806,151 @@
    "payout": 0.0,
    "profit": -14.59,
    "settled_at": "2026-12-14T09:57:51.781506+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:36.546281+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Crystal Palace FC vs. Sunderland AFC: O/U 2.5",
+   "link": "https://polymarket.com/event/efl-cry-sun-2026-12-16-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x012ac4f94ae13df8fee6cded3ad305dd88000000000000000000000000000000",
+   "token_id": "527879888500418402242117117074503317472823988351219177477929935540089520129",
+   "outcome_index": 1,
+   "ends": "2026-12-16T19:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 16.8,
+   "traders_entry": 0.49,
+   "avg_price": 0.47,
+   "shares": 29.152485346824314,
+   "cost": 14.21,
+   "fees": 0.51,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEFLCUPTOTAL-26DEC16CRYSUN-3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4875
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:37.660655+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will BK H\u00e4cken FF win on 2026-12-16?",
+   "link": "https://polymarket.com/event/uwcl-oly-bhf-2026-12-16",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02f5740c1bbb891520d3ee8b833fa80193000300000000000000000000000200",
+   "token_id": "1338304157053404144943523275987459606144070367122626772538135081698711306753",
+   "outcome_index": 1,
+   "ends": "2026-12-16T20:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 7.1,
+   "traders_entry": 0.99,
+   "avg_price": 0.99,
+   "shares": 14.347853724539371,
+   "cost": 14.22,
+   "fees": 0.0156,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "atc-uwcl-oly-bhf-2026-12-16-bhf",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.9911
+   },
+   "intl_cost_per_share": 0.9838,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:38.521105+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Oud-Heverlee Leuven Women win on 2026-12-16?",
+   "link": "https://polymarket.com/event/uwcl-ohl-che-2026-12-16",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x021f06d1d01c737919c34d86874e17d4d1000300000000000000000000000000",
+   "token_id": "959445023198257625827419789461434216693186560162589542142619044999023558657",
+   "outcome_index": 1,
+   "ends": "2026-12-16T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 24.6,
+   "traders_entry": 0.98,
+   "avg_price": 0.98,
+   "shares": 7.234769282188609,
+   "cost": 7.1,
+   "fees": 0.01,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXUCLWGAME-26DEC16OHLCFC-OHL",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9814,
+    "polymarket_us": 0.9911
+   },
+   "intl_cost_per_share": 0.9829,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-16T14:22:41.204005+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Liverpool FC win on 2026-12-16?",
+   "link": "https://polymarket.com/event/efl-liv-bor-2026-12-16",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02ebcf210ccbb82b0b2de04e32d7f84218000300000000000000000000000000",
+   "token_id": "1321264309909031559970204455920669323111262684391267555144686267380571045889",
+   "outcome_index": 1,
+   "ends": "2026-12-16T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.2,
+   "traders_entry": 0.51,
+   "avg_price": 0.52,
+   "shares": 13.209990473922362,
+   "cost": 7.11,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEFLCUPGAME-26DEC16LFCBOU-LFC",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5382
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
