@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 759.9586741439246,
+ "cash": 751.7644031336317,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14471,6 +14471,42 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T15:46:23.234835+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Real \u00c1vila CF win on 2026-12-17?",
+   "link": "https://polymarket.com/event/cdr-rea-rma-2026-12-17",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02c7b084d756f7644a4f96ec5878b7138c000300000000000000000000000000",
+   "token_id": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
+   "outcome_index": 1,
+   "ends": "2026-12-17T20:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 10.1,
+   "traders_entry": 0.98,
+   "avg_price": 0.99,
+   "shares": 8.266940414437165,
+   "cost": 8.19,
+   "fees": 0.01,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXCOPADELREYGAME-26DEC17REARMA-REA",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9912
+   },
+   "intl_cost_per_share": 0.9842,
    "payout": null,
    "profit": null,
    "settled_at": null,

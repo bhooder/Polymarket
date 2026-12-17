@@ -1,0 +1,11 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+e7e07caf9526,2026-12-17T15:46:28Z,status_change,0x02b4401ae7,0x02b4401ae7ead14477e944f79e9db07ce9ab7092,alohaa,105,91973.05338999993,16255421.475017,scanned,off_board,,0.0,0.4,0,0,0,0
+141c56e3ca1b,2026-12-17T15:46:28Z,status_change,0x2d6ac4f703,0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add,GC-P,175,51300.08474832239,8333686.492889003,scanned,off_board,,0.0,0.2,0,34520.5418,61,28
+ee96b499b28d,2026-12-17T15:46:28Z,status_change,0xe8d7839716,0xe8d78397160e13edc306a63b1d88c9c1f3dd1252,coinlaundry,179,50661.448824857,247909.18460599997,scanned,,,0.0,0.3,0,30882.4337,2,0
+127b35aef9eb,2026-12-17T15:46:28Z,status_change,0xe5502f3b03,0xe5502f3b033ebcd64233b5ffc43c44c24170be3f,ferdinand2,192,46029.05495996751,3229371.285414052,scanned,off_board,,0.0,252.7,1,25684.0,28,0
+750cf61c3739,2026-12-17T15:46:28Z,status_change,0x8546a601f7,0x8546a601f7c7cc3dae7141f20b0e09e42bbf35b8,HVAB,198,45015.45275028976,2666679.9909109985,scanned,off_board,,0.0,1.1,0,1821.1752,1,0
+9ebbaff36089,2026-12-17T15:46:28Z,status_change,0x277ba20ae1,0x277ba20ae11cd6a022e2f087dc7ee3835ab031fa,,,,,off_board,scanned,,,,,,,
+3f51b4a1d1d5,2026-12-17T15:46:28Z,status_change,0x8ba27b7c9d,0x8ba27b7c9de2b6367f986bff5f9c8049204c1650,,,,,off_board,scanned,,,,,,,
+5ea617df389e,2026-12-17T15:46:28Z,status_change,0xb9c83c0c35,0xb9c83c0c351242edfae496a23f3072682cbe1c32,,,,,off_board,scanned,,,,,,,
+688d199d16f0,2026-12-17T15:46:28Z,status_change,0xc0f89d4e30,0xc0f89d4e30b3ab40ab1f1979ebdcf8a02c39ae2e,,,,,off_board,scanned,,,,,,,
+2938c582647a,2026-12-17T15:46:28Z,status_change,0xc289082ddb,0xc289082ddba5a95e95efa216adbed7cc8ab4ab37,,,,,off_board,scanned,,,,,,,
