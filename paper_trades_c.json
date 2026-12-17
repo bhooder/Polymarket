@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 792.7557602234133,
+ "cash": 759.9586741439246,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14366,7 +14366,7 @@
   },
   {
    "placed_at": "2026-12-16T22:17:14.488108+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Nets",
    "market": "Mavericks vs. Nets",
@@ -14396,6 +14396,81 @@
     "polymarket_us": 0.4059
    },
    "intl_cost_per_share": 0.3918,
+   "payout": 0.0,
+   "profit": -8.07,
+   "settled_at": "2026-12-17T08:53:56.298023+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T08:57:08.704246+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Abha Saudi Club win on 2026-12-17?",
+   "link": "https://polymarket.com/event/spl-hil-abh-2026-12-17",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02b85d5c6147efd1c8a37d5f7691482024000300000000000000000000000200",
+   "token_id": "1230369910055985766450051650281451141968383610240779120260590723018937860609",
+   "outcome_index": 1,
+   "ends": "2026-12-17T16:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 6.9,
+   "traders_entry": 0.98,
+   "avg_price": 0.98,
+   "shares": 16.701108244376236,
+   "cost": 16.4,
+   "fees": 0.03,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSAUDIPLGAME-26DEC17HILABH-ABH",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9818,
+    "polymarket_us": 0.9822
+   },
+   "intl_cost_per_share": 0.981,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T08:57:09.555654+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Nuggets",
+   "market": "Spread: Nuggets (-5.5)",
+   "link": "https://polymarket.com/event/nba-atl-den-2026-12-17",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x011dee2e70229ff3d1577322223ba73eec000000000000000000000000000000",
+   "token_id": "505195281059142866275514963885706138051791361990331036880561436384108216320",
+   "outcome_index": 0,
+   "ends": "2026-12-18T02:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 8.2,
+   "traders_entry": 0.49,
+   "avg_price": 0.4808,
+   "shares": 33.761400837457174,
+   "cost": 16.4,
+   "fees": 0.1686,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "2065f8796f267da9099f8e52d9ff8c30",
+    "fee_rate": 0.02,
+    "event_id": 1704874749
+   },
+   "quotes": {
+    "prophetx": 0.4858,
+    "kalshi": 0.4976,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
