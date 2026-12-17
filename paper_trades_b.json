@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 583.9638455118014,
+ "cash": 570.4928497151312,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27213,7 +27213,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:05.843924+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Real \u00c1vila CF win on 2026-12-17?",
@@ -27242,9 +27242,9 @@
     "kalshi": 0.9907
    },
    "intl_cost_per_share": 0.9857,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.72,
+   "profit": 0.13,
+   "settled_at": "2026-12-17T23:34:20.934317+00:00",
    "topped_up_at": null
   },
   {
@@ -27392,6 +27392,116 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T23:36:48.963330+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Maple Leafs vs. Devils: O/U 6.5",
+   "link": "https://polymarket.com/event/nhl-tor-nj-2026-12-17",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01dcf4241857b261190a5cfbbe92ad895c000000000000000000000000000000",
+   "token_id": "842704202064779224500662259011401129687637382611530453343516610989662404609",
+   "outcome_index": 1,
+   "ends": "2026-12-18T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 0.9,
+   "traders_entry": 0.53,
+   "avg_price": 0.54,
+   "shares": 24.381579797196924,
+   "cost": 13.6,
+   "fees": 0.43,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLTOTAL-26DEC17TORNJ-7",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5576,
+    "polymarket_us": 0.5673
+   },
+   "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T23:36:49.208941+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "49ers",
+   "market": "49ers vs. Chargers",
+   "link": "https://polymarket.com/event/nfl-sf-lac-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01558270408a8adc34cadb8e10b2f059ea000000000000000000000000000000",
+   "token_id": "603395102425518264274125243030227536843831474177943596796989090321798266880",
+   "outcome_index": 0,
+   "ends": "2026-12-18T01:15:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 41.8,
+   "traders_entry": 0.84,
+   "avg_price": 0.82,
+   "shares": 8.177451910801944,
+   "cost": 6.8,
+   "fees": 0.09,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLGAME-26DEC17SFLAC-SF",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.831
+   },
+   "intl_cost_per_share": 0.8274,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T23:36:50.175114+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Trail Blazers vs. Pacers: O/U 225.5",
+   "link": "https://polymarket.com/event/nba-por-ind-2026-12-17",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010850951fd484f87f9112a208ea537007000000000000000000000000000000",
+   "token_id": "467003785193396572492610147825524726634573596946781569538699892210723192833",
+   "outcome_index": 1,
+   "ends": "2026-12-18T00:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.6,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 13.930005313507182,
+   "cost": 6.8,
+   "fees": 0.25,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC17PORIND-226",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4879,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
