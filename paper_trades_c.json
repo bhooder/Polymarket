@@ -14294,7 +14294,7 @@
   },
   {
    "placed_at": "2026-12-16T22:17:14.002319+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Warriors",
    "market": "Warriors vs. Pacers",
@@ -14323,14 +14323,14 @@
     "kalshi": 0.366
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -15.12,
+   "settled_at": "2026-12-17T02:34:50.146216+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T22:17:14.216620+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Clippers vs. Hornets: O/U 212.5",
@@ -14359,9 +14359,9 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -17.21,
+   "settled_at": "2026-12-17T02:34:50.210536+00:00",
    "topped_up_at": null
   },
   {

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 601.4855500329758,
+ "cash": 614.8625679812501,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -26955,7 +26955,7 @@
   },
   {
    "placed_at": "2026-12-16T22:17:10.993166+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Warriors",
    "market": "Warriors vs. Pacers",
@@ -26984,14 +26984,14 @@
     "kalshi": 0.3662
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.65,
+   "settled_at": "2026-12-17T02:34:49.754580+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T22:17:11.527450+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Clippers vs. Hornets: O/U 212.5",
@@ -27021,14 +27021,14 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.39,
+   "settled_at": "2026-12-17T02:34:49.754627+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-16T22:17:11.951482+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Magic",
    "market": "Cavaliers vs. Magic",
@@ -27058,9 +27058,9 @@
     "polymarket_us": 0.5871
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -14.38,
+   "settled_at": "2026-12-17T02:34:49.785322+00:00",
    "topped_up_at": null
   },
   {
@@ -27103,7 +27103,7 @@
   },
   {
    "placed_at": "2026-12-16T22:17:13.051600+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Hornets",
    "market": "Spread: Hornets (-3.5)",
@@ -27133,9 +27133,9 @@
     "kalshi": 0.538
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.38,
+   "profit": 6.19,
+   "settled_at": "2026-12-17T02:34:49.895685+00:00",
    "topped_up_at": null
   },
   {
