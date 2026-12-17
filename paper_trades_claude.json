@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 488.1570540048989,
+ "cash": 475.3692954383207,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -17892,7 +17892,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:10.780776+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Abha Saudi Club win on 2026-12-17?",
@@ -17922,9 +17922,9 @@
     "polymarket_us": 0.9822
    },
    "intl_cost_per_share": 0.981,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 6.56,
+   "profit": 0.12,
+   "settled_at": "2026-12-17T20:03:28.850985+00:00",
    "topped_up_at": null
   },
   {
@@ -18032,6 +18032,117 @@
    "quotes": {
     "prophetx": 0.4952,
     "polymarket_us": 0.5044
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:07:06.186473+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Texas A&M Aggies",
+   "market": "Spread: Texas A&M Aggies (-43.5)",
+   "link": "https://polymarket.com/event/cbb-holy-txam-2026-12-17",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01143b8276565f4ce2a69d0e89d89f5729000000000000000000000000000000",
+   "token_id": "488060510168743354415174800166785621529186414693584895290457273795994451968",
+   "outcome_index": 0,
+   "ends": "2026-12-18T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.5141,
+   "shares": 11.909393028846154,
+   "cost": 6.45,
+   "fees": 0.3272,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-holy-txam-2026-12-17-pos-43pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.5333,
+    "polymarket_us": 0.5416
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:07:07.951684+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "49ers",
+   "market": "49ers vs. Chargers",
+   "link": "https://polymarket.com/event/nfl-sf-lac-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01558270408a8adc34cadb8e10b2f059ea000000000000000000000000000000",
+   "token_id": "603395102425518264274125243030227536843831474177943596796989090321798266880",
+   "outcome_index": 0,
+   "ends": "2026-12-18T01:15:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.83,
+   "avg_price": 0.8198,
+   "shares": 7.8393325704815835,
+   "cost": 6.45,
+   "fees": 0.0232,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "c8b6c617eecb5660ea774ebc56f95fb4",
+    "fee_rate": 0.02,
+    "event_id": 1700061796
+   },
+   "quotes": {
+    "prophetx": 0.8228,
+    "kalshi": 0.8316
+   },
+   "intl_cost_per_share": 0.8274,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:07:09.346584+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Mavericks vs. 76ers: O/U 225.5",
+   "link": "https://polymarket.com/event/nba-dal-phi-2026-12-17",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x012154b81134f585efc8b5e895dfce1573000000000000000000000000000000",
+   "token_id": "511203510856365292490949029992441647733063030423067688668190450132482785280",
+   "outcome_index": 0,
+   "ends": "2026-12-18T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.4739,
+   "shares": 13.467800862958448,
+   "cost": 6.45,
+   "fees": 0.0672,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "5a9340bdf3f4b19c1d837eccff43bcfc",
+    "fee_rate": 0.02,
+    "event_id": 1704874747
+   },
+   "quotes": {
+    "prophetx": 0.4789,
+    "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
    "payout": null,

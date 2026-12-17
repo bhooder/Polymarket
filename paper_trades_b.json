@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 590.5093248282026,
+ "cash": 583.9638455118014,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27176,7 +27176,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:05.459712+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Abha Saudi Club win on 2026-12-17?",
@@ -27206,9 +27206,9 @@
     "polymarket_us": 0.9822
    },
    "intl_cost_per_share": 0.981,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.85,
+   "profit": 0.26,
+   "settled_at": "2026-12-17T20:03:28.080298+00:00",
    "topped_up_at": null
   },
   {
@@ -27280,6 +27280,118 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:06:57.537439+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Manchester United FC win on 2026-12-20?",
+   "link": "https://polymarket.com/event/epl-ars-mun-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02d3b5e3278b95e0de947ccecb1105402c000300000000000000000000000200",
+   "token_id": "1278685767996035909267155121657126208052433482612169254470823295784339898881",
+   "outcome_index": 1,
+   "ends": "2026-12-20T16:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 5.8,
+   "traders_entry": 0.87,
+   "avg_price": 0.88,
+   "shares": 7.651635353936029,
+   "cost": 6.79,
+   "fees": 0.06,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC20ARSMUN-MUN",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8878
+   },
+   "intl_cost_per_share": 0.8853,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:06:59.708383+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "76ers",
+   "market": "Mavericks vs. 76ers",
+   "link": "https://polymarket.com/event/nba-dal-phi-2026-12-17",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ca4d9372d6d6fe2840dec9db110748a1000000000000000000000000000000",
+   "token_id": "809751365343344191649359049937858848626100345327942791697647476625014521857",
+   "outcome_index": 1,
+   "ends": "2026-12-18T00:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.9,
+   "traders_entry": 0.74,
+   "avg_price": 0.7436,
+   "shares": 9.0981703026038,
+   "cost": 6.8,
+   "fees": 0.0347,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "b250ad5e0bc6bad7d338e3e052ffe5fd",
+    "fee_rate": 0.02,
+    "event_id": 1704874747
+   },
+   "quotes": {
+    "prophetx": 0.7474,
+    "kalshi": 0.7544,
+    "polymarket_us": 0.7706
+   },
+   "intl_cost_per_share": 0.7594,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-17T20:07:00.844650+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Mavericks vs. 76ers: O/U 226.5",
+   "link": "https://polymarket.com/event/nba-dal-phi-2026-12-17",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x019a40fec98afa2005b2aecb3961432ad4000000000000000000000000000000",
+   "token_id": "724855877376728095599666114082905624037563424526323031672426140143152267264",
+   "outcome_index": 0,
+   "ends": "2026-12-18T00:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.4,
+   "traders_entry": 0.46,
+   "avg_price": 0.4484,
+   "shares": 14.998545196487182,
+   "cost": 6.8,
+   "fees": 0.0742,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e1870087b44b595ac16bade8528056e9",
+    "fee_rate": 0.02,
+    "event_id": 1704874747
+   },
+   "quotes": {
+    "prophetx": 0.4534,
+    "kalshi": 0.4679,
+    "polymarket_us": 0.4772
+   },
+   "intl_cost_per_share": 0.4624,
    "payout": null,
    "profit": null,
    "settled_at": null,
