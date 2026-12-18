@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 735.7222809977079,
+ "cash": 719.312280997708,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14616,6 +14616,43 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T02:48:29.941742+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Lakers",
+   "market": "Lakers vs. Timberwolves",
+   "link": "https://polymarket.com/event/nba-lal-min-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x013240fca095b731eecc23d5a2e23f364f000000000000000000000000000000",
+   "token_id": "541103724406496417720858086643025434660930883678785731990621219345622106112",
+   "outcome_index": 0,
+   "ends": "2026-12-19T01:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 0.4,
+   "traders_entry": 0.46,
+   "avg_price": 0.46,
+   "shares": 33.67369552905254,
+   "cost": 16.41,
+   "fees": 0.9201,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nba-lal-min-2026-12-18",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4873,
+    "kalshi": 0.4875
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,

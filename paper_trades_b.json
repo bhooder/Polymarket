@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 570.4928497151312,
+ "cash": 570.6728550286384,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27472,7 +27472,7 @@
   },
   {
    "placed_at": "2026-12-17T23:36:50.175114+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Trail Blazers vs. Pacers: O/U 225.5",
@@ -27502,6 +27502,44 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
+   "payout": 13.93,
+   "profit": 7.13,
+   "settled_at": "2026-12-18T02:44:44.780687+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T02:48:29.378333+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Lakers",
+   "market": "Lakers vs. Timberwolves",
+   "link": "https://polymarket.com/event/nba-lal-min-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x013240fca095b731eecc23d5a2e23f364f000000000000000000000000000000",
+   "token_id": "541103724406496417720858086643025434660930883678785731990621219345622106112",
+   "outcome_index": 0,
+   "ends": "2026-12-19T01:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 0.4,
+   "traders_entry": 0.46,
+   "avg_price": 0.463,
+   "shares": 29.384389886405277,
+   "cost": 13.75,
+   "fees": 0.1461,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "0fdd22e0021e8d0642a37fd7a028e16b",
+    "fee_rate": 0.02,
+    "event_id": 1704875633
+   },
+   "quotes": {
+    "prophetx": 0.4679,
+    "polymarket_us": 0.4873,
+    "kalshi": 0.4877
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,
