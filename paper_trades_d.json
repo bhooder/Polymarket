@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1082.3514563998901,
+ "cash": 1071.5314563998902,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -916,6 +916,44 @@
    "settled_at": "2026-12-01T16:19:29.353831+00:00",
    "topped_up_at": null,
    "close": 0.375
+  },
+  {
+   "placed_at": "2026-12-18T23:44:19.242327+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Celtics",
+   "market": "Jazz vs. Celtics",
+   "link": "https://polymarket.com/event/nba-uta-bos-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01622009f75a87dc42a7f735f9b1dbc74f000000000000000000000000000000",
+   "token_id": "625684985503543568975555584463717570648163403701659668731913247291214921729",
+   "outcome_index": 1,
+   "ends": "2026-12-19T00:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 15.2,
+   "traders_entry": 0.83,
+   "avg_price": 0.8305,
+   "shares": 12.984149200220628,
+   "cost": 10.82,
+   "fees": 0.0366,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "0be10876671d9230840e6d027df26f7c",
+    "fee_rate": 0.02,
+    "event_id": 1704877086
+   },
+   "quotes": {
+    "prophetx": 0.8333,
+    "kalshi": 0.8401,
+    "polymarket_us": 0.8455
+   },
+   "intl_cost_per_share": 0.8371,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }
