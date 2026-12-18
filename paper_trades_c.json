@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 719.312280997708,
+ "cash": 716.6984867135167,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14440,7 +14440,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:09.555654+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Nuggets",
    "market": "Spread: Nuggets (-5.5)",
@@ -14471,9 +14471,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -16.4,
+   "settled_at": "2026-12-18T08:54:27.982628+00:00",
    "topped_up_at": null
   },
   {
@@ -14514,7 +14514,7 @@
   },
   {
    "placed_at": "2026-12-17T20:07:03.493402+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "49ers vs. Chargers: O/U 50.5",
@@ -14543,9 +14543,9 @@
     "prophetx": 0.4789
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -16.41,
+   "settled_at": "2026-12-18T08:54:27.982665+00:00",
    "topped_up_at": null
   },
   {
@@ -14586,7 +14586,7 @@
   },
   {
    "placed_at": "2026-12-17T23:36:51.230113+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Maple Leafs vs. Devils: O/U 6.5",
@@ -14616,9 +14616,9 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 29.42,
+   "profit": 13.01,
+   "settled_at": "2026-12-18T08:54:28.002729+00:00",
    "topped_up_at": null
   },
   {
@@ -14653,6 +14653,117 @@
     "kalshi": 0.4875
    },
    "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T08:56:14.200607+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Leeds United FC win on 2026-12-19?",
+   "link": "https://polymarket.com/event/epl-lee-ful-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0209e22f7f87afebfaef7de660e9260b18000300000000000000000000000000",
+   "token_id": "922088395971885775354856076144436639863533190511164484905164595656361246721",
+   "outcome_index": 1,
+   "ends": "2026-12-19T15:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.1,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 32.845270260567005,
+   "cost": 16.02,
+   "fees": 0.58,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC19LEEFUL-LEE",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4877,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T08:56:14.658313+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Spurs",
+   "market": "Spread: Spurs (-13.5)",
+   "link": "https://polymarket.com/event/nba-chi-sas-2026-12-18",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x014e3e26636f539731e980cf51e396c281000000000000000000000000000000",
+   "token_id": "590555862859168684336656671640230736770055760909146803860471220252784459776",
+   "outcome_index": 0,
+   "ends": "2026-12-19T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.8,
+   "traders_entry": 0.47,
+   "avg_price": 0.4785,
+   "shares": 16.56808457240269,
+   "cost": 8.01,
+   "fees": 0.0827,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "4c983ea8e0aa2e03b72b507ae60454c1",
+    "fee_rate": 0.02,
+    "event_id": 1704877096
+   },
+   "quotes": {
+    "prophetx": 0.4835,
+    "kalshi": 0.4877
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T08:56:14.922831+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pistons",
+   "market": "Cavaliers vs. Pistons",
+   "link": "https://polymarket.com/event/nba-cle-det-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01818a368300f66a7bd3be27bfa98fceaf000000000000000000000000000000",
+   "token_id": "681190030568961274575679721038678877140855988685918902810646681701687754753",
+   "outcome_index": 1,
+   "ends": "2026-12-19T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.1,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 15.458937198067634,
+   "cost": 8.01,
+   "fees": 0.28,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC18CLEDET-DET",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5181,
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,

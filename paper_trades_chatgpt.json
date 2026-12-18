@@ -2465,7 +2465,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:16.467763+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Hawks vs. Nuggets",
@@ -2495,9 +2495,9 @@
     "polymarket_us": 0.6653
    },
    "intl_cost_per_share": 0.6515,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.7,
+   "settled_at": "2026-12-18T08:56:18.047778+00:00",
    "topped_up_at": null
   }
  ]
