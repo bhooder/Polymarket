@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 564.8056799459935,
+ "cash": 531.0937998995358,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27621,7 +27621,7 @@
   },
   {
    "placed_at": "2026-12-18T08:56:12.651754+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Al Khaleej Saudi Club vs. Al Diraiyah Saudi Club: O/U 2.5",
@@ -27650,9 +27650,9 @@
     "kalshi": 0.4169
    },
    "intl_cost_per_share": 0.412,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.66,
+   "settled_at": "2026-12-18T15:41:33.673419+00:00",
    "topped_up_at": null
   },
   {
@@ -27724,6 +27724,116 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T15:44:20.417628+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will SS Lazio win on 2026-12-18?",
+   "link": "https://polymarket.com/event/sea-fro-laz-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02206f695d90dfb478dc3f704cde3578ee000300000000000000000000000200",
+   "token_id": "961933737731975647955948430574224928470622656795811941797251443444533953025",
+   "outcome_index": 1,
+   "ends": "2026-12-18T17:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 13.0,
+   "traders_entry": 0.53,
+   "avg_price": 0.54,
+   "shares": 24.18423073334912,
+   "cost": 13.49,
+   "fees": 0.43,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEAGAME-26DEC18FROLAZ-LAZ",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5578,
+    "polymarket_us": 0.5673
+   },
+   "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T15:44:20.924978+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Willem II Tilburg win on 2026-12-18?",
+   "link": "https://polymarket.com/event/ere-tel-wii-2026-12-18",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0220d305c4d958101799b1d736ecf2a486000300000000000000000000000200",
+   "token_id": "962621227248966520837747510882933519018710878373437421375301660126088266241",
+   "outcome_index": 1,
+   "ends": "2026-12-18T19:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 6.2,
+   "traders_entry": 0.81,
+   "avg_price": 0.82,
+   "shares": 16.234470067394728,
+   "cost": 13.48,
+   "fees": 0.17,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEREDIVISIEGAME-26DEC18TELWIL-WIL",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8305,
+    "polymarket_us": 0.8362
+   },
+   "intl_cost_per_share": 0.8274,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T15:44:21.260701+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Indiana vs. BYU: O/U 43.5",
+   "link": "https://polymarket.com/event/cfb-ind-byu-2026-12-18",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0127bea2bf0d9feaa535d950c16667bfd6000000000000000000000000000000",
+   "token_id": "522535603547126237297837867994166309480596506637237777387063224682059661313",
+   "outcome_index": 1,
+   "ends": "2026-12-19T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 10.4,
+   "traders_entry": 0.49,
+   "avg_price": 0.45,
+   "shares": 14.42251110041192,
+   "cost": 6.74,
+   "fees": 0.25,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNCAAFTOTAL-26DEC18INDBYU-44",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4673
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,
