@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 420.6773385648946,
+ "cash": 409.3778610318213,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -18155,7 +18155,7 @@
   },
   {
    "placed_at": "2026-12-17T23:36:52.474257+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will SS Lazio win on 2026-12-18?",
@@ -18185,9 +18185,9 @@
     "kalshi": 0.5676
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.45,
+   "settled_at": "2026-12-18T20:08:20.608236+00:00",
    "topped_up_at": null
   },
   {
@@ -18598,7 +18598,7 @@
   },
   {
    "placed_at": "2026-12-18T15:44:27.553179+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Holstein Kiel win on 2026-12-18?",
@@ -18627,6 +18627,151 @@
     "kalshi": 0.4677
    },
    "intl_cost_per_share": 0.4624,
+   "payout": 12.97,
+   "profit": 6.9,
+   "settled_at": "2026-12-18T20:08:21.020691+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T20:11:26.204215+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-liv-tot-2026-12-19-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b7f56cff1c8bffeb3708f38f3fd1c92e000000000000000000000000000000",
+   "token_id": "777339727833292339283967051761634079852782442310477498912162334972651241472",
+   "outcome_index": 0,
+   "ends": "2026-12-19T17:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.61,
+   "avg_price": 0.62,
+   "shares": 9.397506796549397,
+   "cost": 6.07,
+   "fees": 0.2435,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-epl-liv-tot-2026-12-19-2pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.6459
+   },
+   "intl_cost_per_share": 0.6318,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T20:11:26.886071+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will SV 07 Elversberg win on 2026-12-19?",
+   "link": "https://polymarket.com/event/bun-elv-hsv-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02c5487648bbb6e8155fdd420b9c27ab0e000300000000000000000000000000",
+   "token_id": "1253194683598256391769391048264374930207540117361971136804526652170954604544",
+   "outcome_index": 0,
+   "ends": "2026-12-19T14:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.57,
+   "shares": 10.320919277126901,
+   "cost": 6.06,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5874,
+    "polymarket_us": 0.597
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T20:11:28.145850+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will RB Leipzig win on 2026-12-19?",
+   "link": "https://polymarket.com/event/bun-lei-dor-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x027a0c20b479bb5f0c50ecbb74c213105a000300000000000000000000000000",
+   "token_id": "1120264741750240607781924836803350364600344175235859673130569615471168978944",
+   "outcome_index": 0,
+   "ends": "2026-12-19T17:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 11.488304110196724,
+   "cost": 6.07,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXBUNDESLIGAGAME-26DEC19RBLBVB-RBL",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5283
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-18T20:11:28.799511+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Modena FC 2018 win on 2026-12-19?",
+   "link": "https://polymarket.com/event/itsb-asc-mod-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x026df42424dd436d1e29df7ecbabf27f45000300000000000000000000000200",
+   "token_id": "1098897027776338560311112799811600159633705968281728361398882641421673693697",
+   "outcome_index": 1,
+   "ends": "2026-12-19T18:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.55,
+   "avg_price": 0.55,
+   "shares": 10.681708015687656,
+   "cost": 6.06,
+   "fees": 0.19,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSERIEBGAME-26DEC19ASCMOD-MOD",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5678
+   },
+   "intl_cost_per_share": 0.5624,
    "payout": null,
    "profit": null,
    "settled_at": null,
