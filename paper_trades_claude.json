@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 385.10737452397956,
+ "cash": 417.08567854081565,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -18229,7 +18229,7 @@
   },
   {
    "placed_at": "2026-12-18T02:48:33.455028+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Knicks vs. Wizards: O/U 218.5",
@@ -18258,9 +18258,9 @@
     "kalshi": 0.558
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.21,
+   "settled_at": "2026-12-19T02:43:06.500121+00:00",
    "topped_up_at": null
   },
   {
@@ -18450,7 +18450,7 @@
   },
   {
    "placed_at": "2026-12-18T08:56:16.580215+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Hornets",
    "market": "Thunder vs. Hornets",
@@ -18480,9 +18480,9 @@
     "kalshi": 0.4068
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.31,
+   "profit": 8.5,
+   "settled_at": "2026-12-19T02:43:06.959315+00:00",
    "topped_up_at": null
   },
   {
@@ -18560,7 +18560,7 @@
   },
   {
    "placed_at": "2026-12-18T15:44:27.133911+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Thunder vs. Hornets: O/U 208.5",
@@ -18591,9 +18591,9 @@
     "polymarket_us": 0.6068
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.32,
+   "profit": 4.26,
+   "settled_at": "2026-12-19T02:43:07.111127+00:00",
    "topped_up_at": null
   },
   {
@@ -18888,7 +18888,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:21.671137+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Wizards",
    "market": "Spread: Knicks (-7.5)",
@@ -18917,6 +18917,43 @@
     "kalshi": 0.4477
    },
    "intl_cost_per_share": 0.4523,
+   "payout": 13.55,
+   "profit": 7.48,
+   "settled_at": "2026-12-19T02:43:07.561082+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T02:47:03.586056+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Bulls vs. Mavericks: O/U 228.5",
+   "link": "https://polymarket.com/event/nba-chi-dal-2026-12-19",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ee289326a0bd7ae28f75fbbdd6451821000000000000000000000000000000",
+   "token_id": "873102487034545300859738871682197990678877600936648441717876054718085595136",
+   "outcome_index": 0,
+   "ends": "2026-12-20T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.47,
+   "shares": 12.719592480669299,
+   "cost": 6.21,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC19CHIDAL-229",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4881,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,

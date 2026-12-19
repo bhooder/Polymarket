@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 639.7522771536991,
+ "cash": 631.9722771536991,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -15095,6 +15095,42 @@
     "polymarket_us": 0.4366
    },
    "intl_cost_per_share": 0.4221,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T02:47:01.209254+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Texas",
+   "market": "Spread: Texas (-17.5)",
+   "link": "https://polymarket.com/event/cfb-boise-tx-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0146c7e8f1f6a0ed0a17c5d16665336791000000000000000000000000000000",
+   "token_id": "577371870830110812991492016652014690971226933454241056008274450346454024192",
+   "outcome_index": 0,
+   "ends": "2026-12-19T20:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.3,
+   "traders_entry": 0.5,
+   "avg_price": 0.5,
+   "shares": 14.74881516587678,
+   "cost": 7.78,
+   "fees": 0.4056,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-boise-tx-2026-12-19-pos-17pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,
