@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 314.30642670400164,
+ "cash": 392.4707654565932,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27587,7 +27587,7 @@
   },
   {
    "placed_at": "2026-12-18T08:56:12.427811+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Leeds United FC win on 2026-12-19?",
@@ -27617,9 +27617,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.62,
+   "settled_at": "2026-12-19T18:52:40.925711+00:00",
    "topped_up_at": null
   },
   {
@@ -27847,7 +27847,7 @@
   },
   {
    "placed_at": "2026-12-18T20:11:21.935395+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will FC Augsburg win on 2026-12-19?",
@@ -27877,9 +27877,9 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.67,
+   "settled_at": "2026-12-19T18:52:41.007764+00:00",
    "topped_up_at": null
   },
   {
@@ -28109,7 +28109,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:13.331881+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Hull City AFC win on 2026-12-19?",
@@ -28138,9 +28138,9 @@
     "kalshi": 0.9257
    },
    "intl_cost_per_share": 0.9237,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.68,
+   "profit": 0.95,
+   "settled_at": "2026-12-19T18:52:41.180412+00:00",
    "topped_up_at": "2026-12-19T08:43:11.970943+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 20.7,
@@ -28332,7 +28332,7 @@
   },
   {
    "placed_at": "2026-12-19T02:46:58.653223+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5",
@@ -28361,9 +28361,9 @@
     "prophetx": 0.3985
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.47,
+   "settled_at": "2026-12-19T18:52:41.180460+00:00",
    "topped_up_at": null
   },
   {
@@ -28478,7 +28478,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:13.102108+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will US Sassuolo Calcio win on 2026-12-19?",
@@ -28508,9 +28508,9 @@
     "kalshi": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.48,
+   "settled_at": "2026-12-19T18:52:41.544756+00:00",
    "topped_up_at": null
   },
   {
@@ -28706,7 +28706,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:21.658337+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "SK Beveren vs. Yellow-Red KV Mechelen: O/U 2.5",
@@ -28735,14 +28735,14 @@
     "kalshi": 0.4235
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 29.56,
+   "profit": 17.04,
+   "settled_at": "2026-12-19T18:52:41.887492+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:22.971542+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will AFC Bournemouth vs. Coventry City FC end in a draw?",
@@ -28772,14 +28772,14 @@
     "prophetx": 0.8212
    },
    "intl_cost_per_share": 0.8274,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.53,
+   "settled_at": "2026-12-19T18:52:41.971718+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:23.678455+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Leeds United FC vs. Fulham FC: O/U 3.5",
@@ -28809,9 +28809,9 @@
     "polymarket_us": 0.8269
    },
    "intl_cost_per_share": 0.8177,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.25,
+   "profit": 2.72,
+   "settled_at": "2026-12-19T18:52:42.043097+00:00",
    "topped_up_at": null
   },
   {
@@ -28852,7 +28852,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:24.827413+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Yes",
    "market": "Will AZ win on 2026-12-19?",
@@ -28881,14 +28881,14 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.75,
+   "profit": 11.22,
+   "settled_at": "2026-12-19T18:52:42.244651+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:25.221395+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Wigan Athletic FC vs. Peterborough United FC: O/U 2.5",
@@ -28917,9 +28917,9 @@
     "kalshi": 0.4839
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 25.89,
+   "profit": 13.36,
+   "settled_at": "2026-12-19T18:52:42.314609+00:00",
    "topped_up_at": null
   },
   {
@@ -28960,7 +28960,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:26.289735+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Alanyaspor win on 2026-12-19?",
@@ -28989,6 +28989,152 @@
     "kalshi": 0.9631
    },
    "intl_cost_per_share": 0.9619,
+   "payout": 6.5,
+   "profit": 0.24,
+   "settled_at": "2026-12-19T18:52:42.460452+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:01.774649+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Crystal Palace FC win on 2026-12-20?",
+   "link": "https://polymarket.com/event/epl-sun-cry-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x024a229b9821173f518a73ec26f6a5b4e9000300000000000000000000000200",
+   "token_id": "1035611234148738607904148271337742199048523186128035680120392447726133969409",
+   "outcome_index": 1,
+   "ends": "2026-12-20T14:00:00+00:00",
+   "bettors": 8,
+   "avg_bankroll_pct": 8.6,
+   "traders_entry": 0.68,
+   "avg_price": 0.69,
+   "shares": 17.248887546047865,
+   "cost": 12.16,
+   "fees": 0.26,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC20SUNCRY-CRY",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7051,
+    "polymarket_us": 0.7231
+   },
+   "intl_cost_per_share": 0.7007,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:02.495412+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Bills",
+   "market": "Bears vs. Bills",
+   "link": "https://polymarket.com/event/nfl-chi-buf-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x019228b0a1bae263360ce29de0c1a11f06000000000000000000000000000000",
+   "token_id": "710553351877554252866114627677872147130618094885739620582349468831542411265",
+   "outcome_index": 1,
+   "ends": "2026-12-20T01:20:00+00:00",
+   "bettors": 7,
+   "avg_bankroll_pct": 11.2,
+   "traders_entry": 0.62,
+   "avg_price": 0.63,
+   "shares": 18.814297009052833,
+   "cost": 12.16,
+   "fees": 0.31,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLGAME-26DEC19CHIBUF-BUF",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6465
+   },
+   "intl_cost_per_share": 0.6417,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:03.739603+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Kentucky Wildcats vs. North Carolina Tar Heels: O/U 150.5",
+   "link": "https://polymarket.com/event/cbb-uk-ncar-2026-12-19",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d7f2bede647c03b781a6391c4ddb2492000000000000000000000000000000",
+   "token_id": "833860335937074742292937119841653202093492892558129147636134641033478668289",
+   "outcome_index": 1,
+   "ends": "2026-12-19T19:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.6,
+   "traders_entry": 0.48,
+   "avg_price": 0.4785,
+   "shares": 12.576024244720143,
+   "cost": 6.08,
+   "fees": 0.0628,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "8775268946b82cc01995604c06db2724",
+    "fee_rate": 0.02,
+    "event_id": 1704877323
+   },
+   "quotes": {
+    "prophetx": 0.4835
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:04.191657+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Yes",
+   "market": "Will Deportivo Alav\u00e9s win on 2026-12-20?",
+   "link": "https://polymarket.com/event/lal-ala-elc-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02bbd6e9adacbf3c0f2812d101bd03cd0f000300000000000000000000000000",
+   "token_id": "1236509371955967729917708105807588644455419919479828484739814823905198080000",
+   "outcome_index": 0,
+   "ends": "2026-12-20T17:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.3,
+   "traders_entry": 0.53,
+   "avg_price": 0.53,
+   "shares": 11.088033874217489,
+   "cost": 6.08,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGAGAME-26DEC20ALAELC-ALA",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.548,
+    "polymarket_us": 0.5574
+   },
+   "intl_cost_per_share": 0.5425,
    "payout": null,
    "profit": null,
    "settled_at": null,

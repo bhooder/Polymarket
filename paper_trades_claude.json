@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 367.0354905683998,
+ "cash": 396.57674586147294,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -18670,7 +18670,7 @@
   },
   {
    "placed_at": "2026-12-18T20:11:26.886071+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will SV 07 Elversberg win on 2026-12-19?",
@@ -18700,9 +18700,9 @@
     "polymarket_us": 0.597
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.06,
+   "settled_at": "2026-12-19T18:52:43.659832+00:00",
    "topped_up_at": null
   },
   {
@@ -18779,7 +18779,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:20.097872+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Manchester City FC",
    "market": "Spread: Manchester City FC (-1.5)",
@@ -18808,14 +18808,14 @@
     "prophetx": 0.6016
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.07,
+   "settled_at": "2026-12-19T18:52:43.696179+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-18T23:44:20.374823+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will US Sassuolo Calcio win on 2026-12-19?",
@@ -18845,9 +18845,9 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.28,
+   "profit": 5.22,
+   "settled_at": "2026-12-19T18:52:43.765806+00:00",
    "topped_up_at": null
   },
   {
@@ -18998,7 +18998,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:26.014852+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will FC Augsburg win on 2026-12-19?",
@@ -19028,9 +19028,9 @@
     "polymarket_us": 0.3956
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.44,
+   "settled_at": "2026-12-19T18:52:43.931359+00:00",
    "topped_up_at": null
   },
   {
@@ -19108,7 +19108,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:30.471886+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Real Racing Club",
    "market": "Spread: Sevilla FC (-1.5)",
@@ -19138,9 +19138,9 @@
     "polymarket_us": 0.9642
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.29,
+   "settled_at": "2026-12-19T18:52:43.949191+00:00",
    "topped_up_at": null
   },
   {
@@ -19331,7 +19331,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:33.043443+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Yes",
    "market": "Will AZ win on 2026-12-19?",
@@ -19360,9 +19360,9 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 24.23,
+   "profit": 11.45,
+   "settled_at": "2026-12-19T18:52:44.269616+00:00",
    "topped_up_at": null
   },
   {
@@ -19404,7 +19404,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:34.041416+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Leeds United FC vs. Fulham FC: O/U 3.5",
@@ -19434,14 +19434,14 @@
     "polymarket_us": 0.8269
    },
    "intl_cost_per_share": 0.8177,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.77,
+   "profit": 1.38,
+   "settled_at": "2026-12-19T18:52:44.278312+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:34.561629+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Coventry City FC",
    "market": "Spread: AFC Bournemouth (-1.5)",
@@ -19470,14 +19470,14 @@
     "prophetx": 0.5463
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.7,
+   "profit": 5.31,
+   "settled_at": "2026-12-19T18:52:44.278348+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:34.802763+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Cercle Brugge vs. SV Zulte Waregem: O/U 3.5",
@@ -19506,14 +19506,14 @@
     "kalshi": 0.6759
    },
    "intl_cost_per_share": 0.6614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.38,
+   "settled_at": "2026-12-19T18:52:44.347196+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:35.426884+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Gillingham FC win on 2026-12-19?",
@@ -19542,14 +19542,14 @@
     "kalshi": 0.5377
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.87,
+   "profit": 5.49,
+   "settled_at": "2026-12-19T18:52:44.417466+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:35.677638+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "AD Ceuta FC vs. SD Eibar: O/U 2.5",
@@ -19578,9 +19578,9 @@
     "kalshi": 0.5178
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.38,
+   "settled_at": "2026-12-19T18:52:44.490833+00:00",
    "topped_up_at": null
   },
   {
@@ -19650,6 +19650,224 @@
     "polymarket_us": 0.597
    },
    "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:09.341624+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Packers",
+   "market": "Spread: Packers (-13.5)",
+   "link": "https://polymarket.com/event/nfl-mia-gb-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01378c3e3f548681ad85c2e08c8eb57566000000000000000000000000000000",
+   "token_id": "550457359820767683291975754835885538006635711007529876763000472775042269184",
+   "outcome_index": 0,
+   "ends": "2026-12-20T18:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.53,
+   "avg_price": 0.52,
+   "shares": 11.416442599953237,
+   "cost": 6.25,
+   "fees": 0.3134,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nfl-mia-gb-2026-12-20-pos-13pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5475,
+    "kalshi": 0.5579
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:10.803315+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Crystal Palace FC win on 2026-12-20?",
+   "link": "https://polymarket.com/event/epl-sun-cry-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x024a229b9821173f518a73ec26f6a5b4e9000300000000000000000000000200",
+   "token_id": "1035611234148738607904148271337742199048523186128035680120392447726133969409",
+   "outcome_index": 1,
+   "ends": "2026-12-20T14:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.68,
+   "avg_price": 0.69,
+   "shares": 8.851402819682457,
+   "cost": 6.25,
+   "fees": 0.14,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC20SUNCRY-CRY",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7058,
+    "polymarket_us": 0.7231
+   },
+   "intl_cost_per_share": 0.7007,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:11.482338+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "San Diego State Aztecs",
+   "market": "Spread: BYU Cougars (-5.5)",
+   "link": "https://polymarket.com/event/cbb-byu-sdst-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b9929697ad7d568d7c90d490ccb889e7000000000000000000000000000000",
+   "token_id": "780191270499424508866968810080117278930636956903122258080209460939034984449",
+   "outcome_index": 1,
+   "ends": "2026-12-20T03:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.5,
+   "shares": 11.848341232227488,
+   "cost": 6.25,
+   "fees": 0.3258,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-byu-sdst-2026-12-19-neg-5pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:11.867391+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will FC Barcelona vs. Real Sociedad de F\u00fatbol end in a draw?",
+   "link": "https://polymarket.com/event/lal-bar-rso-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02fd4076a5e774d7272181da7e12538d61000300000000000000000000000100",
+   "token_id": "1352082915067109100835843361761070019175785572295309080601812271786094493953",
+   "outcome_index": 1,
+   "ends": "2026-12-19T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.91,
+   "avg_price": 0.92,
+   "shares": 6.744837605063816,
+   "cost": 6.25,
+   "fees": 0.04,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGAGAME-26DEC19BARRSO-TIE",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9259
+   },
+   "intl_cost_per_share": 0.9237,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:13.519477+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Morehead State Eagles",
+   "market": "Spread: UNC Asheville Bulldogs (-5.5)",
+   "link": "https://polymarket.com/event/cbb-mhst-ncashe-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01330a8a27f74edc9e3ea28eabbe8b984b000000000000000000000000000000",
+   "token_id": "542494791031987969106535052407358472204565770734044096158178506863154298881",
+   "outcome_index": 1,
+   "ends": "2026-12-19T21:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.48,
+   "shares": 12.316338756463614,
+   "cost": 6.25,
+   "fees": 0.3382,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-mhst-ncashe-2026-12-19-pos-5pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:14.842589+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Tarleton State Texans vs. Florida Gulf Coast Eagles: O/U 144.5",
+   "link": "https://polymarket.com/event/cbb-tarl-flgc-2026-12-19",
+   "market_type": "totals",
+   "size_multiplier": 0.969,
+   "condition_id": "0x015b3bd9e7388aa2e690bce39d3b12733b000000000000000000000000000000",
+   "token_id": "613509009171385996550940933269049484916641573472374079266527986807191109633",
+   "outcome_index": 1,
+   "ends": "2026-12-19T19:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.43,
+   "avg_price": 0.4,
+   "shares": 14.21200750469043,
+   "cost": 6.06,
+   "fees": 0.3752,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-tarl-flgc-2026-12-19-144pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4264
+   },
+   "intl_cost_per_share": 0.412,
    "payout": null,
    "profit": null,
    "settled_at": null,

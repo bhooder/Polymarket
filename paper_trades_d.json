@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1051.9835992817566,
+ "cash": 1075.181756269506,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -957,7 +957,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:30.786274+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Hull City AFC win on 2026-12-19?",
@@ -986,14 +986,14 @@
     "kalshi": 0.9347
    },
    "intl_cost_per_share": 0.9333,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.2,
+   "profit": 1.52,
+   "settled_at": "2026-12-19T18:52:43.135422+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:31.117135+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AFC Bournemouth vs. Coventry City FC end in a draw?",
@@ -1022,9 +1022,9 @@
     "kalshi": 0.8214
    },
    "intl_cost_per_share": 0.8274,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.85,
+   "settled_at": "2026-12-19T18:52:43.143927+00:00",
    "topped_up_at": null
   }
  ]

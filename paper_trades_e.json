@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1042.4889316985439,
+ "cash": 1043.2192889413154,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -876,7 +876,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:31.667944+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Hull City AFC win on 2026-12-19?",
@@ -905,6 +905,43 @@
     "kalshi": 0.9353
    },
    "intl_cost_per_share": 0.9333,
+   "payout": 11.37,
+   "profit": 0.73,
+   "settled_at": "2026-12-19T18:52:43.161599+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T18:56:07.845612+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Crystal Palace FC win on 2026-12-20?",
+   "link": "https://polymarket.com/event/epl-sun-cry-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x024a229b9821173f518a73ec26f6a5b4e9000300000000000000000000000200",
+   "token_id": "1035611234148738607904148271337742199048523186128035680120392447726133969409",
+   "outcome_index": 1,
+   "ends": "2026-12-20T14:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 8.6,
+   "traders_entry": 0.68,
+   "avg_price": 0.69,
+   "shares": 15.092776602791881,
+   "cost": 10.64,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC20SUNCRY-CRY",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7052,
+    "polymarket_us": 0.7231
+   },
+   "intl_cost_per_share": 0.7007,
    "payout": null,
    "profit": null,
    "settled_at": null,
