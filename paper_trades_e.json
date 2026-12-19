@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1043.2192889413154,
+ "cash": 1059.4203960423688,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -839,7 +839,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:24.434254+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AC Milan win on 2026-12-19?",
@@ -869,9 +869,9 @@
     "polymarket_us": 0.6653
    },
    "intl_cost_per_share": 0.6515,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.2,
+   "profit": 5.56,
+   "settled_at": "2026-12-19T21:49:56.760936+00:00",
    "topped_up_at": null
   },
   {

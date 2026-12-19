@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 392.4707654565932,
+ "cash": 429.57293200845436,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -28404,7 +28404,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:09.945591+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will AC Milan win on 2026-12-19?",
@@ -28434,9 +28434,9 @@
     "polymarket_us": 0.6653
    },
    "intl_cost_per_share": 0.6515,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 19.01,
+   "profit": 6.54,
+   "settled_at": "2026-12-19T21:49:55.695225+00:00",
    "topped_up_at": null
   },
   {
@@ -28669,7 +28669,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:21.390100+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will AS Roma win on 2026-12-19?",
@@ -28699,9 +28699,9 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.07,
+   "profit": 9.54,
+   "settled_at": "2026-12-19T21:49:55.976222+00:00",
    "topped_up_at": null
   },
   {
@@ -28816,7 +28816,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:24.263628+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Yes",
    "market": "Will C\u00f3rdoba CF win on 2026-12-19?",
@@ -28845,9 +28845,9 @@
     "kalshi": 0.4475
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.53,
+   "settled_at": "2026-12-19T21:49:56.044393+00:00",
    "topped_up_at": null
   },
   {
@@ -28924,7 +28924,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:26.015423+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Atromitos Athinon win on 2026-12-19?",
@@ -28953,9 +28953,9 @@
     "kalshi": 0.7544
    },
    "intl_cost_per_share": 0.7399,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.31,
+   "profit": 2.04,
+   "settled_at": "2026-12-19T21:49:56.113216+00:00",
    "topped_up_at": null
   },
   {
@@ -29135,6 +29135,42 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T21:53:37.927364+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Texas Tech",
+   "market": "Spread: Miami (FL) (-7.5)",
+   "link": "https://polymarket.com/event/cfb-txtech-mia-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01970df014ee22d2dd4523ea40ab27c99d000000000000000000000000000000",
+   "token_id": "719202950658720129665340741988121446171004733363521326786986571870762958849",
+   "outcome_index": 1,
+   "ends": "2026-12-20T00:30:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 7.1,
+   "traders_entry": 0.49,
+   "avg_price": 0.49,
+   "shares": 23.729973004257094,
+   "cost": 12.28,
+   "fees": 0.6523,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-txtech-mia-2026-12-19-pos-7pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,

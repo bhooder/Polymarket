@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 396.57674586147294,
+ "cash": 395.40810973678714,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -18634,7 +18634,7 @@
   },
   {
    "placed_at": "2026-12-18T20:11:26.204215+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
@@ -18663,9 +18663,9 @@
     "polymarket_us": 0.6459
    },
    "intl_cost_per_share": 0.6318,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.4,
+   "profit": 3.33,
+   "settled_at": "2026-12-19T21:49:57.199927+00:00",
    "topped_up_at": null
   },
   {
@@ -18707,7 +18707,7 @@
   },
   {
    "placed_at": "2026-12-18T20:11:28.145850+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will RB Leipzig win on 2026-12-19?",
@@ -18736,14 +18736,14 @@
     "kalshi": 0.5283
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.49,
+   "profit": 5.42,
+   "settled_at": "2026-12-19T21:49:57.269362+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-18T20:11:28.799511+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Modena FC 2018 win on 2026-12-19?",
@@ -18772,9 +18772,9 @@
     "kalshi": 0.5678
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.06,
+   "settled_at": "2026-12-19T21:49:57.346776+00:00",
    "topped_up_at": null
   },
   {
@@ -19839,7 +19839,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:14.842589+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Tarleton State Texans vs. Florida Gulf Coast Eagles: O/U 144.5",
@@ -19868,6 +19868,117 @@
     "polymarket_us": 0.4264
    },
    "intl_cost_per_share": 0.412,
+   "payout": 0.0,
+   "profit": -6.06,
+   "settled_at": "2026-12-19T21:49:58.463068+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T21:53:41.403214+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Raptors",
+   "market": "Rockets vs. Raptors",
+   "link": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 0.773,
+   "condition_id": "0x018dc4d5bab21448299f25523c39849f3f000000000000000000000000000000",
+   "token_id": "702796789130973427318383319129176658954332367007259724201055073274630766593",
+   "outcome_index": 1,
+   "ends": "2026-12-20T20:30:00+00:00",
+   "bettors": 2,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.3,
+   "avg_price": 0.29,
+   "shares": 30.769329183845134,
+   "cost": 9.62,
+   "fees": 0.6969,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nba-hou-tor-2026-12-20",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.3126,
+    "kalshi": 0.3147
+   },
+   "intl_cost_per_share": 0.3003,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T21:53:44.024616+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Eagles",
+   "market": "Spread: Seahawks (-13.5)",
+   "link": "https://polymarket.com/event/nfl-sea-phi-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x012d180d0687867cb6ceebcbfc1aa353ba000000000000000000000000000000",
+   "token_id": "531986959577548971055714146443795569001496488800022600285814096010126819329",
+   "outcome_index": 1,
+   "ends": "2026-12-19T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.55,
+   "avg_price": 0.56,
+   "shares": 10.757941127556958,
+   "cost": 6.21,
+   "fees": 0.19,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC19SEAPHI-SEA14",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5777,
+    "polymarket_us": 0.5822
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T21:53:46.518735+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Gonzaga Bulldogs",
+   "market": "Spread: Michigan State Spartans (-12.5)",
+   "link": "https://polymarket.com/event/cbb-gnzg-mst-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0122423b9da69faa0765d97b591a328757000000000000000000000000000000",
+   "token_id": "512842771284047796206910160259387652118349352691543705084422850844402122753",
+   "outcome_index": 1,
+   "ends": "2026-12-19T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.84,
+   "avg_price": 0.85,
+   "shares": 7.198865773559793,
+   "cost": 6.22,
+   "fees": 0.101,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-gnzg-mst-2026-12-19-pos-12pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.8533,
+    "polymarket_us": 0.864
+   },
+   "intl_cost_per_share": 0.866,
    "payout": null,
    "profit": null,
    "settled_at": null,
