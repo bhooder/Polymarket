@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 933.8368218030904,
+ "cash": 924.3968218030903,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2502,7 +2502,7 @@
   },
   {
    "placed_at": "2026-12-18T15:44:28.374724+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Indiana vs. BYU: O/U 43.5",
@@ -2531,14 +2531,14 @@
     "kalshi": 0.4675
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.6,
+   "settled_at": "2026-12-19T08:43:36.209267+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-18T20:11:30.368735+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Grizzlies",
    "market": "Rockets vs. Grizzlies",
@@ -2568,6 +2568,42 @@
     "kalshi": 0.366
    },
    "intl_cost_per_share": 0.3512,
+   "payout": 0.0,
+   "profit": -8.26,
+   "settled_at": "2026-12-19T08:43:36.287525+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T08:43:38.900307+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Texas",
+   "market": "Spread: Texas (-17.5)",
+   "link": "https://polymarket.com/event/cfb-boise-tx-2026-12-19",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0146c7e8f1f6a0ed0a17c5d16665336791000000000000000000000000000000",
+   "token_id": "577371870830110812991492016652014690971226933454241056008274450346454024192",
+   "outcome_index": 0,
+   "ends": "2026-12-19T20:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 11.1,
+   "traders_entry": 0.5,
+   "avg_price": 0.495,
+   "shares": 18.067080735831624,
+   "cost": 9.44,
+   "fees": 0.4968,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-boise-tx-2026-12-19-pos-17pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5225
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,

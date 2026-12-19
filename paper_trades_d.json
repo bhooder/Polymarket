@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1071.5314563998902,
+ "cash": 1084.5156056001108,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -919,7 +919,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:19.242327+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Celtics",
    "market": "Jazz vs. Celtics",
@@ -950,9 +950,9 @@
     "polymarket_us": 0.8455
    },
    "intl_cost_per_share": 0.8371,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.98,
+   "profit": 2.16,
+   "settled_at": "2026-12-19T08:40:08.487725+00:00",
    "topped_up_at": null
   }
  ]
