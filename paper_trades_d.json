@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1084.5156056001108,
+ "cash": 1051.9835992817566,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -953,6 +953,78 @@
    "payout": 12.98,
    "profit": 2.16,
    "settled_at": "2026-12-19T08:40:08.487725+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T14:44:30.786274+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Hull City AFC win on 2026-12-19?",
+   "link": "https://polymarket.com/event/epl-mac-hul-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0207967aa7dc76075137698e4b510b8812000300000000000000000000000200",
+   "token_id": "918032195363338567921974452582014188270335212464016458121920100896803389953",
+   "outcome_index": 1,
+   "ends": "2026-12-19T15:00:00+00:00",
+   "bettors": 10,
+   "avg_bankroll_pct": 28.7,
+   "traders_entry": 0.92,
+   "avg_price": 0.93,
+   "shares": 23.198156987749275,
+   "cost": 21.68,
+   "fees": 0.11,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC19MCIHUL-HUL",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9347
+   },
+   "intl_cost_per_share": 0.9333,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-19T14:44:31.117135+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AFC Bournemouth vs. Coventry City FC end in a draw?",
+   "link": "https://polymarket.com/event/epl-bou-cov-2026-12-19",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02c663e31cc943efe8208255566a153d2e000300000000000000000000000100",
+   "token_id": "1255150811820418524507339798966797870970641782246311667619053856966540525825",
+   "outcome_index": 1,
+   "ends": "2026-12-19T15:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 21.5,
+   "traders_entry": 0.8,
+   "avg_price": 0.81,
+   "shares": 13.207062123144887,
+   "cost": 10.85,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC19BOUCOV-TIE",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8214
+   },
+   "intl_cost_per_share": 0.8274,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
