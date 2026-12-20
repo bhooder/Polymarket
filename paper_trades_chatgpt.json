@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 912.9995574235793,
+ "cash": 936.80437772306,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2428,7 +2428,7 @@
   },
   {
    "placed_at": "2026-12-17T08:57:15.894239+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bears",
    "market": "Spread: Bills (-2.5)",
@@ -2458,9 +2458,9 @@
     "kalshi": 0.4876
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.71,
+   "settled_at": "2026-12-20T05:10:02.533342+00:00",
    "topped_up_at": null
   },
   {
@@ -2575,7 +2575,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:38.900307+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Texas",
    "market": "Spread: Texas (-17.5)",
@@ -2604,9 +2604,9 @@
     "polymarket_us": 0.5225
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 18.07,
+   "profit": 8.63,
+   "settled_at": "2026-12-20T05:10:02.645406+00:00",
    "topped_up_at": null
   },
   {
@@ -2685,7 +2685,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:21.777619+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Hawks",
    "market": "Magic vs. Hawks",
@@ -2716,6 +2716,44 @@
     "polymarket_us": 0.6362
    },
    "intl_cost_per_share": 0.6219,
+   "payout": 15.3,
+   "profit": 5.86,
+   "settled_at": "2026-12-20T05:10:02.715698+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:10:05.579529+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Bengals",
+   "market": "Spread: Bengals (-3.5)",
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0101b76cfadeb309cb9f08c317f2290461000000000000000000000000000000",
+   "token_id": "455345653323433621612345399064554205485622830909911163940773862523294187520",
+   "outcome_index": 0,
+   "ends": "2026-12-20T18:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 13.4,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 19.592275514579324,
+   "cost": 9.56,
+   "fees": 0.35,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC20CINCAR-CIN4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4767,
+    "kalshi": 0.4879,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,

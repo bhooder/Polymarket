@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 408.1892860983146,
+ "cash": 442.4562255479105,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -18924,7 +18924,7 @@
   },
   {
    "placed_at": "2026-12-19T02:47:03.586056+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Bulls vs. Mavericks: O/U 228.5",
@@ -18954,14 +18954,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.72,
+   "profit": 6.51,
+   "settled_at": "2026-12-20T05:06:27.846526+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T08:43:25.211093+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Lakers",
    "market": "Lakers vs. Nuggets",
@@ -18991,9 +18991,9 @@
     "kalshi": 0.3765
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 30.5,
+   "profit": 19.06,
+   "settled_at": "2026-12-20T05:06:27.957485+00:00",
    "topped_up_at": null
   },
   {
@@ -19035,7 +19035,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:26.988303+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Bills",
    "market": "Spread: Bills (-3.5)",
@@ -19064,9 +19064,9 @@
     "kalshi": 0.5181
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.14,
+   "profit": 5.85,
+   "settled_at": "2026-12-20T05:06:28.032158+00:00",
    "topped_up_at": null
   },
   {
@@ -19145,7 +19145,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:30.990642+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Magic",
    "market": "Magic vs. Hawks",
@@ -19175,14 +19175,14 @@
     "polymarket_us": 0.3956
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.83,
+   "settled_at": "2026-12-20T05:06:28.107161+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T08:43:32.168049+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Lakers vs. Nuggets: O/U 231.5",
@@ -19212,14 +19212,14 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.29,
+   "settled_at": "2026-12-20T05:06:28.177592+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T08:43:32.908530+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Hornets",
    "market": "Trail Blazers vs. Hornets",
@@ -19250,14 +19250,14 @@
     "polymarket_us": 0.4059
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.97,
+   "settled_at": "2026-12-20T05:06:28.177632+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T08:43:34.472950+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bulls",
    "market": "Spread: Mavericks (-5.5)",
@@ -19287,9 +19287,9 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.28,
+   "settled_at": "2026-12-20T05:06:28.250709+00:00",
    "topped_up_at": null
   },
   {
@@ -19367,7 +19367,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:33.491341+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Texas",
    "market": "Boise State vs. Texas",
@@ -19397,9 +19397,9 @@
     "polymarket_us": 0.887
    },
    "intl_cost_per_share": 0.8853,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.26,
+   "profit": 0.87,
+   "settled_at": "2026-12-20T05:06:28.320972+00:00",
    "topped_up_at": null
   },
   {
@@ -19585,7 +19585,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:36.248983+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Bears vs. Bills: O/U 54.5",
@@ -19614,14 +19614,14 @@
     "kalshi": 0.5678
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.25,
+   "profit": 4.86,
+   "settled_at": "2026-12-20T05:06:28.391362+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T14:44:37.195491+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Trail Blazers vs. Hornets: O/U 214.5",
@@ -19650,9 +19650,9 @@
     "polymarket_us": 0.597
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.39,
+   "settled_at": "2026-12-20T05:06:28.528469+00:00",
    "topped_up_at": null
   },
   {
@@ -19912,7 +19912,7 @@
   },
   {
    "placed_at": "2026-12-19T21:53:44.024616+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Eagles",
    "market": "Spread: Seahawks (-13.5)",
@@ -19942,14 +19942,14 @@
     "polymarket_us": 0.5822
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.76,
+   "profit": 4.55,
+   "settled_at": "2026-12-20T05:06:28.928991+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T21:53:46.518735+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Gonzaga Bulldogs",
    "market": "Spread: Michigan State Spartans (-12.5)",
@@ -19979,9 +19979,9 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.2,
+   "profit": 0.98,
+   "settled_at": "2026-12-20T05:06:29.047247+00:00",
    "topped_up_at": null
   },
   {
@@ -20017,6 +20017,334 @@
     "kalshi": 0.538
    },
    "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:57.431274+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pacers",
+   "market": "Pacers vs. Clippers",
+   "link": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01eb1d42bfcf228443279e99d126c4541f000000000000000000000000000000",
+   "token_id": "867723859006581699770820094813981298413251670332241146592883579986609438720",
+   "outcome_index": 0,
+   "ends": "2026-12-21T03:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.61,
+   "avg_price": 0.61,
+   "shares": 10.197030892695,
+   "cost": 6.39,
+   "fees": 0.17,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC20INDLAC-IND",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6267,
+    "polymarket_us": 0.6362
+   },
+   "intl_cost_per_share": 0.6219,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:58.280833+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Wizards vs. Nets: O/U 223.5",
+   "link": "https://polymarket.com/event/nba-was-bkn-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010ce22314c918228bf3515f4b3e022eed000000000000000000000000000000",
+   "token_id": "475075753822086238759307658742713440555720223159666180463953363498663149568",
+   "outcome_index": 0,
+   "ends": "2026-12-20T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.52,
+   "shares": 11.888991426530126,
+   "cost": 6.39,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC20WASBKN-224",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5377,
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:58.722121+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pelicans",
+   "market": "Spread: Spurs (-7.5)",
+   "link": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x019c8fdedd90ed3728b72f02bc2d0abd3d000000000000000000000000000000",
+   "token_id": "728933948858081315222085313879766673384825350797904934419527716440389976065",
+   "outcome_index": 1,
+   "ends": "2026-12-21T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.41,
+   "avg_price": 0.41,
+   "shares": 14.967219680839852,
+   "cost": 6.4,
+   "fees": 0.26,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC20SASNOP-SAS8",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4274
+   },
+   "intl_cost_per_share": 0.4221,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:59.160100+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Spurs vs. Pelicans: O/U 228.5",
+   "link": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f5fe622a62094ab3ef896214930a93d8000000000000000000000000000000",
+   "token_id": "886946069564274776179648774412543157420167875278719241144870074549517942784",
+   "outcome_index": 0,
+   "ends": "2026-12-21T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.45,
+   "shares": 13.673567645642757,
+   "cost": 6.39,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC20SASNOP-229",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4676
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:59.849554+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Pacers vs. Clippers: O/U 222.5",
+   "link": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01bd2e8b2b22dd60deba07f67d9ed6bccb000000000000000000000000000000",
+   "token_id": "786568176133691198393700359732107242364331978258687416352814832419495477248",
+   "outcome_index": 0,
+   "ends": "2026-12-21T03:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.55,
+   "shares": 11.263385184858766,
+   "cost": 6.39,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC20INDLAC-223",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5678,
+    "polymarket_us": 0.5772
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:10:00.310603+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Pistons vs. Celtics: O/U 212.5",
+   "link": "https://polymarket.com/event/nba-det-bos-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b8c3100c1db05bc049a2c1c46752b39e000000000000000000000000000000",
+   "token_id": "778758981675220744455629086081551267432205484273889372186750591948000591872",
+   "outcome_index": 0,
+   "ends": "2026-12-21T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.54,
+   "avg_price": 0.53,
+   "shares": 11.672576022446417,
+   "cost": 6.4,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC20DETBOS-213",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.548,
+    "polymarket_us": 0.5772
+   },
+   "intl_cost_per_share": 0.5624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:10:00.716794+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Warriors",
+   "market": "Warriors vs. Bucks",
+   "link": "https://polymarket.com/event/nba-gsw-mil-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01913284b89267b2eb27afb22d554c0bbf000000000000000000000000000000",
+   "token_id": "708854338444120929302125306636199269966179365981801268625762715248512466944",
+   "outcome_index": 0,
+   "ends": "2026-12-21T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.66,
+   "avg_price": 0.66,
+   "shares": 9.456747589195334,
+   "cost": 6.39,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC20GSWMIL-GSW",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6759
+   },
+   "intl_cost_per_share": 0.6811,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:10:01.396391+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Delaware Fightin Blue Hens",
+   "market": "Spread: Delaware Fightin' Blue Hens (-1.5)",
+   "link": "https://polymarket.com/event/cbb-del-bryant-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01c2e303c7cac507080765ed2b4acd9cf0000000000000000000000000000000",
+   "token_id": "796647977491395040863051206960996289318286799898057808478597674516533477376",
+   "outcome_index": 0,
+   "ends": "2026-12-20T18:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.4876,
+   "shares": 12.42557619582252,
+   "cost": 6.4,
+   "fees": 0.3415,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-del-bryant-2026-12-20-neg-1pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5151
+   },
+   "intl_cost_per_share": 0.5975,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:10:02.234235+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Boston College Eagles",
+   "market": "Spread: Boston College Eagles (-25.5)",
+   "link": "https://polymarket.com/event/cbb-nhvn-boscol-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e40642f92b8f93758140e1328923cc44000000000000000000000000000000",
+   "token_id": "855197195427979308060705309272349023300817427414397282382115514761936371712",
+   "outcome_index": 0,
+   "ends": "2026-12-20T17:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.5017,
+   "shares": 12.09306609065488,
+   "cost": 6.4,
+   "fees": 0.3325,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-nhvn-boscol-2026-12-20-pos-25pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5292
+   },
+   "intl_cost_per_share": 0.5325,
    "payout": null,
    "profit": null,
    "settled_at": null,

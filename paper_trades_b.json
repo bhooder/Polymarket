@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 466.6475234517153,
+ "cash": 535.9084687399276,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -28069,7 +28069,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:12.867446+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Seahawks",
    "market": "Seahawks vs. Eagles",
@@ -28099,9 +28099,9 @@
     "polymarket_us": 0.8594
    },
    "intl_cost_per_share": 0.8564,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.84,
+   "profit": 2.09,
+   "settled_at": "2026-12-20T05:06:26.210768+00:00",
    "topped_up_at": "2026-12-19T14:44:23.122496+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 19.4,
@@ -28368,7 +28368,7 @@
   },
   {
    "placed_at": "2026-12-19T02:46:59.337178+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Texas",
    "market": "Spread: Texas (-17.5)",
@@ -28397,9 +28397,9 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.32,
+   "profit": 5.82,
+   "settled_at": "2026-12-20T05:06:26.359210+00:00",
    "topped_up_at": null
   },
   {
@@ -28441,7 +28441,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:10.599297+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Lakers",
    "market": "Lakers vs. Nuggets",
@@ -28471,9 +28471,9 @@
     "kalshi": 0.3764
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 29.92,
+   "profit": 18.7,
+   "settled_at": "2026-12-20T05:06:26.471752+00:00",
    "topped_up_at": null
   },
   {
@@ -28553,7 +28553,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:15.341936+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Hornets",
    "market": "Trail Blazers vs. Hornets",
@@ -28583,9 +28583,9 @@
     "polymarket_us": 0.4059
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.72,
+   "settled_at": "2026-12-20T05:06:26.542779+00:00",
    "topped_up_at": "2026-12-19T14:44:22.644748+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 0.5,
@@ -28632,7 +28632,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:16.877539+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Mavericks",
    "market": "Spread: Mavericks (-6.5)",
@@ -28662,9 +28662,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.78,
+   "profit": 6.54,
+   "settled_at": "2026-12-20T05:06:26.615727+00:00",
    "topped_up_at": null
   },
   {
@@ -29033,7 +29033,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:02.495412+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Bills",
    "market": "Bears vs. Bills",
@@ -29062,9 +29062,9 @@
     "kalshi": 0.6465
    },
    "intl_cost_per_share": 0.6417,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 18.81,
+   "profit": 6.65,
+   "settled_at": "2026-12-20T05:06:26.636555+00:00",
    "topped_up_at": null
   },
   {
@@ -29169,6 +29169,81 @@
    },
    "quotes": {
     "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:53.079936+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Venezia FC vs. AC Monza: O/U 2.5",
+   "link": "https://polymarket.com/event/sea-ven-mon-2026-12-20-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01cebc7589330cc868fd053e1f4b7b89b3000000000000000000000000000000",
+   "token_id": "817584041003354925833742422612446794243606919302096727953896687521681637377",
+   "outcome_index": 1,
+   "ends": "2026-12-20T14:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 6.7,
+   "traders_entry": 0.48,
+   "avg_price": 0.4484,
+   "shares": 28.563405925663087,
+   "cost": 12.95,
+   "fees": 0.1413,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "9c02cf6a8ba5726c61bc9abf58ac3981",
+    "fee_rate": 0.02,
+    "event_id": 1704810787
+   },
+   "quotes": {
+    "prophetx": 0.4534,
+    "kalshi": 0.4673,
+    "polymarket_us": 0.4772
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T05:09:53.904770+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Bengals",
+   "market": "Spread: Bengals (-3.5)",
+   "link": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0101b76cfadeb309cb9f08c317f2290461000000000000000000000000000000",
+   "token_id": "455345653323433621612345399064554205485622830909911163940773862523294187520",
+   "outcome_index": 0,
+   "ends": "2026-12-20T18:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 13.4,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 13.252994745987689,
+   "cost": 6.47,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC20CINCAR-CIN4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4881,
+    "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
    "payout": null,

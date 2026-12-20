@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1168.8856049301446,
+ "cash": 1187.4523453996046,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7704,7 +7704,7 @@
   },
   {
    "placed_at": "2026-12-19T18:55:56.636889+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Bills",
    "market": "Bears vs. Bills",
@@ -7734,9 +7734,9 @@
     "kalshi": 0.6467
    },
    "intl_cost_per_share": 0.6417,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 18.57,
+   "profit": 6.56,
+   "settled_at": "2026-12-20T05:06:25.432675+00:00",
    "topped_up_at": null
   },
   {
