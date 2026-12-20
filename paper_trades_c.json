@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 600.4729811174155,
+ "cash": 612.6468761380997,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -15592,7 +15592,7 @@
   },
   {
    "placed_at": "2026-12-19T14:44:29.695051+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Casa Pia AC win on 2026-12-19?",
@@ -15621,9 +15621,9 @@
     "kalshi": 0.7641
    },
    "intl_cost_per_share": 0.7496,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 19.54,
+   "profit": 4.62,
+   "settled_at": "2026-12-20T00:11:25.671817+00:00",
    "topped_up_at": "2026-12-19T18:56:05.797153+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 0.7,
@@ -15669,7 +15669,7 @@
   {
    "placed_at": "2026-12-19T18:56:05.582768+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Bills",
    "market": "Bears vs. Bills",
    "link": "https://polymarket.com/event/nfl-chi-buf-2026-12-20",
@@ -15682,10 +15682,10 @@
    "bettors": 7,
    "avg_bankroll_pct": 11.2,
    "traders_entry": 0.62,
-   "avg_price": 0.63,
-   "shares": 11.35665625381972,
-   "cost": 7.34,
-   "fees": 0.19,
+   "avg_price": 0.6296,
+   "shares": 22.74425707508854,
+   "cost": 14.7,
+   "fees": 0.38,
    "venue": "kalshi",
    "venue_ref": {
     "venue": "kalshi",
@@ -15700,11 +15700,14 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-20T00:13:47.174437+00:00",
+   "top_up_bettors": 7,
+   "top_up_avg_bankroll_pct": 16.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2026-12-19T18:56:06.803094+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Kentucky Wildcats vs. North Carolina Tar Heels: O/U 150.5",
@@ -15733,9 +15736,9 @@
     "prophetx": 0.4835
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.35,
+   "settled_at": "2026-12-20T00:11:25.689701+00:00",
    "topped_up_at": null
   },
   {

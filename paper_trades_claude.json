@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 395.40810973678714,
+ "cash": 408.1892860983146,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -19767,7 +19767,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:11.867391+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will FC Barcelona vs. Real Sociedad de F\u00fatbol end in a draw?",
@@ -19796,14 +19796,14 @@
     "kalshi": 0.9259
    },
    "intl_cost_per_share": 0.9237,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 6.74,
+   "profit": 0.49,
+   "settled_at": "2026-12-20T00:11:26.326982+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-19T18:56:13.519477+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Morehead State Eagles",
    "market": "Spread: UNC Asheville Bulldogs (-5.5)",
@@ -19832,9 +19832,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.32,
+   "profit": 6.07,
+   "settled_at": "2026-12-20T00:11:26.363139+00:00",
    "topped_up_at": null
   },
   {
@@ -19979,6 +19979,44 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T00:13:48.088079+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Venezia FC vs. AC Monza: O/U 2.5",
+   "link": "https://polymarket.com/event/sea-ven-mon-2026-12-20-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01cebc7589330cc868fd053e1f4b7b89b3000000000000000000000000000000",
+   "token_id": "817584041003354925833742422612446794243606919302096727953896687521681637376",
+   "outcome_index": 0,
+   "ends": "2026-12-20T14:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.5146,
+   "shares": 12.087177068214803,
+   "cost": 6.28,
+   "fees": 0.0604,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "05dab387138d1fbf14de2ce6df03a4b9",
+    "fee_rate": 0.02,
+    "event_id": 1704810787
+   },
+   "quotes": {
+    "prophetx": 0.5196,
+    "polymarket_us": 0.5375,
+    "kalshi": 0.538
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,

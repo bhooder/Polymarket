@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 429.57293200845436,
+ "cash": 466.6475234517153,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -27958,7 +27958,7 @@
   },
   {
    "placed_at": "2026-12-18T20:11:24.113728+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will FC Barcelona win on 2026-12-19?",
@@ -27987,9 +27987,9 @@
     "kalshi": 0.878
    },
    "intl_cost_per_share": 0.8757,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.52,
+   "profit": 0.92,
+   "settled_at": "2026-12-20T00:11:25.140642+00:00",
    "topped_up_at": null
   },
   {
@@ -28221,7 +28221,7 @@
   },
   {
    "placed_at": "2026-12-18T23:44:14.327983+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Iowa",
    "market": "Spread: Tennessee (-3.5)",
@@ -28252,9 +28252,9 @@
     "polymarket_us": 0.5125
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.19,
+   "profit": 6.69,
+   "settled_at": "2026-12-20T00:11:25.169669+00:00",
    "topped_up_at": null
   },
   {
@@ -28593,7 +28593,7 @@
   },
   {
    "placed_at": "2026-12-19T08:43:15.704443+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Casa Pia AC win on 2026-12-19?",
@@ -28622,9 +28622,9 @@
     "kalshi": 0.7635
    },
    "intl_cost_per_share": 0.7496,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.37,
+   "profit": 3.88,
+   "settled_at": "2026-12-20T00:11:25.303322+00:00",
    "topped_up_at": "2026-12-19T14:44:25.362423+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 0.4,
@@ -29069,7 +29069,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:03.739603+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Kentucky Wildcats vs. North Carolina Tar Heels: O/U 150.5",
@@ -29098,9 +29098,9 @@
     "prophetx": 0.4835
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.08,
+   "settled_at": "2026-12-20T00:11:25.361940+00:00",
    "topped_up_at": null
   },
   {
