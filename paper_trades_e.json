@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1038.038492036022,
+ "cash": 1077.2243413732988,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -912,7 +912,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:07.845612+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Crystal Palace FC win on 2026-12-20?",
@@ -942,14 +942,14 @@
     "polymarket_us": 0.7231
    },
    "intl_cost_per_share": 0.7007,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.09,
+   "profit": 4.45,
+   "settled_at": "2026-12-20T19:55:05.222940+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T05:09:54.860829+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Manchester United FC win on 2026-12-20?",
@@ -978,9 +978,9 @@
     "kalshi": 0.8875
    },
    "intl_cost_per_share": 0.8757,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 24.09,
+   "profit": 2.71,
+   "settled_at": "2026-12-20T19:55:05.227231+00:00",
    "topped_up_at": "2026-12-20T10:52:19.930425+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 21.7,

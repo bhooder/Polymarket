@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 601.9899294928258,
+ "cash": 655.73168761937,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -14550,7 +14550,7 @@
   },
   {
    "placed_at": "2026-12-17T20:07:04.924894+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Manchester United FC win on 2026-12-20?",
@@ -14579,9 +14579,9 @@
     "kalshi": 0.8876
    },
    "intl_cost_per_share": 0.8853,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.85,
+   "profit": 2.09,
+   "settled_at": "2026-12-20T19:55:05.091319+00:00",
    "topped_up_at": "2026-12-19T14:44:28.228975+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 5.4,
@@ -15631,7 +15631,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:04.914783+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Crystal Palace FC win on 2026-12-20?",
@@ -15661,9 +15661,9 @@
     "polymarket_us": 0.7231
    },
    "intl_cost_per_share": 0.7007,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.84,
+   "profit": 6.14,
+   "settled_at": "2026-12-20T19:55:05.096334+00:00",
    "topped_up_at": null
   },
   {
@@ -15816,7 +15816,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:16.346288+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Ipswich Town FC win on 2026-12-20?",
@@ -15845,9 +15845,9 @@
     "kalshi": 0.9254
    },
    "intl_cost_per_share": 0.9237,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.54,
+   "profit": 1.24,
+   "settled_at": "2026-12-20T19:55:05.102898+00:00",
    "topped_up_at": null
   },
   {
@@ -16074,7 +16074,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:48.922235+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Getafe CF vs. Levante UD: O/U 2.5",
@@ -16105,14 +16105,14 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.26,
+   "profit": 6.41,
+   "settled_at": "2026-12-20T19:55:05.123952+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T15:57:49.740281+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Arsenal FC vs. Manchester United FC: O/U 2.5",
@@ -16141,9 +16141,9 @@
     "kalshi": 0.3354
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.88,
+   "settled_at": "2026-12-20T19:55:05.184158+00:00",
    "topped_up_at": null
   },
   {
@@ -16290,6 +16290,43 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T19:58:22.917487+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Hawks",
+   "market": "Spread: Thunder (-1.5)",
+   "link": "https://polymarket.com/event/nba-okc-atl-2026-12-20",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01a231222e7fd0891645683c153e508162000000000000000000000000000000",
+   "token_id": "738881180183489360583964491157277418200346601459512566702794629657210650625",
+   "outcome_index": 1,
+   "ends": "2026-12-21T00:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 2.2,
+   "traders_entry": 0.5,
+   "avg_price": 0.5,
+   "shares": 30.41545893719807,
+   "cost": 15.75,
+   "fees": 0.54,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC20OKCATL-OKC2",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5178,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,

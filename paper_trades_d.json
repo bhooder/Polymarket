@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1053.6855517308081,
+ "cash": 1078.1639477523,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1029,7 +1029,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:54.287431+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Manchester United FC win on 2026-12-20?",
@@ -1058,9 +1058,9 @@
     "kalshi": 0.8782
    },
    "intl_cost_per_share": 0.8757,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 24.48,
+   "profit": 2.98,
+   "settled_at": "2026-12-20T19:55:05.216998+00:00",
    "topped_up_at": null
   }
  ]

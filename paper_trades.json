@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1187.4523453996046,
+ "cash": 1197.2704816001294,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -7815,7 +7815,7 @@
   },
   {
    "placed_at": "2026-12-19T21:53:36.716130+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Crystal Palace FC win on 2026-12-20?",
@@ -7845,13 +7845,50 @@
     "polymarket_us": 0.7135
    },
    "intl_cost_per_share": 0.7007,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 34.5,
+   "profit": 10.18,
+   "settled_at": "2026-12-20T19:55:03.466594+00:00",
    "topped_up_at": "2026-12-20T00:13:46.924744+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 22.1,
    "top_up_size_multiplier": 1.0
+  },
+  {
+   "placed_at": "2026-12-20T19:58:19.011125+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Wizards",
+   "market": "Wizards vs. Nets",
+   "link": "https://polymarket.com/event/nba-was-bkn-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ed16538396990f40d9617b6e702b2e87000000000000000000000000000000",
+   "token_id": "871209692888808827138922907201437325332289932400226897912667122482433490944",
+   "outcome_index": 0,
+   "ends": "2026-12-20T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 27.1,
+   "traders_entry": 0.48,
+   "avg_price": 0.49,
+   "shares": 48.611507941981465,
+   "cost": 24.68,
+   "fees": 0.86,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC20WASBKN-WAS",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5077,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
   }
  ]
 }

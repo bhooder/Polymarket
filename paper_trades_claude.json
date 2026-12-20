@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 358.03333543982984,
+ "cash": 426.4303422427913,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -19694,7 +19694,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:10.803315+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Crystal Palace FC win on 2026-12-20?",
@@ -19724,9 +19724,9 @@
     "polymarket_us": 0.7231
    },
    "intl_cost_per_share": 0.7007,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.85,
+   "profit": 2.6,
+   "settled_at": "2026-12-20T19:55:05.678515+00:00",
    "topped_up_at": null
   },
   {
@@ -19986,7 +19986,7 @@
   },
   {
    "placed_at": "2026-12-20T00:13:48.088079+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Venezia FC vs. AC Monza: O/U 2.5",
@@ -20017,9 +20017,9 @@
     "kalshi": 0.538
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.09,
+   "profit": 5.81,
+   "settled_at": "2026-12-20T19:55:05.797496+00:00",
    "topped_up_at": null
   },
   {
@@ -20316,7 +20316,7 @@
   },
   {
    "placed_at": "2026-12-20T05:10:02.234235+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Boston College Eagles",
    "market": "Spread: Boston College Eagles (-25.5)",
@@ -20345,14 +20345,14 @@
     "polymarket_us": 0.5292
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.09,
+   "profit": 5.69,
+   "settled_at": "2026-12-20T19:55:06.393768+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:20.925279+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Aris Thessaloniki win on 2026-12-20?",
@@ -20381,9 +20381,9 @@
     "kalshi": 0.8215
    },
    "intl_cost_per_share": 0.8274,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.86,
+   "profit": 1.4,
+   "settled_at": "2026-12-20T19:55:06.456926+00:00",
    "topped_up_at": null
   },
   {
@@ -20608,7 +20608,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:56.002116+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Yes",
    "market": "Will TSG 1899 Hoffenheim win on 2026-12-20?",
@@ -20637,9 +20637,9 @@
     "kalshi": 0.5774
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.36,
+   "profit": 9.45,
+   "settled_at": "2026-12-20T19:55:06.755841+00:00",
    "topped_up_at": null
   },
   {
@@ -20681,7 +20681,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:58.049038+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Real Sporting de Gij\u00f3n win on 2026-12-20?",
@@ -20710,9 +20710,9 @@
     "kalshi": 0.5478
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.78,
+   "profit": 5.33,
+   "settled_at": "2026-12-20T19:55:06.882033+00:00",
    "topped_up_at": null
   },
   {
@@ -20753,7 +20753,7 @@
   },
   {
    "placed_at": "2026-12-20T15:58:01.104217+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "1. FC Union Berlin vs. TSG 1899 Hoffenheim: O/U 3.5",
@@ -20782,14 +20782,14 @@
     "prophetx": 0.5441
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-20T19:55:06.943987+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T15:58:01.890356+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Siena Saints vs. Colgate Raiders: O/U 154.5",
@@ -20818,9 +20818,9 @@
     "polymarket_us": 0.3231
    },
    "intl_cost_per_share": 0.3105,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.87,
+   "settled_at": "2026-12-20T19:55:07.060809+00:00",
    "topped_up_at": null
   },
   {
@@ -20856,6 +20856,42 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T19:58:24.271835+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0184f5da508515d92452922fe07adfd805000000000000000000000000000000",
+   "token_id": "687233474737081715581853403567423919559874936402299510981163627261814898688",
+   "outcome_index": 0,
+   "ends": "2026-12-21T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.64,
+   "avg_price": 0.6403,
+   "shares": 10.296263242375602,
+   "cost": 6.64,
+   "fees": 0.0474,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "ad5d0153bcd52944796887192405970c",
+    "fee_rate": 0.02,
+    "event_id": 1704806390
+   },
+   "quotes": {
+    "prophetx": 0.6449
+   },
+   "intl_cost_per_share": 0.6515,
    "payout": null,
    "profit": null,
    "settled_at": null,
