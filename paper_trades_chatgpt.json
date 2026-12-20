@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 936.80437772306,
+ "cash": 927.2446163681717,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2754,6 +2754,42 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T10:52:29.082248+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Ravens vs. Steelers: O/U 40.5",
+   "link": "https://polymarket.com/event/nfl-bal-pit-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01045598d6feb400c7911c141fe38701f8000000000000000000000000000000",
+   "token_id": "459971005835359740713303797520550730043114909554618422550482237533898932224",
+   "outcome_index": 0,
+   "ends": "2026-12-20T18:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 12.9,
+   "traders_entry": 0.47,
+   "avg_price": 0.44,
+   "shares": 20.88582126110995,
+   "cost": 9.56,
+   "fees": 0.37,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLTOTAL-26DEC20BALPIT-41",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4577
+   },
+   "intl_cost_per_share": 0.4523,
    "payout": null,
    "profit": null,
    "settled_at": null,
