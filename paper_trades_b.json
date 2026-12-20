@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 473.1222532342862,
+ "cash": 496.102766074552,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -29216,7 +29216,7 @@
   },
   {
    "placed_at": "2026-12-20T05:09:53.904770+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bengals",
    "market": "Spread: Bengals (-3.5)",
@@ -29246,9 +29246,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.47,
+   "settled_at": "2026-12-20T23:20:49.463772+00:00",
    "topped_up_at": null
   },
   {
@@ -29289,7 +29289,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:08.398144+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Raptors",
    "market": "Rockets vs. Raptors",
@@ -29320,9 +29320,9 @@
     "kalshi": 0.3046
    },
    "intl_cost_per_share": 0.2901,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 32.23,
+   "profit": 22.41,
+   "settled_at": "2026-12-20T23:20:49.479323+00:00",
    "topped_up_at": null
   },
   {
@@ -29365,7 +29365,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:09.771004+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Falcons vs. Commanders: O/U 42.5",
@@ -29394,9 +29394,9 @@
     "kalshi": 0.4878
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.18,
+   "settled_at": "2026-12-20T23:20:49.512301+00:00",
    "topped_up_at": null
   },
   {
@@ -29475,7 +29475,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:12.240991+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Colts vs. Titans: O/U 48.5",
@@ -29504,14 +29504,14 @@
     "kalshi": 0.4373
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.18,
+   "settled_at": "2026-12-20T23:20:49.527651+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:12.637839+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Ravens vs. Steelers: O/U 38.5",
@@ -29540,9 +29540,9 @@
     "kalshi": 0.5276
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.3,
+   "settled_at": "2026-12-20T23:20:49.571856+00:00",
    "topped_up_at": "2026-12-20T15:57:32.894426+00:00",
    "top_up_bettors": 7,
    "top_up_avg_bankroll_pct": 4.2,
@@ -29623,7 +29623,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:34.448965+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Colts",
    "market": "Colts vs. Titans",
@@ -29653,9 +29653,9 @@
     "polymarket_us": 0.4848
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.43,
+   "settled_at": "2026-12-20T23:20:49.588089+00:00",
    "topped_up_at": null
   },
   {
@@ -29809,7 +29809,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:40.448659+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Jaguars",
    "market": "Jaguars vs. Texans",
@@ -29838,9 +29838,9 @@
     "polymarket_us": 0.3802
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.89,
+   "profit": 9.85,
+   "settled_at": "2026-12-20T23:20:49.674587+00:00",
    "topped_up_at": null
   },
   {
@@ -29919,7 +29919,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:45.164300+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will KVC Westerlo win on 2026-12-20?",
@@ -29949,9 +29949,9 @@
     "polymarket_us": 0.7039
    },
    "intl_cost_per_share": 0.6909,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.71,
+   "settled_at": "2026-12-20T23:20:49.691951+00:00",
    "topped_up_at": null
   },
   {
@@ -30031,7 +30031,7 @@
   },
   {
    "placed_at": "2026-12-20T19:58:21.255500+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Wizards",
    "market": "Wizards vs. Nets",
@@ -30061,6 +30061,78 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
+   "payout": 0.0,
+   "profit": -6.69,
+   "settled_at": "2026-12-20T23:20:49.746959+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:18.829258+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Vikings",
+   "market": "Spread: Vikings (-3.5)",
+   "link": "https://polymarket.com/event/nfl-det-min-2026-12-21",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x011e6fe917b1275748fa490beedf80d5c8000000000000000000000000000000",
+   "token_id": "506090638533744620459563677093521355761960845281102300500811063471535816704",
+   "outcome_index": 0,
+   "ends": "2026-12-21T01:20:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 12.2,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 23.810742512222912,
+   "cost": 12.56,
+   "fees": 0.42,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC20DETMIN-MIN4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5276
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:20.080767+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Warriors vs. Bucks: O/U 231.5",
+   "link": "https://polymarket.com/event/nba-gsw-mil-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f4a416e6c6e0bfa52b6c182f230f1d94000000000000000000000000000000",
+   "token_id": "884556036212533211020708897887205530623370418371158361894433308497693114369",
+   "outcome_index": 1,
+   "ends": "2026-12-21T01:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.2,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 25.24765212916506,
+   "cost": 12.57,
+   "fees": 0.45,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC20GSWMIL-232",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4978
+   },
+   "intl_cost_per_share": 0.5125,
    "payout": null,
    "profit": null,
    "settled_at": null,

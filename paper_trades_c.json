@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 655.73168761937,
+ "cash": 678.002182956608,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -15852,7 +15852,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:16.975734+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Raptors",
    "market": "Rockets vs. Raptors",
@@ -15882,14 +15882,14 @@
     "kalshi": 0.3044
    },
    "intl_cost_per_share": 0.2901,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 37.45,
+   "profit": 26.05,
+   "settled_at": "2026-12-20T23:20:49.927053+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:17.383370+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Falcons vs. Commanders: O/U 42.5",
@@ -15918,9 +15918,9 @@
     "kalshi": 0.4878
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -15.51,
+   "settled_at": "2026-12-20T23:20:49.938360+00:00",
    "topped_up_at": "2026-12-20T15:57:48.128667+00:00",
    "top_up_bettors": 7,
    "top_up_avg_bankroll_pct": 2.2,
@@ -16002,7 +16002,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:19.544331+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Colts vs. Titans: O/U 48.5",
@@ -16031,14 +16031,14 @@
     "kalshi": 0.4371
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -15.3,
+   "settled_at": "2026-12-20T23:20:49.951504+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T15:57:47.895013+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Ravens vs. Steelers: O/U 38.5",
@@ -16067,9 +16067,9 @@
     "kalshi": 0.5475
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -15.68,
+   "settled_at": "2026-12-20T23:20:49.964075+00:00",
    "topped_up_at": null
   },
   {
@@ -16222,7 +16222,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:52.804065+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will KVC Westerlo win on 2026-12-20?",
@@ -16252,9 +16252,9 @@
     "polymarket_us": 0.7039
    },
    "intl_cost_per_share": 0.6909,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.85,
+   "settled_at": "2026-12-20T23:20:49.989364+00:00",
    "topped_up_at": null
   },
   {
@@ -16327,6 +16327,78 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:20.372943+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Vikings",
+   "market": "Spread: Vikings (-3.5)",
+   "link": "https://polymarket.com/event/nfl-det-min-2026-12-21",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x011e6fe917b1275748fa490beedf80d5c8000000000000000000000000000000",
+   "token_id": "506090638533744620459563677093521355761960845281102300500811063471535816704",
+   "outcome_index": 0,
+   "ends": "2026-12-21T01:20:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 12.2,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 14.369858936516694,
+   "cost": 7.59,
+   "fees": 0.26,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC20DETMIN-MIN4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5281
+   },
+   "intl_cost_per_share": 0.5225,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:20.998552+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Spurs vs. Pelicans: O/U 225.5",
+   "link": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01951c875061dff075e74f896c2b76d204000000000000000000000000000000",
+   "token_id": "715769958191002530182543186127165092540201748416411968378211720866216017920",
+   "outcome_index": 0,
+   "ends": "2026-12-21T00:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 1.2,
+   "traders_entry": 0.49,
+   "avg_price": 0.495,
+   "shares": 15.178512056459518,
+   "cost": 7.59,
+   "fees": 0.0759,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e528aaa84c2c321f403553bfb91ab0e8",
+    "fee_rate": 0.02,
+    "event_id": 1704878397
+   },
+   "quotes": {
+    "prophetx": 0.5
+   },
+   "intl_cost_per_share": 0.5025,
    "payout": null,
    "profit": null,
    "settled_at": null,

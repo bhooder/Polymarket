@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 917.6846163681718,
+ "cash": 901.0195168275899,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2648,7 +2648,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:19.700236+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Dolphins",
    "market": "Spread: Packers (-14.5)",
@@ -2678,9 +2678,9 @@
     "polymarket_us": 0.5723
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.44,
+   "settled_at": "2026-12-20T23:23:21.813753+00:00",
    "topped_up_at": null
   },
   {
@@ -2723,7 +2723,7 @@
   },
   {
    "placed_at": "2026-12-20T05:10:05.579529+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bengals",
    "market": "Spread: Bengals (-3.5)",
@@ -2754,14 +2754,14 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.56,
+   "settled_at": "2026-12-20T23:23:21.845993+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:29.082248+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Ravens vs. Steelers: O/U 40.5",
@@ -2790,9 +2790,9 @@
     "kalshi": 0.4577
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.56,
+   "settled_at": "2026-12-20T23:23:21.875935+00:00",
    "topped_up_at": null
   },
   {
@@ -2826,6 +2826,79 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:22.412519+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Bucks",
+   "market": "Warriors vs. Bucks",
+   "link": "https://polymarket.com/event/nba-gsw-mil-2026-12-20",
+   "market_type": "moneyline",
+   "size_multiplier": 0.879,
+   "condition_id": "0x01913284b89267b2eb27afb22d554c0bbf000000000000000000000000000000",
+   "token_id": "708854338444120929302125306636199269966179365981801268625762715248512466945",
+   "outcome_index": 1,
+   "ends": "2026-12-21T01:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 18.1,
+   "traders_entry": 0.38,
+   "avg_price": 0.3623,
+   "shares": 22.210732684602174,
+   "cost": 8.15,
+   "fees": 0.1026,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e2ca28193717d0828972db97bbee9823",
+    "fee_rate": 0.02,
+    "event_id": 1704878441
+   },
+   "quotes": {
+    "prophetx": 0.3669,
+    "kalshi": 0.3762
+   },
+   "intl_cost_per_share": 0.3715,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-20T23:23:22.836429+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Lions",
+   "market": "Lions vs. Vikings",
+   "link": "https://polymarket.com/event/nfl-det-min-2026-12-21",
+   "market_type": "moneyline",
+   "size_multiplier": 0.919,
+   "condition_id": "0x014201073755ed1a2b9f7f3c2b5cae1bab000000000000000000000000000000",
+   "token_id": "568931851152137236948576901026446456643638812051782661406398126604926582784",
+   "outcome_index": 0,
+   "ends": "2026-12-21T01:20:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 18.1,
+   "traders_entry": 0.36,
+   "avg_price": 0.36,
+   "shares": 22.625276501616472,
+   "cost": 8.52,
+   "fees": 0.37,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLGAME-26DEC20DETMIN-DET",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3764
+   },
+   "intl_cost_per_share": 0.3817,
    "payout": null,
    "profit": null,
    "settled_at": null,

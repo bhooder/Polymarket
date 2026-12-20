@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 426.4303422427913,
+ "cash": 457.99745299825315,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -19657,7 +19657,7 @@
   },
   {
    "placed_at": "2026-12-19T18:56:09.341624+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Packers",
    "market": "Spread: Packers (-13.5)",
@@ -19687,9 +19687,9 @@
     "kalshi": 0.5579
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.42,
+   "profit": 5.17,
+   "settled_at": "2026-12-20T23:20:50.277743+00:00",
    "topped_up_at": null
   },
   {
@@ -20061,7 +20061,7 @@
   },
   {
    "placed_at": "2026-12-20T05:09:58.280833+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Wizards vs. Nets: O/U 223.5",
@@ -20091,9 +20091,9 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.39,
+   "settled_at": "2026-12-20T23:20:50.354154+00:00",
    "topped_up_at": null
   },
   {
@@ -20280,7 +20280,7 @@
   },
   {
    "placed_at": "2026-12-20T05:10:01.396391+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Delaware Fightin Blue Hens",
    "market": "Spread: Delaware Fightin' Blue Hens (-1.5)",
@@ -20309,9 +20309,9 @@
     "polymarket_us": 0.5151
    },
    "intl_cost_per_share": 0.5975,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.43,
+   "profit": 6.03,
+   "settled_at": "2026-12-20T23:20:50.492609+00:00",
    "topped_up_at": null
   },
   {
@@ -20388,7 +20388,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:22.375176+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Ravens vs. Steelers: O/U 40.5",
@@ -20417,14 +20417,14 @@
     "kalshi": 0.4577
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-20T23:20:50.522460+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:22.772727+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Falcons vs. Commanders: O/U 40.5",
@@ -20453,14 +20453,14 @@
     "kalshi": 0.4473
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.45,
+   "settled_at": "2026-12-20T23:20:50.538020+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T10:52:24.200366+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Colts vs. Titans: O/U 48.5",
@@ -20489,9 +20489,9 @@
     "kalshi": 0.4376
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-20T23:20:50.547785+00:00",
    "topped_up_at": null
   },
   {
@@ -20571,7 +20571,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:26.714861+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Nets",
    "market": "Spread: Wizards (-10.5)",
@@ -20601,9 +20601,9 @@
     "kalshi": 0.8404
    },
    "intl_cost_per_share": 0.8467,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.73,
+   "profit": 1.27,
+   "settled_at": "2026-12-20T23:20:50.601048+00:00",
    "topped_up_at": null
   },
   {
@@ -20644,7 +20644,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:56.848600+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Commanders",
    "market": "Spread: Commanders (-5.5)",
@@ -20674,9 +20674,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-20T23:20:50.649479+00:00",
    "topped_up_at": null
   },
   {
