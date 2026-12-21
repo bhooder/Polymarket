@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 891.8475536610679,
+ "cash": 905.339625828319,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2833,7 +2833,7 @@
   },
   {
    "placed_at": "2026-12-20T23:23:22.412519+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bucks",
    "market": "Warriors vs. Bucks",
@@ -2863,14 +2863,14 @@
     "kalshi": 0.3762
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.15,
+   "settled_at": "2026-12-21T09:35:32.103005+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-20T23:23:22.836429+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Lions",
    "market": "Lions vs. Vikings",
@@ -2899,14 +2899,14 @@
     "kalshi": 0.3764
    },
    "intl_cost_per_share": 0.3817,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.63,
+   "profit": 14.11,
+   "settled_at": "2026-12-21T09:35:32.182846+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-21T02:28:31.584628+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Pacers vs. Clippers: O/U 224.5",
@@ -2936,6 +2936,42 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
+   "payout": 0.0,
+   "profit": -9.17,
+   "settled_at": "2026-12-21T09:35:32.336854+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-21T09:35:33.116172+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Chelsea FC win on 2026-12-21?",
+   "link": "https://polymarket.com/event/epl-che-ast-2026-12-21",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02bfd9b3ecf437bdd96a7def1cdef026e1000300000000000000000000000000",
+   "token_id": "1243596016281077341075231010628725202106849935740360368898871238496947798017",
+   "outcome_index": 1,
+   "ends": "2026-12-21T20:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 66.9,
+   "traders_entry": 0.53,
+   "avg_price": 0.52,
+   "shares": 16.98693141224101,
+   "cost": 9.13,
+   "fees": 0.3,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC21CFCAVL-CFC",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5377
+   },
+   "intl_cost_per_share": 0.5425,
    "payout": null,
    "profit": null,
    "settled_at": null,

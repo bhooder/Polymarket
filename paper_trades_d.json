@@ -1065,7 +1065,7 @@
   },
   {
    "placed_at": "2026-12-21T02:28:28.470243+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Pacers vs. Clippers: O/U 224.5",
@@ -1096,9 +1096,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.78,
+   "settled_at": "2026-12-21T09:32:02.144729+00:00",
    "topped_up_at": null
   }
  ]
