@@ -29956,7 +29956,7 @@
   },
   {
    "placed_at": "2026-12-20T15:57:47.054923+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Cavaliers",
    "market": "Spread: Cavaliers (-7.5)",
@@ -29987,9 +29987,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.72,
+   "settled_at": "2026-12-21T02:25:01.921691+00:00",
    "topped_up_at": null
   },
   {

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1078.1639477523,
+ "cash": 1067.3839477523,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1061,6 +1061,44 @@
    "payout": 24.48,
    "profit": 2.98,
    "settled_at": "2026-12-20T19:55:05.216998+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-21T02:28:28.470243+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Pacers vs. Clippers: O/U 224.5",
+   "link": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0151ef9851c72e6886a31a0571c560f737000000000000000000000000000000",
+   "token_id": "597081084731325922861787944334746171307407052182705776879470810299623276545",
+   "outcome_index": 1,
+   "ends": "2026-12-21T03:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 33.6,
+   "traders_entry": 0.5,
+   "avg_price": 0.4739,
+   "shares": 22.508975705843728,
+   "cost": 10.78,
+   "fees": 0.1122,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "5ae80b5a3e917f3a8d35992ee058c808",
+    "fee_rate": 0.02,
+    "event_id": 1704878417
+   },
+   "quotes": {
+    "prophetx": 0.4789,
+    "kalshi": 0.4877,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

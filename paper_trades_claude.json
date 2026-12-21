@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 457.99745299825315,
+ "cash": 475.59064037183884,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -19875,7 +19875,7 @@
   },
   {
    "placed_at": "2026-12-19T21:53:41.403214+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Raptors",
    "market": "Rockets vs. Raptors",
@@ -19905,9 +19905,9 @@
     "kalshi": 0.3147
    },
    "intl_cost_per_share": 0.3003,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 30.77,
+   "profit": 21.15,
+   "settled_at": "2026-12-21T02:25:02.786427+00:00",
    "topped_up_at": null
   },
   {
@@ -20496,7 +20496,7 @@
   },
   {
    "placed_at": "2026-12-20T10:52:25.311512+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Cavaliers",
    "market": "Spread: Cavaliers (-8.5)",
@@ -20527,9 +20527,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4751,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.46,
+   "settled_at": "2026-12-21T02:25:03.111368+00:00",
    "topped_up_at": null
   },
   {
@@ -20892,6 +20892,79 @@
     "prophetx": 0.6449
    },
    "intl_cost_per_share": 0.6515,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-21T02:28:29.286504+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Spurs",
+   "market": "Bucks vs. Spurs",
+   "link": "https://polymarket.com/event/nba-mil-sas-2026-12-21",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010cb7ebc20171bb8f79874c21f3803d28000000000000000000000000000000",
+   "token_id": "474784388960715175076216257181009032721662754117009558350607010720252952577",
+   "outcome_index": 1,
+   "ends": "2026-12-22T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.85,
+   "avg_price": 0.86,
+   "shares": 7.5769090816970435,
+   "cost": 6.59,
+   "fees": 0.07,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC21MILSAS-SAS",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8692
+   },
+   "intl_cost_per_share": 0.866,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-21T02:28:29.779567+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Heat",
+   "market": "Bulls vs. Heat",
+   "link": "https://polymarket.com/event/nba-chi-mia-2026-12-21",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01cde55a08ebfc73125c7fb8b25536d23f000000000000000000000000000000",
+   "token_id": "816099424111027655397953761948967502399078747703725234673402537909877211137",
+   "outcome_index": 1,
+   "ends": "2026-12-22T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.7,
+   "avg_price": 0.7,
+   "shares": 9.11353892960863,
+   "cost": 6.59,
+   "fees": 0.2105,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "aec-nba-chi-mia-2026-12-21",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.7231,
+    "kalshi": 0.7345
+   },
+   "intl_cost_per_share": 0.7203,
    "payout": null,
    "profit": null,
    "settled_at": null,
