@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 515.5876930305069,
+ "cash": 504.0576930305069,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -30170,6 +30170,44 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4523,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-22T01:50:09.112338+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Nuggets",
+   "market": "Spread: Nuggets (-10.5)",
+   "link": "https://polymarket.com/event/nba-den-lac-2026-12-21",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x015e47e60ab4525b2068629ca3db8c7ec5000000000000000000000000000000",
+   "token_id": "618892698578093052725763895628168755934293622288689197669313336291490791424",
+   "outcome_index": 0,
+   "ends": "2026-12-22T03:30:00+00:00",
+   "bettors": 7,
+   "avg_bankroll_pct": 3.0,
+   "traders_entry": 0.51,
+   "avg_price": 0.5098,
+   "shares": 22.396960418222555,
+   "cost": 11.53,
+   "fees": 0.1119,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "320f3bc47e418cb86543b439a39f9d79",
+    "fee_rate": 0.02,
+    "event_id": 1704878949
+   },
+   "quotes": {
+    "prophetx": 0.5148,
+    "polymarket_us": 0.5375,
+    "kalshi": 0.5377
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,
