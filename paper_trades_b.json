@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 504.0576930305069,
+ "cash": 539.0517561151162,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -30140,7 +30140,7 @@
   },
   {
    "placed_at": "2026-12-21T09:35:22.357005+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Hornets",
    "market": "76ers vs. Hornets",
@@ -30170,14 +30170,14 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.6,
+   "profit": 6.84,
+   "settled_at": "2026-12-22T08:03:01.880140+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-22T01:50:09.112338+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Nuggets",
    "market": "Spread: Nuggets (-10.5)",
@@ -30208,9 +30208,9 @@
     "kalshi": 0.5377
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.4,
+   "profit": 10.87,
+   "settled_at": "2026-12-22T08:03:01.880199+00:00",
    "topped_up_at": null
   }
  ]
