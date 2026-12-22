@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1182.8209777542274,
+ "cash": 1170.9909777542275,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8035,6 +8035,42 @@
    "payout": 43.26,
    "profit": 20.01,
    "settled_at": "2026-12-22T01:47:29.004166+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-22T15:51:59.648947+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Arizona State vs. Washington: O/U 49.5",
+   "link": "https://polymarket.com/event/cfb-arzst-wash-2026-12-22",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ed4d2c3495b1f69ac02bdd5e7d8c16e1000000000000000000000000000000",
+   "token_id": "871588229179919890044873860105838191738916027663170914859277373875551207424",
+   "outcome_index": 0,
+   "ends": "2026-12-23T01:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 31.1,
+   "traders_entry": 0.47,
+   "avg_price": 0.4525,
+   "shares": 25.86111494047086,
+   "cost": 11.83,
+   "fees": 0.1281,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "1d299f1950b7cd02d0b0014d6e29d82c",
+    "fee_rate": 0.02,
+    "event_id": 1704803557
+   },
+   "quotes": {
+    "prophetx": 0.4574
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
