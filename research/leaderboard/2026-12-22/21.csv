@@ -1,0 +1,13 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+73c947bc0352,2026-12-22T21:08:55Z,status_change,0x5268527977,0x5268527977f700f9bf9b6d5cd843859e4e70135d,HomeRunHazard,92,95513.3430870045,48952615.580643654,scanned,off_board,,0.0,42.2,0,408135.3081,361,147
+74f951f6b8cf,2026-12-22T21:08:55Z,status_change,0x02b4401ae7,0x02b4401ae7ead14477e944f79e9db07ce9ab7092,alohaa,95,89030.32105499992,13295462.355006995,scanned,off_board,,0.0,0.4,0,25893.5218,2,0
+0d29c232f09a,2026-12-22T21:08:55Z,status_change,0x2b3ff45c91,0x2b3ff45c91540e46fae1e0c72f61f4b049453446,Mentallyillgambld,97,87304.89181425,298003.922842,scanned,off_board,,0.0,0.1,0,32089.3512,1,0
+8610a76c2f70,2026-12-22T21:08:55Z,status_change,0x2d6ac4f703,0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add,GC-P,187,42829.09703545881,6922825.708079004,scanned,off_board,,0.0,0.2,0,35267.1393,27,14
+28bcf4828595,2026-12-22T21:08:55Z,status_change,0x350bd0431f,0x350bd0431fdf0df5474a910b1627bc08b23bdf3b,thirdt1me,190,41755.56419719123,14371197.547583014,scanned,off_board,,0.0,,,33760.6218,13,8
+2197cb19d5bd,2026-12-22T21:08:55Z,status_change,0x765e6a480a,0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd,0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd,193,41337.316184531075,1767715.665418002,skipped_bot,off_board,,0.716,97.4,1,,,
+92299e55a66b,2026-12-22T21:08:55Z,status_change,0x46072f22bc,0x46072f22bc5624f7ff43489d570fdc7e745ad542,,,,,off_board,scanned,,,,,,,
+8c0890eeb9cc,2026-12-22T21:08:55Z,status_change,0x5bf4d5c0ef,0x5bf4d5c0ef9e1ccdf8832767b446ef19413e2c22,,,,,off_board,scanned,,,,,,,
+2101e32bcfe4,2026-12-22T21:08:55Z,status_change,0x6eb744d27b,0x6eb744d27b04a6c611961124b52ffbdbf7c13cd4,,,,,off_board,scanned,,,,,,,
+ff8d729940f8,2026-12-22T21:08:55Z,status_change,0x9b979a0656,0x9b979a065641e8cfde3022a30ed2d9415cf55e12,,,,,off_board,scanned,,,,,,,
+978c5f237a3e,2026-12-22T21:08:55Z,status_change,0xa15e5131d6,0xa15e5131d62a97bdbb0430cdfbcded23f7e74876,,,,,off_board,scanned,,,,,,,
+02eabfa3520d,2026-12-22T21:08:55Z,status_change,0xe23cd5fb6b,0xe23cd5fb6bee7b1c9f60f5d9969ac7ba52cc5ae7,,,,,off_board,scanned,,,,,,,
