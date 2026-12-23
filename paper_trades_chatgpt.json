@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 922.32655724056,
+ "cash": 903.889936411634,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -2975,6 +2975,80 @@
    "payout": 16.99,
    "profit": 7.86,
    "settled_at": "2026-12-22T01:50:12.334802+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-23T20:51:48.757191+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pelicans",
+   "market": "Spread: Pelicans (-1.5)",
+   "link": "https://polymarket.com/event/nba-okc-nop-2026-12-23",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0157fb3c835214eb5f443deb7730d9b3ca000000000000000000000000000000",
+   "token_id": "607762512978506953817903518571830367488374421396819511451102938754749300736",
+   "outcome_index": 0,
+   "ends": "2026-12-24T01:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 10.6,
+   "traders_entry": 0.45,
+   "avg_price": 0.43,
+   "shares": 20.596792625408973,
+   "cost": 9.22,
+   "fees": 0.36,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC23OKCNOP-NOP2",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4475
+   },
+   "intl_cost_per_share": 0.4523,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-23T20:51:49.792896+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Hornets vs. Magic: O/U 207.5",
+   "link": "https://polymarket.com/event/nba-cha-orl-2026-12-23",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x014e74891419fd40d4a92d583173f77978000000000000000000000000000000",
+   "token_id": "590931217841838670246354351479159741168039449948175559724258107593137848321",
+   "outcome_index": 1,
+   "ends": "2026-12-24T00:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 11.3,
+   "traders_entry": 0.49,
+   "avg_price": 0.4695,
+   "shares": 19.432415683359658,
+   "cost": 9.22,
+   "fees": 0.0968,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "0df5be1948b2a98b5e49dfecf0137569",
+    "fee_rate": 0.02,
+    "event_id": 1704880101
+   },
+   "quotes": {
+    "prophetx": 0.4745,
+    "kalshi": 0.4875,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
