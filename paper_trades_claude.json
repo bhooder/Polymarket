@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 429.68904990816003,
+ "cash": 416.61264647551127,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22352,6 +22352,78 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-23T15:15:38.349452+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Southeastern Louisiana Lions vs. Dayton Flyers: O/U 141.5",
+   "link": "https://polymarket.com/event/cbb-selou-day-2026-12-23",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01258bb0c450ac1b791eeff3140f1e4c78000000000000000000000000000000",
+   "token_id": "518650298347279739425830147611071260575829088358649987434553831820741312513",
+   "outcome_index": 1,
+   "ends": "2026-12-24T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 13.148345097818462,
+   "cost": 6.54,
+   "fees": 0.3603,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-selou-day-2026-12-23-141pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-23T15:15:38.542154+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Cavaliers vs. Wizards: O/U 226.5",
+   "link": "https://polymarket.com/event/nba-cle-was-2026-12-23",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010617b7b1e68bbe0f50920325a36d9879000000000000000000000000000000",
+   "token_id": "463077623543269660678606521913006826090900470119900501224083922413231800321",
+   "outcome_index": 1,
+   "ends": "2026-12-24T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 13.396603048188794,
+   "cost": 6.54,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC23CLEWAS-227",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4879
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
