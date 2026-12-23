@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1170.9909777542275,
+ "cash": 1196.8520926946983,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8039,7 +8039,7 @@
   },
   {
    "placed_at": "2026-12-22T15:51:59.648947+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Arizona State vs. Washington: O/U 49.5",
@@ -8068,9 +8068,9 @@
     "prophetx": 0.4574
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 25.86,
+   "profit": 14.03,
+   "settled_at": "2026-12-23T07:35:40.827237+00:00",
    "topped_up_at": null
   }
  ]
