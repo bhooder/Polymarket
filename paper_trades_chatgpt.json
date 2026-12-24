@@ -2979,7 +2979,7 @@
   },
   {
    "placed_at": "2026-12-23T20:51:48.757191+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pelicans",
    "market": "Spread: Pelicans (-1.5)",
@@ -3008,14 +3008,14 @@
     "kalshi": 0.4475
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.22,
+   "settled_at": "2026-12-24T07:18:52.475567+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-23T20:51:49.792896+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hornets vs. Magic: O/U 207.5",
@@ -3046,9 +3046,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.22,
+   "settled_at": "2026-12-24T07:18:52.475601+00:00",
    "topped_up_at": null
   }
  ]

@@ -8075,7 +8075,7 @@
   },
   {
    "placed_at": "2026-12-23T20:51:17.738410+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Heat",
    "market": "Spread: Heat (-9.5)",
@@ -8106,14 +8106,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.97,
+   "settled_at": "2026-12-24T07:16:55.006252+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-23T20:51:18.452203+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pelicans",
    "market": "Spread: Pelicans (-1.5)",
@@ -8143,9 +8143,9 @@
     "kalshi": 0.4472
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.97,
+   "settled_at": "2026-12-24T07:16:55.006296+00:00",
    "topped_up_at": null
   }
  ]
