@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 402.89949623609317,
+ "cash": 396.9646916648841,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -30761,6 +30761,44 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-24T01:01:43.934912+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Nuggets",
+   "market": "Nuggets vs. Lakers",
+   "link": "https://polymarket.com/event/nba-den-lal-2026-12-23",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0106315973d74e132f2cf6bc39151f62b7000000000000000000000000000000",
+   "token_id": "463254528177667681812569766294902041904660195277304851947336026540728123392",
+   "outcome_index": 0,
+   "ends": "2026-12-24T03:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 4.2,
+   "traders_entry": 0.4,
+   "avg_price": 0.41,
+   "shares": 13.889767246851381,
+   "cost": 5.93,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC23DENLAL-DEN",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4215,
+    "kalshi": 0.4273,
+    "polymarket_us": 0.4468
+   },
+   "intl_cost_per_share": 0.4322,
    "payout": null,
    "profit": null,
    "settled_at": null,
