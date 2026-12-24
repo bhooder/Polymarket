@@ -1,0 +1,5 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+c88be75b4719,2026-12-24T15:00:42Z,status_change,0x7c45906e3b,0x7c45906e3bcc8baee6387a78af08611bf0fccd70,laoluojiushiwo,175,39781.251389375,125087.057592,scanned,off_board,,0.033,,,24957.9295,3,0
+8c227aad0c97,2026-12-24T15:00:42Z,status_change,0xbc651060ab,0xbc651060abb7c5f99988c352c8f4f8b2fb2696c8,double6,181,38645.898791977,445321.90557000006,scanned,off_board,,0.0,0.1,0,0,0,0
+b88737dbc785,2026-12-24T15:00:42Z,status_change,0x8bfee7aeca,0x8bfee7aeca33003fe9d7398d5143dc7866542d74,,,,,off_board,scanned,,,,,,,
+fd0bf248b8a3,2026-12-24T15:00:42Z,status_change,0x97cc0cd39a,0x97cc0cd39aa47cd03d085b36d5a514af4f59475b,,,,,off_board,scanned,,,,,,,
