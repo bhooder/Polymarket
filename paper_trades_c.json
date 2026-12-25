@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 609.3285597314716,
+ "cash": 582.6909067707675,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -16991,6 +16991,116 @@
    "payout": 0.0,
    "profit": -6.73,
    "settled_at": "2026-12-25T07:01:07.473133+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-25T20:15:11.952148+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Lakers",
+   "market": "76ers vs. Lakers",
+   "link": "https://polymarket.com/event/nba-phi-lal-2026-12-25",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0186080780e092f5c47099afa45bdb3e8f000000000000000000000000000000",
+   "token_id": "689125771526328627548649469755673275120847475404479303350498300548872142849",
+   "outcome_index": 1,
+   "ends": "2026-12-25T22:00:00+00:00",
+   "bettors": 7,
+   "avg_bankroll_pct": 8.7,
+   "traders_entry": 0.52,
+   "avg_price": 0.53,
+   "shares": 12.147516517882423,
+   "cost": 6.66,
+   "fees": 0.22,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC25PHILAL-LAL",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5481
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-25T20:15:12.547686+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Bills",
+   "market": "Spread: Bills (-3.5)",
+   "link": "https://polymarket.com/event/nfl-buf-den-2026-12-25",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ba391ce53c02e0735f8e14e3c0104bd6000000000000000000000000000000",
+   "token_id": "781340581193521599264850762646441053170239986746092294690880528454158123008",
+   "outcome_index": 0,
+   "ends": "2026-12-25T21:30:00+00:00",
+   "bettors": 7,
+   "avg_bankroll_pct": 5.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.4464,
+   "shares": 29.5100812433769,
+   "cost": 13.32,
+   "fees": 0.1459,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "7dace41f84a890fc152da939d94a5b88",
+    "fee_rate": 0.02,
+    "event_id": 1704873240
+   },
+   "quotes": {
+    "prophetx": 0.4514,
+    "polymarket_us": 0.4772,
+    "kalshi": 0.4776
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-25T20:15:12.708245+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Nuggets",
+   "market": "Spread: Nuggets (-4.5)",
+   "link": "https://polymarket.com/event/nba-den-gsw-2026-12-25",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e1e7483df7178980970e2e58129e2481000000000000000000000000000000",
+   "token_id": "851449689206369038498076409028299307369161012896164591016145264987099627520",
+   "outcome_index": 0,
+   "ends": "2026-12-26T03:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 3.6,
+   "traders_entry": 0.51,
+   "avg_price": 0.51,
+   "shares": 12.60680236514987,
+   "cost": 6.66,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC25DENGSW-DEN5",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5282
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
