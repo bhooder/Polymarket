@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 903.889936411634,
+ "cash": 894.8574376384473,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3049,6 +3049,42 @@
    "payout": 0.0,
    "profit": -9.22,
    "settled_at": "2026-12-24T07:18:52.475601+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-25T00:42:50.697853+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Texans vs. Eagles: O/U 42.5",
+   "link": "https://polymarket.com/event/nfl-hou-phi-2026-12-25",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01a2f9678be3fa366d9e5e4abfd33b119e000000000000000000000000000000",
+   "token_id": "740263399524415218384615208133158523643358895246418093632732347789933019137",
+   "outcome_index": 1,
+   "ends": "2026-12-25T01:15:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 11.1,
+   "traders_entry": 0.75,
+   "avg_price": 0.73,
+   "shares": 12.14040927833804,
+   "cost": 9.03,
+   "fees": 0.17,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLTOTAL-26DEC24HOUPHI-43",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.744
+   },
+   "intl_cost_per_share": 0.7496,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

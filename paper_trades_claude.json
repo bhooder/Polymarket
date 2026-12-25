@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 490.5284792684088,
+ "cash": 477.00689436501597,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22839,7 +22839,7 @@
   {
    "placed_at": "2026-12-24T20:35:16.984730+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Texans",
    "market": "Spread: Texans (-7.5)",
    "link": "https://polymarket.com/event/nfl-hou-phi-2026-12-25",
@@ -22853,9 +22853,9 @@
    "avg_bankroll_pct": 0.0,
    "traders_entry": 0.43,
    "avg_price": 0.43,
-   "shares": 15.117732697911471,
-   "cost": 6.76,
-   "fees": 0.26,
+   "shares": 30.235465395822942,
+   "cost": 13.52,
+   "fees": 0.52,
    "venue": "kalshi",
    "venue_ref": {
     "venue": "kalshi",
@@ -22870,7 +22870,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-25T00:42:49.159480+00:00",
+   "top_up_bettors": 2,
+   "top_up_avg_bankroll_pct": 0.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2026-12-24T20:35:17.220365+00:00",
@@ -22977,6 +22980,42 @@
     "kalshi": 0.3558
    },
    "intl_cost_per_share": 0.3614,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-25T00:42:49.448481+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Heat",
+   "market": "Hornets vs. Heat",
+   "link": "https://polymarket.com/event/nba-cha-mia-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x013571678c9b0f2701e47f4b36abc6cfe7000000000000000000000000000000",
+   "token_id": "546738432035723292183357958998430026984197043429865955962587982770644975617",
+   "outcome_index": 1,
+   "ends": "2026-12-27T23:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.72,
+   "avg_price": 0.7,
+   "shares": 9.45851406184413,
+   "cost": 6.76,
+   "fees": 0.14,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC27CHAMIA-MIA",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7148
+   },
+   "intl_cost_per_share": 0.7301,
    "payout": null,
    "profit": null,
    "settled_at": null,
