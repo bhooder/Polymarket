@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 477.00689436501597,
+ "cash": 487.96668684231815,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22802,7 +22802,7 @@
   },
   {
    "placed_at": "2026-12-24T20:35:16.744343+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "San Diego State",
    "market": "Spread: UNLV (-4.5)",
@@ -22831,14 +22831,14 @@
     "polymarket_us": 0.5024
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.77,
+   "settled_at": "2026-12-25T07:01:08.267062+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-24T20:35:16.984730+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Texans",
    "market": "Spread: Texans (-7.5)",
@@ -22867,9 +22867,9 @@
     "kalshi": 0.4472
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.52,
+   "settled_at": "2026-12-25T07:01:08.344843+00:00",
    "topped_up_at": "2026-12-25T00:42:49.159480+00:00",
    "top_up_bettors": 2,
    "top_up_avg_bankroll_pct": 0.0,
@@ -22877,7 +22877,7 @@
   },
   {
    "placed_at": "2026-12-24T20:35:17.220365+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Texans vs. Eagles: O/U 38.5",
@@ -22906,9 +22906,9 @@
     "kalshi": 0.6173
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.96,
+   "profit": 4.19,
+   "settled_at": "2026-12-25T07:01:08.415354+00:00",
    "topped_up_at": null
   },
   {

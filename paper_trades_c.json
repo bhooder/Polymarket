@@ -16959,7 +16959,7 @@
   },
   {
    "placed_at": "2026-12-24T15:00:35.131041+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Texans vs. Eagles: O/U 36.5",
@@ -16988,9 +16988,9 @@
     "prophetx": 0.4723
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.73,
+   "settled_at": "2026-12-25T07:01:07.473133+00:00",
    "topped_up_at": null
   }
  ]
