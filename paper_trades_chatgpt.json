@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 898.3336439134729,
+ "cash": 880.2022236404551,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3268,6 +3268,79 @@
    "payout": 18.61,
    "profit": 9.54,
    "settled_at": "2026-12-26T17:42:52.681101+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:46.629987+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Bengals vs. Colts: O/U 54.5",
+   "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e50f6ff93e769c2ff4f6921746199372000000000000000000000000000000",
+   "token_id": "857027371415254857227938936615203215913222373313414297106888855920719167489",
+   "outcome_index": 1,
+   "ends": "2026-12-26T21:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 19.7,
+   "traders_entry": 0.53,
+   "avg_price": 0.53,
+   "shares": 16.549849571731542,
+   "cost": 9.06,
+   "fees": 0.29,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLTOTAL-26DEC26CININD-55",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5475
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:47.177492+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Colts",
+   "market": "Spread: Bengals (-17.5)",
+   "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x019a05f8ffb775f480cf657f8b91d41860000000000000000000000000000000",
+   "token_id": "724448518287750736808703250860818631591050294596684144188219134471512784897",
+   "outcome_index": 1,
+   "ends": "2026-12-26T21:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 10.4,
+   "traders_entry": 0.72,
+   "avg_price": 0.7143,
+   "shares": 12.625852272727272,
+   "cost": 9.07,
+   "fees": 0.0515,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "9e34b41385979325f2ad216648e5488e",
+    "fee_rate": 0.02,
+    "event_id": 1704873242
+   },
+   "quotes": {
+    "prophetx": 0.7184,
+    "kalshi": 0.7252
+   },
+   "intl_cost_per_share": 0.7301,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

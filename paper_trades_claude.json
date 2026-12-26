@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 385.77735584842355,
+ "cash": 384.89839461755105,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22917,7 +22917,7 @@
   {
    "placed_at": "2026-12-24T20:35:17.636827+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Boston Bruins",
    "market": "New York Islanders vs. Boston Bruins",
    "link": "https://polymarket.com/event/nhl-nyi-bos-2026-12-26",
@@ -22930,10 +22930,10 @@
    "bettors": 1,
    "avg_bankroll_pct": 0.0,
    "traders_entry": 0.55,
-   "avg_price": 0.5495,
-   "shares": 12.209187646370022,
-   "cost": 6.77,
-   "fees": 0.0604,
+   "avg_price": 0.5486,
+   "shares": 23.847909434162336,
+   "cost": 13.2,
+   "fees": 0.1181,
    "venue": "prophetx",
    "venue_ref": {
     "venue": "prophetx",
@@ -22949,7 +22949,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-26T21:07:44.882475+00:00",
+   "top_up_bettors": 2,
+   "top_up_avg_bankroll_pct": 0.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2026-12-24T20:35:18.040021+00:00",
@@ -23173,7 +23176,7 @@
   },
   {
    "placed_at": "2026-12-26T05:53:24.577087+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Hull City AFC win on 2026-12-26?",
@@ -23203,9 +23206,9 @@
     "polymarket_us": 0.864
    },
    "intl_cost_per_share": 0.866,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.18,
+   "profit": 1.0,
+   "settled_at": "2026-12-26T21:05:46.241262+00:00",
    "topped_up_at": null
   },
   {
@@ -23282,7 +23285,7 @@
   },
   {
    "placed_at": "2026-12-26T05:53:25.590549+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hull City AFC vs. Liverpool FC: O/U 3.5",
@@ -23311,9 +23314,9 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.71,
+   "profit": 4.53,
+   "settled_at": "2026-12-26T21:05:46.279474+00:00",
    "topped_up_at": null
   },
   {
@@ -23793,7 +23796,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:50.036468+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Trail Blazers vs. Wizards: O/U 223.5",
@@ -23823,9 +23826,9 @@
     "polymarket_us": 0.5871
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-26T21:05:46.402273+00:00",
    "topped_up_at": null
   },
   {
@@ -24048,7 +24051,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:51.996252+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Kilmarnock FC win on 2026-12-26?",
@@ -24077,9 +24080,9 @@
     "kalshi": 0.9258
    },
    "intl_cost_per_share": 0.9237,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 6.94,
+   "profit": 0.52,
+   "settled_at": "2026-12-26T21:05:46.506251+00:00",
    "topped_up_at": null
   },
   {
@@ -24114,6 +24117,117 @@
     "kalshi": 0.3148
    },
    "intl_cost_per_share": 0.3105,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:45.337169+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Ravens",
+   "market": "Spread: Ravens (-3.5)",
+   "link": "https://polymarket.com/event/nfl-cle-bal-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01495efecd206ce78e04479950eab8a400000000000000000000000000000000",
+   "token_id": "581948317897499045005745137958737058705815480550167694788406065702004326400",
+   "outcome_index": 0,
+   "ends": "2026-12-27T18:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 13.44818051563927,
+   "cost": 6.43,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC27CLEBAL-BAL4",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4778,
+    "polymarket_us": 0.4823
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:45.621831+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Commanders vs. Vikings: O/U 40.5",
+   "link": "https://polymarket.com/event/nfl-was-min-2026-12-27",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0176e6b875116557fb2f1eab86cdbe2e92000000000000000000000000000000",
+   "token_id": "662393176845758697252127856639226174130738875919793526759628325205290516481",
+   "outcome_index": 1,
+   "ends": "2026-12-27T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.44,
+   "avg_price": 0.45,
+   "shares": 13.737762798908685,
+   "cost": 6.42,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLTOTAL-26DEC26WASMIN-41",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4675
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:46.036843+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Florida Panthers",
+   "market": "Spread: Tampa Bay Lightning (-1.5)",
+   "link": "https://polymarket.com/event/nhl-tb-fla-2026-12-26",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0105b2da5f4144b8761ae5ad9e346f9ca1000000000000000000000000000000",
+   "token_id": "462381482056778056453938347845569574190334265491020915734371023470951661569",
+   "outcome_index": 1,
+   "ends": "2026-12-26T23:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.71,
+   "avg_price": 0.72,
+   "shares": 8.663713189324366,
+   "cost": 6.43,
+   "fees": 0.1921,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nhl-tb-fla-2026-12-26-neg-1pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.7262,
+    "polymarket_us": 0.7422,
+    "kalshi": 0.7439
+   },
+   "intl_cost_per_share": 0.7301,
    "payout": null,
    "profit": null,
    "settled_at": null,

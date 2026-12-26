@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1175.9806958239296,
+ "cash": 1185.026508124713,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8187,7 +8187,7 @@
   },
   {
    "placed_at": "2026-12-26T05:53:23.809567+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hull City AFC vs. Liverpool FC: O/U 3.5",
@@ -8217,9 +8217,9 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 21.01,
+   "profit": 9.4,
+   "settled_at": "2026-12-26T21:05:45.249586+00:00",
    "topped_up_at": null
   },
   {
@@ -8257,6 +8257,42 @@
    "payout": 49.62,
    "profit": 26.4,
    "settled_at": "2026-12-26T17:39:38.409957+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T21:07:40.745760+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Bengals vs. Colts: O/U 54.5",
+   "link": "https://polymarket.com/event/nfl-cin-ind-2026-12-27",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e50f6ff93e769c2ff4f6921746199372000000000000000000000000000000",
+   "token_id": "857027371415254857227938936615203215913222373313414297106888855920719167489",
+   "outcome_index": 1,
+   "ends": "2026-12-26T21:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 19.7,
+   "traders_entry": 0.53,
+   "avg_price": 0.53,
+   "shares": 21.847262790056206,
+   "cost": 11.97,
+   "fees": 0.39,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLTOTAL-26DEC26CININD-55",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5479
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
