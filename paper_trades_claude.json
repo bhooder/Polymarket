@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 462.6583734023799,
+ "cash": 472.38174631962187,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22618,7 +22618,7 @@
   },
   {
    "placed_at": "2026-12-24T07:18:51.646779+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Bears",
    "market": "Spread: Bears (-3.5)",
@@ -22649,9 +22649,9 @@
     "polymarket_us": 0.5024
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.77,
+   "settled_at": "2026-12-26T00:08:50.285293+00:00",
    "topped_up_at": null
   },
   {
@@ -22729,7 +22729,7 @@
   },
   {
    "placed_at": "2026-12-24T15:00:37.311018+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Celtics",
    "market": "Heat vs. Celtics",
@@ -22758,9 +22758,9 @@
     "kalshi": 0.6954
    },
    "intl_cost_per_share": 0.6811,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.72,
+   "profit": 2.96,
+   "settled_at": "2026-12-26T00:08:50.353619+00:00",
    "topped_up_at": null
   },
   {
@@ -23023,7 +23023,7 @@
   },
   {
    "placed_at": "2026-12-25T14:44:09.265555+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Packers vs. Bears: O/U 46.5",
@@ -23053,9 +23053,9 @@
     "kalshi": 0.5775
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.61,
+   "settled_at": "2026-12-26T00:08:50.400298+00:00",
    "topped_up_at": null
   },
   {

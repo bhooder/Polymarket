@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 888.8642237283796,
+ "cash": 879.9842237283796,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3155,6 +3155,43 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T00:11:21.967270+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Falcons",
+   "market": "Buccaneers vs. Falcons",
+   "link": "https://polymarket.com/event/nfl-tb-atl-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 0.979,
+   "condition_id": "0x01637a892feef949402cd59822d9f35307000000000000000000000000000000",
+   "token_id": "628076419611314102379605940169221251526965969463649108724084927505092313089",
+   "outcome_index": 1,
+   "ends": "2026-12-27T18:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 11.7,
+   "traders_entry": 0.4,
+   "avg_price": 0.3937,
+   "shares": 22.28497277112183,
+   "cost": 8.88,
+   "fees": 0.1064,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e4cb3ff488e2c1dee73516f31f7334c8",
+    "fee_rate": 0.02,
+    "event_id": 1704873250
+   },
+   "quotes": {
+    "prophetx": 0.3985,
+    "kalshi": 0.4169
+   },
+   "intl_cost_per_share": 0.412,
    "payout": null,
    "profit": null,
    "settled_at": null,

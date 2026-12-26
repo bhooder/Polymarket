@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 411.63958435336866,
+ "cash": 406.3095843533687,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -31017,6 +31017,43 @@
     "kalshi": 0.6367
    },
    "intl_cost_per_share": 0.6417,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T00:11:18.721106+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Aston Villa FC win on 2026-12-26?",
+   "link": "https://polymarket.com/event/epl-ast-lee-2026-12-26",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x021683ae1a79dec472e3e7fb3ceaf7c35b000300000000000000000000000000",
+   "token_id": "944405155182060949681279000597890134140622917235147813768276458069014085633",
+   "outcome_index": 1,
+   "ends": "2026-12-26T12:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 4.6,
+   "traders_entry": 0.55,
+   "avg_price": 0.55,
+   "shares": 9.23383429338646,
+   "cost": 5.33,
+   "fees": 0.2514,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "atc-epl-ast-lee-2026-12-26-ast",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5772,
+    "kalshi": 0.5774
+   },
+   "intl_cost_per_share": 0.5723,
    "payout": null,
    "profit": null,
    "settled_at": null,
