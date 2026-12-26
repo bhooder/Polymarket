@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 605.5409880141444,
+ "cash": 597.727008961627,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17069,7 +17069,7 @@
   },
   {
    "placed_at": "2026-12-25T20:15:12.708245+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Nuggets",
    "market": "Spread: Nuggets (-4.5)",
@@ -17098,9 +17098,9 @@
     "kalshi": 0.5282
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.61,
+   "profit": 5.95,
+   "settled_at": "2026-12-26T12:05:32.953100+00:00",
    "topped_up_at": null
   },
   {
@@ -17135,6 +17135,116 @@
     "kalshi": 0.5774
    },
    "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T12:09:16.917318+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Aston Villa FC vs. Leeds United FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ca2bc2ee7f2c180665a4da198fc35c1f000000000000000000000000000000",
+   "token_id": "809517986107706487308933014501505199465230443811055942699251603940644487169",
+   "outcome_index": 1,
+   "ends": "2026-12-26T12:30:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 26.7,
+   "traders_entry": 0.46,
+   "avg_price": 0.463,
+   "shares": 14.553286918285085,
+   "cost": 6.81,
+   "fees": 0.0724,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "931d6c9d00c526f2ef00bc12bdafea60",
+    "fee_rate": 0.02,
+    "event_id": 1704870473
+   },
+   "quotes": {
+    "prophetx": 0.4679,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T12:09:19.711192+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Wycombe Wanderers FC win on 2026-12-26?",
+   "link": "https://polymarket.com/event/el1-pet-wyc-2026-12-26",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0284827c1de21860d11dfa2e338a499703000300000000000000000000000200",
+   "token_id": "1138750082922815648342516356411209928550152907477966980491592177769194193409",
+   "outcome_index": 1,
+   "ends": "2026-12-26T15:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 1.6,
+   "traders_entry": 0.61,
+   "avg_price": 0.61,
+   "shares": 10.851300480489202,
+   "cost": 6.81,
+   "fees": 0.19,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEFLL1GAME-26DEC26PETWYW-WYW",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6275
+   },
+   "intl_cost_per_share": 0.6219,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T12:09:20.468158+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Sunderland AFC win on 2026-12-26?",
+   "link": "https://polymarket.com/event/epl-eve-sun-2026-12-26",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02660046a7e8ef02797c91737d0c54dca1000300000000000000000000000200",
+   "token_id": "1084846002653170725608234417879159284872862592974336493589090535007819137537",
+   "outcome_index": 1,
+   "ends": "2026-12-26T15:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.8,
+   "traders_entry": 0.78,
+   "avg_price": 0.79,
+   "shares": 8.482896360213719,
+   "cost": 6.8,
+   "fees": 0.1,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC26EVESUN-SUN",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8018,
+    "polymarket_us": 0.8082
+   },
+   "intl_cost_per_share": 0.7886,
    "payout": null,
    "profit": null,
    "settled_at": null,

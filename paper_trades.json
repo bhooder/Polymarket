@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1149.5784752303057,
+ "cash": 1126.3584752303057,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8217,6 +8217,43 @@
     "polymarket_us": 0.5772
    },
    "intl_cost_per_share": 0.5624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-26T12:09:08.902348+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Aston Villa FC vs. Leeds United FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ca2bc2ee7f2c180665a4da198fc35c1f000000000000000000000000000000",
+   "token_id": "809517986107706487308933014501505199465230443811055942699251603940644487169",
+   "outcome_index": 1,
+   "ends": "2026-12-26T12:30:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 26.7,
+   "traders_entry": 0.46,
+   "avg_price": 0.463,
+   "shares": 49.622220593624036,
+   "cost": 23.22,
+   "fees": 0.2467,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "931d6c9d00c526f2ef00bc12bdafea60",
+    "fee_rate": 0.02,
+    "event_id": 1704870473
+   },
+   "quotes": {
+    "prophetx": 0.4679,
+    "polymarket_us": 0.4873
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,
