@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1056.7139477522999,
+ "cash": 1079.5162343041504,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1103,7 +1103,7 @@
   },
   {
    "placed_at": "2026-12-26T12:09:21.588621+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Aston Villa FC vs. Leeds United FC: O/U 2.5",
@@ -1133,9 +1133,9 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.8,
+   "profit": 12.13,
+   "settled_at": "2026-12-26T17:39:39.314980+00:00",
    "topped_up_at": null
   }
  ]

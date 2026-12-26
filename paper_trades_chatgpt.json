@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 879.7217963541489,
+ "cash": 898.3336439134729,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3199,7 +3199,7 @@
   },
   {
    "placed_at": "2026-12-26T05:53:26.517350+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Brighton & Hove Albion FC win on 2026-12-26?",
@@ -3228,14 +3228,14 @@
     "kalshi": 0.4878
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.07,
+   "settled_at": "2026-12-26T17:42:52.653403+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-26T12:09:33.143022+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Aston Villa FC vs. Leeds United FC: O/U 2.5",
@@ -3265,9 +3265,9 @@
     "polymarket_us": 0.4873
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 18.61,
+   "profit": 9.54,
+   "settled_at": "2026-12-26T17:42:52.681101+00:00",
    "topped_up_at": null
   }
  ]
