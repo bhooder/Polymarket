@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 406.3095843533687,
+ "cash": 440.4520396414898,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -30842,7 +30842,7 @@
   },
   {
    "placed_at": "2026-12-25T07:04:25.400673+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Lakers",
    "market": "76ers vs. Lakers",
@@ -30871,14 +30871,14 @@
     "kalshi": 0.518
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.67,
+   "settled_at": "2026-12-26T05:51:09.420515+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-25T20:15:11.026885+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Bills",
    "market": "Spread: Bills (-3.5)",
@@ -30909,9 +30909,9 @@
     "kalshi": 0.4775
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.64,
+   "profit": 12.97,
+   "settled_at": "2026-12-26T05:51:09.420534+00:00",
    "topped_up_at": null
   },
   {
@@ -30952,7 +30952,7 @@
   },
   {
    "placed_at": "2026-12-25T20:15:11.478379+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "76ers vs. Lakers: O/U 220.5",
@@ -30981,14 +30981,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.5,
+   "profit": 5.17,
+   "settled_at": "2026-12-26T05:51:09.498728+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-25T20:15:11.733489+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Timberwolves",
    "market": "Thunder vs. Timberwolves",
@@ -31017,9 +31017,9 @@
     "kalshi": 0.6367
    },
    "intl_cost_per_share": 0.6417,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.32,
+   "settled_at": "2026-12-26T05:51:09.510742+00:00",
    "topped_up_at": null
   },
   {

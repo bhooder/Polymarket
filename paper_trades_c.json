@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 576.0309067707675,
+ "cash": 605.5409880141444,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -16995,7 +16995,7 @@
   },
   {
    "placed_at": "2026-12-25T20:15:11.952148+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Lakers",
    "market": "76ers vs. Lakers",
@@ -17024,14 +17024,14 @@
     "kalshi": 0.5481
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.66,
+   "settled_at": "2026-12-26T05:51:09.614579+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-25T20:15:12.547686+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Bills",
    "market": "Spread: Bills (-3.5)",
@@ -17062,9 +17062,9 @@
     "kalshi": 0.4776
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 29.51,
+   "profit": 16.19,
+   "settled_at": "2026-12-26T05:51:09.614598+00:00",
    "topped_up_at": null
   },
   {
