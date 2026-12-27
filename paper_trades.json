@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1160.6936278926678,
+ "cash": 1148.9801435989696,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8437,6 +8437,44 @@
     "kalshi": 0.3966
    },
    "intl_cost_per_share": 0.4019,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T14:02:53.934199+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Steelers",
+   "market": "Spread: Panthers (-2.5)",
+   "link": "https://polymarket.com/event/nfl-car-pit-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x017fd755e9da1288409d055d45cf0dc284000000000000000000000000000000",
+   "token_id": "678188617497621614551861919698802253236611096899615299423400075262586519553",
+   "outcome_index": 1,
+   "ends": "2026-12-27T18:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 10.7,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 24.52931368195263,
+   "cost": 11.71,
+   "fees": 0.43,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC27CARPIT-CAR3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4767,
+    "kalshi": 0.4775,
+    "polymarket_us": 0.4924
+   },
+   "intl_cost_per_share": 0.4825,
    "payout": null,
    "profit": null,
    "settled_at": null,
