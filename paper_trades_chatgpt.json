@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 862.254732018003,
+ "cash": 879.2596970127992,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3308,7 +3308,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:47.177492+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Colts",
    "market": "Spread: Bengals (-17.5)",
@@ -3338,14 +3338,14 @@
     "kalshi": 0.7252
    },
    "intl_cost_per_share": 0.7301,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.07,
+   "settled_at": "2026-12-27T06:43:05.907987+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T00:47:26.325377+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Grizzlies vs. Clippers: O/U 222.5",
@@ -3376,14 +3376,14 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.97,
+   "settled_at": "2026-12-27T06:43:05.935152+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T00:47:26.938474+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Pistons",
    "market": "Spread: Pistons (-4.5)",
@@ -3413,9 +3413,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.0,
+   "profit": 8.03,
+   "settled_at": "2026-12-27T06:43:05.964086+00:00",
    "topped_up_at": null
   }
  ]

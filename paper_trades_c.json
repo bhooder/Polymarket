@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 595.2834893937471,
+ "cash": 601.5603896133115,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17252,7 +17252,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:47.993022+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Pelicans",
    "market": "Pelicans vs. Nets",
@@ -17281,9 +17281,9 @@
     "kalshi": 0.4673
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.47,
+   "settled_at": "2026-12-27T06:40:29.944778+00:00",
    "topped_up_at": null
   },
   {
@@ -17360,7 +17360,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:43.716442+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Pistons vs. Bulls: O/U 226.5",
@@ -17391,9 +17391,9 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.69,
+   "profit": 5.95,
+   "settled_at": "2026-12-27T06:40:29.944821+00:00",
    "topped_up_at": null
   },
   {
@@ -17464,6 +17464,43 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T06:42:59.153965+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pacers",
+   "market": "Spread: Nuggets (-9.5)",
+   "link": "https://polymarket.com/event/nba-ind-den-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0180d91dd72bd834f661afe99cda0a2876000000000000000000000000000000",
+   "token_id": "679967756330785796069520934426627929991023790758832980139349919722377314305",
+   "outcome_index": 1,
+   "ends": "2026-12-28T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 1.8,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 12.885147304772932,
+   "cost": 6.41,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC27INDDEN-DEN10",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4979,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
