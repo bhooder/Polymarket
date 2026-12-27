@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 880.2022236404551,
+ "cash": 862.254732018003,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3272,7 +3272,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:46.629987+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Bengals vs. Colts: O/U 54.5",
@@ -3301,9 +3301,9 @@
     "kalshi": 0.5475
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -9.06,
+   "settled_at": "2026-12-27T00:47:24.818877+00:00",
    "topped_up_at": null
   },
   {
@@ -3338,6 +3338,81 @@
     "kalshi": 0.7252
    },
    "intl_cost_per_share": 0.7301,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:26.325377+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Grizzlies vs. Clippers: O/U 222.5",
+   "link": "https://polymarket.com/event/nba-mem-lac-2026-12-26",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01186bf80f17e39523b2be13c57b4a37b4000000000000000000000000000000",
+   "token_id": "495462352653339393299725627236788029416535215890143940423902714421166735360",
+   "outcome_index": 0,
+   "ends": "2026-12-27T03:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 21.6,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 18.031165573137788,
+   "cost": 8.97,
+   "fees": 0.32,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC26MEMLAC-223",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4904,
+    "kalshi": 0.4977,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:26.938474+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Pistons",
+   "market": "Spread: Pistons (-4.5)",
+   "link": "https://polymarket.com/event/nba-det-chi-2026-12-26",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01936aa05c38881a92c5ac808c301900d4000000000000000000000000000000",
+   "token_id": "712775275521902036373169502695276615886225002189534398663963251306766794752",
+   "outcome_index": 0,
+   "ends": "2026-12-27T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 19.5,
+   "traders_entry": 0.51,
+   "avg_price": 0.51,
+   "shares": 17.00496499479614,
+   "cost": 8.97,
+   "fees": 0.3,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC26DETCHI-DET5",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5276,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,

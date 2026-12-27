@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 585.8886904372686,
+ "cash": 595.2834893937471,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -16775,7 +16775,7 @@
   },
   {
    "placed_at": "2026-12-23T20:51:36.437626+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Newcastle United FC win on 2026-12-26?",
@@ -16804,9 +16804,9 @@
     "kalshi": 0.7728
    },
    "intl_cost_per_share": 0.7691,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.39,
+   "profit": 2.13,
+   "settled_at": "2026-12-27T00:43:35.570316+00:00",
    "topped_up_at": null
   },
   {
@@ -17288,7 +17288,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:48.207923+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pittsburgh",
    "market": "Spread: James Madison (-7.5)",
@@ -17317,14 +17317,14 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.74,
+   "settled_at": "2026-12-27T00:43:35.684494+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-26T21:07:43.268918+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Bengals vs. Colts: O/U 52.5",
@@ -17353,9 +17353,9 @@
     "kalshi": 0.4877
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.48,
+   "settled_at": "2026-12-27T00:43:35.689435+00:00",
    "topped_up_at": null
   },
   {
@@ -17398,7 +17398,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:43.953363+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Colts",
    "market": "Spread: Bengals (-6.5)",
@@ -17427,9 +17427,9 @@
     "kalshi": 0.4067
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.32,
+   "settled_at": "2026-12-27T00:43:35.694567+00:00",
    "topped_up_at": null
   },
   {

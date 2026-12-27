@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 400.2036800504652,
+ "cash": 392.335346001115,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -30620,7 +30620,7 @@
   },
   {
    "placed_at": "2026-12-23T20:51:26.648626+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Newcastle United FC win on 2026-12-26?",
@@ -30649,9 +30649,9 @@
     "kalshi": 0.773
    },
    "intl_cost_per_share": 0.7691,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.67,
+   "profit": 1.74,
+   "settled_at": "2026-12-27T00:43:34.755731+00:00",
    "topped_up_at": null
   },
   {
@@ -31351,7 +31351,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:45.823572+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Pacers vs. Jazz: O/U 233.5",
@@ -31381,14 +31381,14 @@
     "kalshi": 0.5179
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.99,
+   "settled_at": "2026-12-27T00:43:34.975391+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-26T17:42:46.731973+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pittsburgh",
    "market": "Spread: James Madison (-7.5)",
@@ -31417,9 +31417,9 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4523,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.5,
+   "settled_at": "2026-12-27T00:43:35.076178+00:00",
    "topped_up_at": null
   },
   {
@@ -31499,7 +31499,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:41.032933+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Under",
    "market": "Bengals vs. Colts: O/U 52.5",
@@ -31528,9 +31528,9 @@
     "kalshi": 0.4876
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.08,
+   "settled_at": "2026-12-27T00:43:35.203390+00:00",
    "topped_up_at": null
   },
   {
@@ -31573,7 +31573,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:41.808109+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Colts",
    "market": "Spread: Bengals (-6.5)",
@@ -31602,9 +31602,9 @@
     "kalshi": 0.4068
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.4,
+   "settled_at": "2026-12-27T00:43:35.263684+00:00",
    "topped_up_at": null
   },
   {
@@ -31676,6 +31676,79 @@
     "polymarket_us": 0.5673
    },
    "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:17.019560+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Vikings",
+   "market": "Spread: Vikings (-6.5)",
+   "link": "https://polymarket.com/event/nfl-was-min-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0146d6773665e23b8a72403eaf43eb2987000000000000000000000000000000",
+   "token_id": "577472330798396144936948264057005713205972459649093481100710435174387548160",
+   "outcome_index": 0,
+   "ends": "2026-12-27T01:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 10.3,
+   "traders_entry": 0.54,
+   "avg_price": 0.55,
+   "shares": 18.261137795796056,
+   "cost": 10.36,
+   "fees": 0.32,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC26WASMIN-MIN7",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5675
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:17.441414+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Grizzlies vs. Clippers: O/U 222.5",
+   "link": "https://polymarket.com/event/nba-mem-lac-2026-12-26",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01186bf80f17e39523b2be13c57b4a37b4000000000000000000000000000000",
+   "token_id": "495462352653339393299725627236788029416535215890143940423902714421166735360",
+   "outcome_index": 0,
+   "ends": "2026-12-27T03:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 21.6,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 10.392544706033707,
+   "cost": 5.18,
+   "fees": 0.19,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC26MEMLAC-223",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4983,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,

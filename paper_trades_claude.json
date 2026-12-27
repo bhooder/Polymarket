@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 384.89839461755105,
+ "cash": 398.5431253338937,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -23723,7 +23723,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:49.605947+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Union Saint-Gilloise win on 2026-12-26?",
@@ -23753,14 +23753,14 @@
     "kalshi": 0.366
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.72,
+   "settled_at": "2026-12-27T00:43:36.344688+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-26T17:42:49.823174+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hornets vs. Hawks: O/U 209.5",
@@ -23789,9 +23789,9 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-27T00:43:36.456737+00:00",
    "topped_up_at": null
   },
   {
@@ -23833,7 +23833,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:50.412290+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Manchester City FC win on 2026-12-26?",
@@ -23862,14 +23862,14 @@
     "kalshi": 0.5177
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.42,
+   "settled_at": "2026-12-27T00:43:36.516783+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-26T17:42:50.638881+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Bengals",
    "market": "Spread: Bengals (-10.5)",
@@ -23898,9 +23898,9 @@
     "kalshi": 0.4675
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.74,
+   "profit": 7.32,
+   "settled_at": "2026-12-27T00:43:36.576336+00:00",
    "topped_up_at": null
   },
   {
@@ -23941,7 +23941,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:51.046217+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Bengals vs. Colts: O/U 54.5",
@@ -23970,9 +23970,9 @@
     "kalshi": 0.5082
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.65,
+   "profit": 6.22,
+   "settled_at": "2026-12-27T00:43:36.646249+00:00",
    "topped_up_at": null
   },
   {
@@ -24228,6 +24228,80 @@
     "kalshi": 0.7439
    },
    "intl_cost_per_share": 0.7301,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:21.427383+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Crystal Palace FC win on 2026-12-27?",
+   "link": "https://polymarket.com/event/epl-cry-ars-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02eec53f2097b0c508a8634cea4f863368000300000000000000000000000000",
+   "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257473",
+   "outcome_index": 1,
+   "ends": "2026-12-27T19:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.88,
+   "avg_price": 0.89,
+   "shares": 7.1026132487709805,
+   "cost": 6.37,
+   "fees": 0.05,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC27CRYARS-CRY",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.897,
+    "polymarket_us": 0.9008
+   },
+   "intl_cost_per_share": 0.8949,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T00:47:21.939475+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will RSC Anderlecht win on 2026-12-27?",
+   "link": "https://polymarket.com/event/bel1-rsc-stt-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02cbe565177c2988bff6a63ab9df409474000300000000000000000000000000",
+   "token_id": "1264878876657833309480353531669758106191918106845472645299170567979515510785",
+   "outcome_index": 1,
+   "ends": "2026-12-27T12:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 13.068355500300553,
+   "cost": 6.37,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXBELGIANPLGAME-26DEC27RSCSTT-RSC",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4876,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,
