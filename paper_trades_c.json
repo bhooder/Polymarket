@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 582.3074235770321,
+ "cash": 556.6307136075409,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17541,6 +17541,80 @@
     "kalshi": 0.4978
    },
    "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T18:50:51.591026+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Cavaliers",
+   "market": "Wizards vs. Cavaliers",
+   "link": "https://polymarket.com/event/nba-was-cle-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01104845478521a61e21a1b7b6370600da000000000000000000000000000000",
+   "token_id": "481081195124949298325156169385340952914519339979709558931246064896063832065",
+   "outcome_index": 1,
+   "ends": "2026-12-27T23:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 7.6,
+   "traders_entry": 0.78,
+   "avg_price": 0.77,
+   "shares": 16.398324635702846,
+   "cost": 12.84,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC27WASCLE-CLE",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7828
+   },
+   "intl_cost_per_share": 0.7789,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T18:50:51.918042+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Crystal Palace FC vs. Arsenal FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-cry-ars-2026-12-27-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01841d7615e95330dfd3db5fadd6c73730000000000000000000000000000000",
+   "token_id": "685739995359319218154104728498947208476615330219378688454187062009792561153",
+   "outcome_index": 1,
+   "ends": "2026-12-27T19:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 0.6,
+   "traders_entry": 0.41,
+   "avg_price": 0.4132,
+   "shares": 30.712373795131516,
+   "cost": 12.84,
+   "fees": 0.1489,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "383cc7859d356dac7c82af00ed3af9e1",
+    "fee_rate": 0.02,
+    "event_id": 1704871262
+   },
+   "quotes": {
+    "prophetx": 0.4181,
+    "polymarket_us": 0.4366,
+    "kalshi": 0.4374
+   },
+   "intl_cost_per_share": 0.4322,
    "payout": null,
    "profit": null,
    "settled_at": null,

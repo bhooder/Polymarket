@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 879.2596970127992,
+ "cash": 861.5111770710462,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3416,6 +3416,80 @@
    "payout": 17.0,
    "profit": 8.03,
    "settled_at": "2026-12-27T06:43:05.964086+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T18:50:57.066031+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Cavaliers",
+   "market": "Spread: Cavaliers (-10.5)",
+   "link": "https://polymarket.com/event/nba-was-cle-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01858025ada5f6b5db693925cee547ec92000000000000000000000000000000",
+   "token_id": "688187947536507350890504402464262530661813456095429766734637585563050311680",
+   "outcome_index": 0,
+   "ends": "2026-12-27T23:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 15.4,
+   "traders_entry": 0.49,
+   "avg_price": 0.48,
+   "shares": 17.830149234529785,
+   "cost": 8.88,
+   "fees": 0.32,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC27WASCLE-CLE11",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4979,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.5025,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T18:50:57.854296+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Thunder",
+   "market": "Spread: Rockets (-17.5)",
+   "link": "https://polymarket.com/event/nba-okc-hou-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0138d0fc298f151e7ee5a84c6729ef65e9000000000000000000000000000000",
+   "token_id": "552698645734213153517570597296613678583320864719156601379441202241342537729",
+   "outcome_index": 1,
+   "ends": "2026-12-27T20:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 15.8,
+   "traders_entry": 0.52,
+   "avg_price": 0.5,
+   "shares": 17.14009661835749,
+   "cost": 8.87,
+   "fees": 0.3,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC27OKCHOU-HOU18",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5175,
+    "polymarket_us": 0.5275
+   },
+   "intl_cost_per_share": 0.5125,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
