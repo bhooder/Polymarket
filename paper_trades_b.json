@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 408.972029329323,
+ "cash": 402.3984703319644,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -31836,7 +31836,7 @@
   },
   {
    "placed_at": "2026-12-27T14:02:54.362023+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Steelers",
    "market": "Spread: Panthers (-2.5)",
@@ -31866,9 +31866,9 @@
     "polymarket_us": 0.4924
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.43,
+   "settled_at": "2026-12-27T22:41:08.726299+00:00",
    "topped_up_at": null
   },
   {
@@ -31909,7 +31909,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:50.770225+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Arsenal FC: O/U 2.5",
@@ -31940,6 +31940,153 @@
     "kalshi": 0.4372
    },
    "intl_cost_per_share": 0.4322,
+   "payout": 24.97,
+   "profit": 14.53,
+   "settled_at": "2026-12-27T22:41:08.750601+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:43:59.080583+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Spurs",
+   "market": "Hawks vs. Spurs",
+   "link": "https://polymarket.com/event/nba-atl-sas-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0170166ccc640a099f43760ce0426eba34000000000000000000000000000000",
+   "token_id": "650354491457176122057259463652000410385245129293693697924480098651644887041",
+   "outcome_index": 1,
+   "ends": "2026-12-28T00:00:00+00:00",
+   "bettors": 7,
+   "avg_bankroll_pct": 3.3,
+   "traders_entry": 0.62,
+   "avg_price": 0.6094,
+   "shares": 17.12976346650765,
+   "cost": 10.52,
+   "fees": 0.0816,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "144212202aced5ff853c8d55a2ddf337",
+    "fee_rate": 0.02,
+    "event_id": 1704881764
+   },
+   "quotes": {
+    "prophetx": 0.6141,
+    "kalshi": 0.6267
+   },
+   "intl_cost_per_share": 0.6219,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:43:59.677212+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Knicks",
+   "market": "Nets vs. Knicks",
+   "link": "https://polymarket.com/event/nba-bkn-nyk-2026-12-27",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b488626aa9a2bf47db7bddc2463c7d52000000000000000000000000000000",
+   "token_id": "771286611054199474201530186033463002742641228069272157170474077977814499329",
+   "outcome_index": 1,
+   "ends": "2026-12-27T23:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 2.9,
+   "traders_entry": 0.78,
+   "avg_price": 0.79,
+   "shares": 13.111064815565616,
+   "cost": 10.52,
+   "fees": 0.16,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC27BKNNYK-NYK",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8022
+   },
+   "intl_cost_per_share": 0.7983,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:44:00.378212+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Timberwolves vs. Warriors: O/U 227.5",
+   "link": "https://polymarket.com/event/nba-min-gsw-2026-12-27",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f7a36db237416baae08fe486388340ac000000000000000000000000000000",
+   "token_id": "889852015640559630576493108203593264297972031449940655852298845673301737473",
+   "outcome_index": 1,
+   "ends": "2026-12-28T01:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.2,
+   "traders_entry": 0.49,
+   "avg_price": 0.45,
+   "shares": 11.234151821537475,
+   "cost": 5.26,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC27MINGSW-228",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4514,
+    "kalshi": 0.4678
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:44:00.859936+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Hornets",
+   "market": "Spread: Heat (-9.5)",
+   "link": "https://polymarket.com/event/nba-cha-mia-2026-12-27",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010b3a28c8a0ae2cd5ed61331972ec9e73000000000000000000000000000000",
+   "token_id": "472149567110367559385947697971231585699766691423767688912124144989885169665",
+   "outcome_index": 1,
+   "ends": "2026-12-27T23:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 2.1,
+   "traders_entry": 0.48,
+   "avg_price": 0.47,
+   "shares": 10.770622665082874,
+   "cost": 5.25,
+   "fees": 0.19,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC27CHAMIA-MIA10",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4876,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
    "payout": null,
    "profit": null,
    "settled_at": null,

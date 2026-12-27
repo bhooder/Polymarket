@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 358.8690861435505,
+ "cash": 376.1408811632627,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -23977,7 +23977,7 @@
   },
   {
    "placed_at": "2026-12-26T17:42:51.244833+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Steelers",
    "market": "Spread: Panthers (-4.5)",
@@ -24007,9 +24007,9 @@
     "polymarket_us": 0.6166
    },
    "intl_cost_per_share": 0.612,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.42,
+   "settled_at": "2026-12-27T22:41:09.375927+00:00",
    "topped_up_at": null
   },
   {
@@ -24124,7 +24124,7 @@
   },
   {
    "placed_at": "2026-12-26T21:07:45.337169+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Ravens",
    "market": "Spread: Ravens (-3.5)",
@@ -24154,9 +24154,9 @@
     "polymarket_us": 0.4823
    },
    "intl_cost_per_share": 0.4724,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-27T22:41:09.406323+00:00",
    "topped_up_at": null
   },
   {
@@ -24235,7 +24235,7 @@
   },
   {
    "placed_at": "2026-12-27T00:47:21.427383+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Crystal Palace FC win on 2026-12-27?",
@@ -24265,9 +24265,9 @@
     "polymarket_us": 0.9008
    },
    "intl_cost_per_share": 0.8949,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.1,
+   "profit": 0.73,
+   "settled_at": "2026-12-27T22:41:09.437177+00:00",
    "topped_up_at": null
   },
   {
@@ -24345,7 +24345,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:00.846447+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Cardinals",
    "market": "Spread: Saints (-14.5)",
@@ -24375,14 +24375,14 @@
     "polymarket_us": 0.7564
    },
    "intl_cost_per_share": 0.7496,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.2,
+   "settled_at": "2026-12-27T22:41:09.467873+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:01.259293+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Patriots",
    "market": "Spread: Jets (-2.5)",
@@ -24412,14 +24412,14 @@
     "kalshi": 0.508
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.2,
+   "settled_at": "2026-12-27T22:41:09.587166+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:01.442982+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Browns vs. Ravens: O/U 42.5",
@@ -24448,14 +24448,14 @@
     "kalshi": 0.5279
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.19,
+   "settled_at": "2026-12-27T22:41:09.615728+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:01.607371+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Panthers vs. Steelers: O/U 40.5",
@@ -24484,14 +24484,14 @@
     "kalshi": 0.588
    },
    "intl_cost_per_share": 0.5922,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.2,
+   "settled_at": "2026-12-27T22:41:09.644256+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:01.767588+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Cardinals vs. Saints: O/U 44.5",
@@ -24520,14 +24520,14 @@
     "kalshi": 0.5279
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.73,
+   "profit": 5.54,
+   "settled_at": "2026-12-27T22:41:09.675228+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:02.081818+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Buccaneers",
    "market": "Spread: Falcons (-3.5)",
@@ -24557,15 +24557,15 @@
     "polymarket_us": 0.7706
    },
    "intl_cost_per_share": 0.7594,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.11,
+   "profit": 1.92,
+   "settled_at": "2026-12-27T22:41:09.703734+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T06:43:03.593081+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Under",
    "market": "Wizards vs. Cavaliers: O/U 227.5",
    "link": "https://polymarket.com/event/nba-was-cle-2026-12-27",
@@ -24578,10 +24578,10 @@
    "bettors": 1,
    "avg_bankroll_pct": 0.0,
    "traders_entry": 0.49,
-   "avg_price": 0.49,
-   "shares": 12.197212572390162,
-   "cost": 6.2,
-   "fees": 0.22,
+   "avg_price": 0.4901,
+   "shares": 24.079149860195116,
+   "cost": 12.23,
+   "fees": 0.43,
    "venue": "kalshi",
    "venue_ref": {
     "venue": "kalshi",
@@ -24597,7 +24597,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2026-12-27T22:44:04.280764+00:00",
+   "top_up_bettors": 2,
+   "top_up_avg_bankroll_pct": 0.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2026-12-27T06:43:04.036476+00:00",
@@ -24821,7 +24824,7 @@
   },
   {
    "placed_at": "2026-12-27T14:02:57.807277+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Chargers",
    "market": "Spread: Chargers (-4.5)",
@@ -24851,9 +24854,9 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.2,
+   "settled_at": "2026-12-27T22:41:09.976567+00:00",
    "topped_up_at": null
   },
   {
@@ -25002,7 +25005,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:54.280690+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Crystal Palace FC vs. Arsenal FC: O/U 2.5",
@@ -25032,9 +25035,9 @@
     "kalshi": 0.4373
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.48,
+   "profit": 8.16,
+   "settled_at": "2026-12-27T22:41:10.110078+00:00",
    "topped_up_at": null
   },
   {
@@ -25107,6 +25110,78 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:44:04.125639+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Over",
+   "market": "Pacers vs. Nuggets: O/U 233.5",
+   "link": "https://polymarket.com/event/nba-ind-den-2026-12-27",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e70b836bc8b543d3d29e01530082084c000000000000000000000000000000",
+   "token_id": "860533982860882979389925260178415993651490116787824528288022595187649806336",
+   "outcome_index": 0,
+   "ends": "2026-12-28T01:00:00+00:00",
+   "bettors": 2,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 24.286239874869572,
+   "cost": 12.08,
+   "fees": 0.6655,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nba-ind-den-2026-12-27-233pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-27T22:44:09.538213+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Virginia Tech",
+   "market": "Spread: Army (-16.5)",
+   "link": "https://polymarket.com/event/cfb-army-vtech-2026-12-28",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01ebad9fcb7583dc9fcc7de33df71a3c5c000000000000000000000000000000",
+   "token_id": "868720218982439661095541601166488870237521007864839842914531802827970314241",
+   "outcome_index": 1,
+   "ends": "2026-12-28T19:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.82,
+   "avg_price": 0.82,
+   "shares": 7.222841398839561,
+   "cost": 6.04,
+   "fees": 0.1173,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-army-vtech-2026-12-28-neg-16pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.8362
+   },
+   "intl_cost_per_share": 0.8467,
    "payout": null,
    "profit": null,
    "settled_at": null,

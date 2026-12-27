@@ -8408,7 +8408,7 @@
   },
   {
    "placed_at": "2026-12-27T06:42:57.794689+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Falcons",
    "market": "Buccaneers vs. Falcons",
@@ -8437,14 +8437,14 @@
     "kalshi": 0.3966
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.23,
+   "settled_at": "2026-12-27T22:41:08.259304+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T14:02:53.934199+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Steelers",
    "market": "Spread: Panthers (-2.5)",
@@ -8475,9 +8475,9 @@
     "polymarket_us": 0.4924
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.71,
+   "settled_at": "2026-12-27T22:41:08.311315+00:00",
    "topped_up_at": null
   },
   {
