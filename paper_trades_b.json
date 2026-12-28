@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 488.6167753975765,
+ "cash": 461.605293912812,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -32090,6 +32090,114 @@
    "payout": 10.77,
    "profit": 5.52,
    "settled_at": "2026-12-28T02:25:19.471016+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T20:58:25.093736+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Celtics",
+   "market": "Cavaliers vs. Celtics",
+   "link": "https://polymarket.com/event/nba-cle-bos-2026-12-28",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b0bda8c874e2277f4e1d3e02f0480f3d000000000000000000000000000000",
+   "token_id": "764586912425386910043530515545608557169950010965543215602941219787197382657",
+   "outcome_index": 1,
+   "ends": "2026-12-29T01:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 5.3,
+   "traders_entry": 0.77,
+   "avg_price": 0.78,
+   "shares": 13.863426311722549,
+   "cost": 10.98,
+   "fees": 0.17,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC28CLEBOS-BOS",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7923
+   },
+   "intl_cost_per_share": 0.7886,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T20:58:25.718598+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Under",
+   "market": "Everton FC vs. Manchester City FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 0.959,
+   "condition_id": "0x01093bffd510e9757920cd3b6c7463ebd6000000000000000000000000000000",
+   "token_id": "468628572425607911603414248834388290374727642400421332836589762119469105153",
+   "outcome_index": 1,
+   "ends": "2026-12-29T20:15:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 2.3,
+   "traders_entry": 0.4,
+   "avg_price": 0.3937,
+   "shares": 26.450857320678384,
+   "cost": 10.54,
+   "fees": 0.1263,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "9e5043996a636d2e9491a9870c117549",
+    "fee_rate": 0.02,
+    "event_id": 1704878840
+   },
+   "quotes": {
+    "prophetx": 0.3985
+   },
+   "intl_cost_per_share": 0.4019,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T20:58:26.462612+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Raptors",
+   "market": "Pelicans vs. Raptors",
+   "link": "https://polymarket.com/event/nba-nop-tor-2026-12-28",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d57e378c273f48fe49c69f4fc1db46fa000000000000000000000000000000",
+   "token_id": "829522390977690753212101377034074159408592144672528602709817215602900598785",
+   "outcome_index": 1,
+   "ends": "2026-12-29T00:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 25.8,
+   "traders_entry": 0.61,
+   "avg_price": 0.62,
+   "shares": 8.609691873582074,
+   "cost": 5.49,
+   "fees": 0.15,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC28NOPTOR-TOR",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6374
+   },
+   "intl_cost_per_share": 0.6417,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
