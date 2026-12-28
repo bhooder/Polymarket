@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 471.9378427653401,
+ "cash": 495.44821972524267,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -24604,7 +24604,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:04.036476+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Grizzlies vs. Lakers: O/U 220.5",
@@ -24635,9 +24635,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.73,
+   "profit": 5.54,
+   "settled_at": "2026-12-28T10:15:09.813560+00:00",
    "topped_up_at": null
   },
   {
@@ -24715,7 +24715,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:04.919065+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Trail Blazers vs. Pistons: O/U 211.5",
@@ -24744,9 +24744,9 @@
     "polymarket_us": 0.4162
    },
    "intl_cost_per_share": 0.4019,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.13,
+   "profit": 8.25,
+   "settled_at": "2026-12-28T10:15:10.063149+00:00",
    "topped_up_at": null
   },
   {
@@ -24969,7 +24969,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:53.729209+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Pistons",
    "market": "Trail Blazers vs. Pistons",
@@ -24998,9 +24998,9 @@
     "kalshi": 0.5577
    },
    "intl_cost_per_share": 0.5524,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 22.64,
+   "profit": 10.01,
+   "settled_at": "2026-12-28T10:15:10.215073+00:00",
    "topped_up_at": null
   },
   {
@@ -25117,7 +25117,7 @@
   },
   {
    "placed_at": "2026-12-27T22:44:04.125639+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Pacers vs. Nuggets: O/U 233.5",
@@ -25146,9 +25146,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.08,
+   "settled_at": "2026-12-28T10:15:10.319641+00:00",
    "topped_up_at": null
   },
   {
@@ -25218,6 +25218,154 @@
     "kalshi": 0.4774
    },
    "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T10:18:47.985885+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Warriors vs. Suns: O/U 217.5",
+   "link": "https://polymarket.com/event/nba-gsw-phx-2026-12-28",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01bb5dd33307bdb633f47137608d43185c000000000000000000000000000000",
+   "token_id": "783360806029933912291167599167993322860479257619118461333967085966001700865",
+   "outcome_index": 1,
+   "ends": "2026-12-29T02:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.45,
+   "avg_price": 0.46,
+   "shares": 13.44818051563927,
+   "cost": 6.43,
+   "fees": 0.24,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC28GSWPHX-218",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "prophetx": 0.4679,
+    "kalshi": 0.4778
+   },
+   "intl_cost_per_share": 0.4724,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T10:18:48.465775+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Rockets",
+   "market": "Rockets vs. Lakers",
+   "link": "https://polymarket.com/event/nba-hou-lal-2026-12-29",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x018f78f3eec9570048b4717d27c892f023000000000000000000000000000000",
+   "token_id": "705806764822382159278267446607751995896520032610117215030073916803858300928",
+   "outcome_index": 0,
+   "ends": "2026-12-30T03:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.52,
+   "avg_price": 0.53,
+   "shares": 11.727376848842878,
+   "cost": 6.43,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-26DEC29HOULAL-HOU",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5479
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T10:18:49.447771+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Timberwolves vs. Nuggets: O/U 229.5",
+   "link": "https://polymarket.com/event/nba-min-den-2026-12-28",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0195a55dc8a5d235251fc41fd615c7a5dc000000000000000000000000000000",
+   "token_id": "716714377788179328802566527962952180629663218162830367466098402596319395840",
+   "outcome_index": 0,
+   "ends": "2026-12-29T03:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.49,
+   "avg_price": 0.5,
+   "shares": 12.405797101449275,
+   "cost": 6.42,
+   "fees": 0.22,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC28MINDEN-230",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5177,
+    "prophetx": 0.5219,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T10:18:50.514418+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Timberwolves",
+   "market": "Timberwolves vs. Nuggets",
+   "link": "https://polymarket.com/event/nba-min-den-2026-12-28",
+   "market_type": "moneyline",
+   "size_multiplier": 0.889,
+   "condition_id": "0x01dfef6f1b1776951eda98e3b302c4d266000000000000000000000000000000",
+   "token_id": "847972256812893173326171040694221397649072023871249395133373903312185720832",
+   "outcome_index": 0,
+   "ends": "2026-12-29T03:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.36,
+   "avg_price": 0.3448,
+   "shares": 16.373451327433628,
+   "cost": 5.72,
+   "fees": 0.074,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "9c604c8afedff17824c5d83359ec207d",
+    "fee_rate": 0.02,
+    "event_id": 1704881999
+   },
+   "quotes": {
+    "prophetx": 0.3493,
+    "kalshi": 0.366
+   },
+   "intl_cost_per_share": 0.3614,
    "payout": null,
    "profit": null,
    "settled_at": null,

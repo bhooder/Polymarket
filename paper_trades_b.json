@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 460.25286010953135,
+ "cash": 488.6167753975765,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -31795,7 +31795,7 @@
   },
   {
    "placed_at": "2026-12-27T06:42:58.639922+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Pacers",
    "market": "Spread: Nuggets (-9.5)",
@@ -31826,9 +31826,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -10.44,
+   "settled_at": "2026-12-28T10:15:08.916199+00:00",
    "topped_up_at": "2026-12-27T14:02:55.225686+00:00",
    "top_up_bettors": 5,
    "top_up_avg_bankroll_pct": 1.1,
@@ -31947,7 +31947,7 @@
   },
   {
    "placed_at": "2026-12-27T22:43:59.080583+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Spurs",
    "market": "Hawks vs. Spurs",
@@ -31977,9 +31977,9 @@
     "kalshi": 0.6267
    },
    "intl_cost_per_share": 0.6219,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.13,
+   "profit": 6.61,
+   "settled_at": "2026-12-28T10:15:08.916278+00:00",
    "topped_up_at": null
   },
   {
@@ -32020,7 +32020,7 @@
   },
   {
    "placed_at": "2026-12-27T22:44:00.378212+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Timberwolves vs. Warriors: O/U 227.5",
@@ -32050,9 +32050,9 @@
     "kalshi": 0.4678
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.23,
+   "profit": 5.97,
+   "settled_at": "2026-12-28T10:15:08.993441+00:00",
    "topped_up_at": null
   },
   {
