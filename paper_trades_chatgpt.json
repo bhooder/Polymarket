@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 852.7308382192696,
+ "cash": 887.7010840721568,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3420,7 +3420,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:57.066031+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Cavaliers",
    "market": "Spread: Cavaliers (-10.5)",
@@ -3450,14 +3450,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.83,
+   "profit": 8.95,
+   "settled_at": "2026-12-28T02:27:18.086691+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T18:50:57.854296+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Thunder",
    "market": "Spread: Rockets (-17.5)",
@@ -3487,14 +3487,14 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.14,
+   "profit": 8.27,
+   "settled_at": "2026-12-28T02:27:18.108706+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T22:44:11.255451+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hornets vs. Heat: O/U 217.5",
@@ -3525,9 +3525,9 @@
     "polymarket_us": 0.5574
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.78,
+   "settled_at": "2026-12-28T02:27:18.130541+00:00",
    "topped_up_at": null
   }
  ]

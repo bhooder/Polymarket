@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 376.1408811632627,
+ "cash": 471.9378427653401,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -22993,7 +22993,7 @@
   },
   {
    "placed_at": "2026-12-25T00:42:49.448481+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Heat",
    "market": "Hornets vs. Heat",
@@ -23022,9 +23022,9 @@
     "kalshi": 0.7148
    },
    "intl_cost_per_share": 0.7301,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.76,
+   "settled_at": "2026-12-28T02:25:19.914947+00:00",
    "topped_up_at": null
   },
   {
@@ -23249,7 +23249,7 @@
   },
   {
    "placed_at": "2026-12-26T05:53:25.353469+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Chiefs",
    "market": "49ers vs. Chiefs",
@@ -23278,9 +23278,9 @@
     "kalshi": 0.4273
    },
    "intl_cost_per_share": 0.4221,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 14.45,
+   "profit": 8.27,
+   "settled_at": "2026-12-28T02:25:19.925059+00:00",
    "topped_up_at": null
   },
   {
@@ -24564,7 +24564,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:03.593081+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Wizards vs. Cavaliers: O/U 227.5",
@@ -24594,9 +24594,9 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 24.08,
+   "profit": 11.85,
+   "settled_at": "2026-12-28T02:25:19.950198+00:00",
    "topped_up_at": "2026-12-27T22:44:04.280764+00:00",
    "top_up_bettors": 2,
    "top_up_avg_bankroll_pct": 0.0,
@@ -24678,7 +24678,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:04.684022+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Thunder vs. Rockets: O/U 224.5",
@@ -24708,9 +24708,9 @@
     "kalshi": 0.6661
    },
    "intl_cost_per_share": 0.6614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.32,
+   "profit": 3.12,
+   "settled_at": "2026-12-28T02:25:20.019364+00:00",
    "topped_up_at": null
   },
   {
@@ -24751,7 +24751,7 @@
   },
   {
    "placed_at": "2026-12-27T06:43:05.637911+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hornets vs. Heat: O/U 213.5",
@@ -24780,14 +24780,14 @@
     "kalshi": 0.3971
    },
    "intl_cost_per_share": 0.3918,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.82,
+   "settled_at": "2026-12-28T02:25:20.068376+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T14:02:57.321852+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "49ers vs. Chiefs: O/U 46.5",
@@ -24817,9 +24817,9 @@
     "kalshi": 0.4977
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 26.16,
+   "profit": 13.75,
+   "settled_at": "2026-12-28T02:25:20.068414+00:00",
    "topped_up_at": null
   },
   {
@@ -24933,7 +24933,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:52.686921+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Cavaliers",
    "market": "Wizards vs. Cavaliers",
@@ -24962,9 +24962,9 @@
     "kalshi": 0.7824
    },
    "intl_cost_per_share": 0.7789,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.13,
+   "profit": 3.51,
+   "settled_at": "2026-12-28T02:25:20.079423+00:00",
    "topped_up_at": null
   },
   {
@@ -25042,7 +25042,7 @@
   },
   {
    "placed_at": "2026-12-27T18:50:56.065953+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Bucks vs. Magic: O/U 222.5",
@@ -25072,14 +25072,14 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.31,
+   "settled_at": "2026-12-28T02:25:20.111381+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T18:50:56.586791+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Jazz",
    "market": "Spread: Jazz (-2.5)",
@@ -25110,9 +25110,9 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.96,
+   "profit": 5.65,
+   "settled_at": "2026-12-28T02:25:20.134292+00:00",
    "topped_up_at": null
   },
   {
@@ -25182,6 +25182,42 @@
     "polymarket_us": 0.8362
    },
    "intl_cost_per_share": 0.8467,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-28T02:27:18.024716+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Giants",
+   "market": "Spread: Lions (-5.5)",
+   "link": "https://polymarket.com/event/nfl-nyg-det-2026-12-29",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01bae9ad705b4534de6d2949b65f95d897000000000000000000000000000000",
+   "token_id": "782559185434144598244660463579906337207430312235575484985809335427205693441",
+   "outcome_index": 1,
+   "ends": "2026-12-29T01:15:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.46,
+   "avg_price": 0.46,
+   "shares": 13.196812655533863,
+   "cost": 6.3,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNFLSPREAD-26DEC28NYGDET-DET6",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4774
+   },
+   "intl_cost_per_share": 0.4724,
    "payout": null,
    "profit": null,
    "settled_at": null,

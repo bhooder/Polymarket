@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 567.54360526503,
+ "cash": 640.4005831720879,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17511,7 +17511,7 @@
   },
   {
    "placed_at": "2026-12-27T14:02:56.042280+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "49ers vs. Chiefs: O/U 46.5",
@@ -17541,14 +17541,14 @@
     "kalshi": 0.4978
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 27.06,
+   "profit": 14.22,
+   "settled_at": "2026-12-28T02:25:19.642048+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T18:50:51.591026+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Cavaliers",
    "market": "Wizards vs. Cavaliers",
@@ -17577,9 +17577,9 @@
     "kalshi": 0.7828
    },
    "intl_cost_per_share": 0.7789,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.4,
+   "profit": 3.56,
+   "settled_at": "2026-12-28T02:25:19.646489+00:00",
    "topped_up_at": null
   },
   {
@@ -17622,7 +17622,7 @@
   },
   {
    "placed_at": "2026-12-27T22:44:01.937928+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Spurs",
    "market": "Hawks vs. Spurs",
@@ -17651,14 +17651,14 @@
     "kalshi": 0.6271
    },
    "intl_cost_per_share": 0.6219,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 21.05,
+   "profit": 7.85,
+   "settled_at": "2026-12-28T02:25:19.653777+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-27T22:44:02.748216+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Knicks",
    "market": "Nets vs. Knicks",
@@ -17688,9 +17688,9 @@
     "kalshi": 0.8022
    },
    "intl_cost_per_share": 0.7983,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 8.35,
+   "profit": 1.75,
+   "settled_at": "2026-12-28T02:25:19.653827+00:00",
    "topped_up_at": null
   }
  ]

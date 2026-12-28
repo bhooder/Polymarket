@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 402.3984703319644,
+ "cash": 460.25286010953135,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -31756,7 +31756,7 @@
   },
   {
    "placed_at": "2026-12-27T06:42:58.198498+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Cavaliers",
    "market": "Wizards vs. Cavaliers",
@@ -31785,9 +31785,9 @@
     "kalshi": 0.821
    },
    "intl_cost_per_share": 0.8177,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.01,
+   "profit": 2.58,
+   "settled_at": "2026-12-28T02:25:19.351011+00:00",
    "topped_up_at": "2026-12-27T18:50:50.292740+00:00",
    "top_up_bettors": 6,
    "top_up_avg_bankroll_pct": 7.6,
@@ -31873,7 +31873,7 @@
   },
   {
    "placed_at": "2026-12-27T14:02:54.855475+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "49ers vs. Chiefs: O/U 46.5",
@@ -31902,9 +31902,9 @@
     "kalshi": 0.4976
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 20.97,
+   "profit": 10.54,
+   "settled_at": "2026-12-28T02:25:19.400472+00:00",
    "topped_up_at": null
   },
   {
@@ -31984,7 +31984,7 @@
   },
   {
    "placed_at": "2026-12-27T22:43:59.677212+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Knicks",
    "market": "Nets vs. Knicks",
@@ -32013,9 +32013,9 @@
     "kalshi": 0.8022
    },
    "intl_cost_per_share": 0.7983,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.11,
+   "profit": 2.59,
+   "settled_at": "2026-12-28T02:25:19.426730+00:00",
    "topped_up_at": null
   },
   {
@@ -32057,7 +32057,7 @@
   },
   {
    "placed_at": "2026-12-27T22:44:00.859936+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Hornets",
    "market": "Spread: Heat (-9.5)",
@@ -32087,9 +32087,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.77,
+   "profit": 5.52,
+   "settled_at": "2026-12-28T02:25:19.471016+00:00",
    "topped_up_at": null
   }
  ]
