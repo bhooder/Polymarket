@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1079.5162343041504,
+ "cash": 1068.7162343041505,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1136,6 +1136,43 @@
    "payout": 22.8,
    "profit": 12.13,
    "settled_at": "2026-12-26T17:39:39.314980+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T19:14:12.214578+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-tot-bri-2026-12-29-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0145ac1d286d3dd5869f454255c222ae51000000000000000000000000000000",
+   "token_id": "575413182520507260928149806395896404855362584197446693489843521537798307841",
+   "outcome_index": 1,
+   "ends": "2026-12-29T19:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 21.2,
+   "traders_entry": 0.47,
+   "avg_price": 0.4739,
+   "shares": 22.55073632867461,
+   "cost": 10.8,
+   "fees": 0.1124,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "48979e1e374ead4c9517a0454ddbe1dc",
+    "fee_rate": 0.02,
+    "event_id": 1704878838
+   },
+   "quotes": {
+    "prophetx": 0.4789,
+    "kalshi": 0.4975
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

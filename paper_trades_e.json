@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1083.368302711383,
+ "cash": 1072.540036457513,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -1020,6 +1020,43 @@
    "payout": 16.91,
    "profit": 6.15,
    "settled_at": "2026-12-29T03:35:24.951705+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T19:14:12.485435+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Hull City AFC vs. Leeds United FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-hul-lee-2026-12-29-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01039e97c6ed0381f040037f10584dc84d000000000000000000000000000000",
+   "token_id": "458707957601676722033872972101785648124509134845449501101276498387860979713",
+   "outcome_index": 1,
+   "ends": "2026-12-29T19:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 29.8,
+   "traders_entry": 0.53,
+   "avg_price": 0.52,
+   "shares": 20.131281257442247,
+   "cost": 10.83,
+   "fees": 0.36,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLTOTAL-26DEC29HULLEE-3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5379,
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

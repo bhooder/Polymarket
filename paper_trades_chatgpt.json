@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 892.3227706862784,
+ "cash": 874.494283098016,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3600,6 +3600,80 @@
    "payout": 0.0,
    "profit": -8.88,
    "settled_at": "2026-12-29T11:43:19.083352+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T19:14:18.457326+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Clippers",
+   "market": "Spread: Pacers (-7.5)",
+   "link": "https://polymarket.com/event/nba-lac-ind-2026-12-29",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0139dfe7dc997542b086175d7a2e1cfe28000000000000000000000000000000",
+   "token_id": "554568471690481849450323513579781812436551680610479165239428908478757863425",
+   "outcome_index": 1,
+   "ends": "2026-12-30T00:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 38.6,
+   "traders_entry": 0.47,
+   "avg_price": 0.43,
+   "shares": 19.92588732816438,
+   "cost": 8.92,
+   "fees": 0.35,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC29LACIND-IND8",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4476,
+    "polymarket_us": 0.457
+   },
+   "intl_cost_per_share": 0.4423,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T19:14:18.738865+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Hull City AFC vs. Leeds United FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-hul-lee-2026-12-29-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01039e97c6ed0381f040037f10584dc84d000000000000000000000000000000",
+   "token_id": "458707957601676722033872972101785648124509134845449501101276498387860979713",
+   "outcome_index": 1,
+   "ends": "2026-12-29T19:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 29.8,
+   "traders_entry": 0.53,
+   "avg_price": 0.52,
+   "shares": 16.577607763753274,
+   "cost": 8.91,
+   "fees": 0.29,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLTOTAL-26DEC29HULLEE-3",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5375,
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
