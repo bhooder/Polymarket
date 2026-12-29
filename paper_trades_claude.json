@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 444.81117721574367,
+ "cash": 445.8340186145832,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -24897,7 +24897,7 @@
   },
   {
    "placed_at": "2026-12-27T14:02:58.856168+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Pelicans",
    "market": "Pelicans vs. Raptors",
@@ -24926,9 +24926,9 @@
     "kalshi": 0.3764
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.5,
+   "settled_at": "2026-12-29T03:35:25.214230+00:00",
    "topped_up_at": null
   },
   {
@@ -25153,7 +25153,7 @@
   },
   {
    "placed_at": "2026-12-27T22:44:09.538213+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Virginia Tech",
    "market": "Spread: Army (-16.5)",
@@ -25182,9 +25182,9 @@
     "polymarket_us": 0.8362
    },
    "intl_cost_per_share": 0.8467,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 7.22,
+   "profit": 1.18,
+   "settled_at": "2026-12-29T03:35:25.280470+00:00",
    "topped_up_at": null
   },
   {
@@ -25409,7 +25409,7 @@
   },
   {
    "placed_at": "2026-12-28T20:58:29.447026+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Tampa Bay Lightning",
    "market": "Spread: Carolina Hurricanes (-2.5)",
@@ -25439,14 +25439,14 @@
     "polymarket_us": 0.7135
    },
    "intl_cost_per_share": 0.7007,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-29T03:35:25.391876+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-28T20:58:30.123140+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Tampa Bay Lightning vs. Carolina Hurricanes: O/U 5.5",
@@ -25477,14 +25477,14 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-29T03:35:25.391908+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-28T20:58:30.537209+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Duke",
    "market": "Spread: Arizona (-9.5)",
@@ -25513,9 +25513,9 @@
     "polymarket_us": 0.4366
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.43,
+   "settled_at": "2026-12-29T03:35:25.430778+00:00",
    "topped_up_at": null
   },
   {
@@ -25657,6 +25657,42 @@
     "kalshi": 0.6758
    },
    "intl_cost_per_share": 0.6712,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T03:37:26.712854+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Columbus Blue Jackets vs. Montreal Canadiens: O/U 5.5",
+   "link": "https://polymarket.com/event/nhl-cbj-mon-2026-12-29",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f891ab5aa08580adc512d10e3622b1fd000000000000000000000000000000",
+   "token_id": "891496293563611379571292036332858864676511381735945523721843395663054766080",
+   "outcome_index": 0,
+   "ends": "2026-12-30T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.55,
+   "avg_price": 0.55,
+   "shares": 10.741045519511454,
+   "cost": 6.2,
+   "fees": 0.2924,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nhl-cbj-mon-2026-12-29-5pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5772
+   },
+   "intl_cost_per_share": 0.5524,
    "payout": null,
    "profit": null,
    "settled_at": null,

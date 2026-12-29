@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1066.4631412953715,
+ "cash": 1083.368302711383,
  "started_at": "2026-11-11T00:44:14.155397+00:00",
  "bets": [
   {
@@ -988,7 +988,7 @@
   },
   {
    "placed_at": "2026-12-28T20:58:27.726529+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Raptors",
    "market": "Pelicans vs. Raptors",
@@ -1017,9 +1017,9 @@
     "kalshi": 0.6366
    },
    "intl_cost_per_share": 0.6417,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 16.91,
+   "profit": 6.15,
+   "settled_at": "2026-12-29T03:35:24.951705+00:00",
    "topped_up_at": null
   }
  ]
