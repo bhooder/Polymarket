@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 470.21498578639404,
+ "cash": 484.0784120981166,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -32094,7 +32094,7 @@
   },
   {
    "placed_at": "2026-12-28T20:58:25.093736+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Celtics",
    "market": "Cavaliers vs. Celtics",
@@ -32123,9 +32123,9 @@
     "kalshi": 0.7923
    },
    "intl_cost_per_share": 0.7886,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.86,
+   "profit": 2.88,
+   "settled_at": "2026-12-29T11:41:05.139146+00:00",
    "topped_up_at": null
   },
   {

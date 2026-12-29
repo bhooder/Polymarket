@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1152.567176745164,
+ "cash": 1170.176965717254,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8557,7 +8557,7 @@
   },
   {
    "placed_at": "2026-12-28T10:18:42.876467+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Timberwolves",
    "market": "Timberwolves vs. Nuggets",
@@ -8587,9 +8587,9 @@
     "kalshi": 0.3659
    },
    "intl_cost_per_share": 0.3614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 28.94,
+   "profit": 18.83,
+   "settled_at": "2026-12-29T11:41:04.788107+00:00",
    "topped_up_at": null
   },
   {
@@ -8627,6 +8627,42 @@
    "payout": 36.1,
    "profit": 13.12,
    "settled_at": "2026-12-29T03:35:24.530300+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-29T11:43:15.188678+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Everton FC vs. Manchester City FC: O/U 2.5",
+   "link": "https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 0.959,
+   "condition_id": "0x01093bffd510e9757920cd3b6c7463ebd6000000000000000000000000000000",
+   "token_id": "468628572425607911603414248834388290374727642400421332836589762119469105153",
+   "outcome_index": 1,
+   "ends": "2026-12-29T20:15:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 19.0,
+   "traders_entry": 0.4,
+   "avg_price": 0.3984,
+   "shares": 28.099259928477316,
+   "cost": 11.33,
+   "fees": 0.1347,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "9e5043996a636d2e9491a9870c117549",
+    "fee_rate": 0.02,
+    "event_id": 1704878840
+   },
+   "quotes": {
+    "prophetx": 0.4032
+   },
+   "intl_cost_per_share": 0.4019,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
