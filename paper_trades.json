@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1217.9227754378037,
+ "cash": 1181.3863633716721,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8848,6 +8848,79 @@
    "payout": 0.0,
    "profit": -12.12,
    "settled_at": "2026-12-30T07:22:17.392199+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T15:30:55.133175+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Over",
+   "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
+   "link": "https://polymarket.com/event/epl-ast-liv-2026-12-30-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f9c4df4654114f0de7947b447051f78d000000000000000000000000000000",
+   "token_id": "893616529471605638216054585291334334025260286474204128788280912594031607808",
+   "outcome_index": 0,
+   "ends": "2026-12-30T20:15:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 35.6,
+   "traders_entry": 0.47,
+   "avg_price": 0.4785,
+   "shares": 50.38683398049057,
+   "cost": 24.36,
+   "fees": 0.2515,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "58dd8b1770eb0df0656e0db05b04c538",
+    "fee_rate": 0.02,
+    "event_id": 1704878837
+   },
+   "quotes": {
+    "prophetx": 0.4835,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T15:30:55.751298+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AFC Bournemouth win on 2026-12-30?",
+   "link": "https://polymarket.com/event/epl-cry-bou-2026-12-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0268529b6ef37686d06d9b1211b1024086000300000000000000000000000200",
+   "token_id": "1088947925580161931933101294992142760279468196749201195540305948435409797633",
+   "outcome_index": 1,
+   "ends": "2026-12-30T19:30:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 34.8,
+   "traders_entry": 0.52,
+   "avg_price": 0.51,
+   "shares": 23.07139620810134,
+   "cost": 12.18,
+   "fees": 0.41,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC30CRYBOU-BOU",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5278
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 652.1665484039132,
+ "cash": 612.2353401666285,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17987,6 +17987,115 @@
    "payout": 0.0,
    "profit": -7.14,
    "settled_at": "2026-12-30T07:22:18.467553+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T15:30:59.568712+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Over",
+   "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
+   "link": "https://polymarket.com/event/epl-ast-liv-2026-12-30-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f9c4df4654114f0de7947b447051f78d000000000000000000000000000000",
+   "token_id": "893616529471605638216054585291334334025260286474204128788280912594031607808",
+   "outcome_index": 0,
+   "ends": "2026-12-30T20:15:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 35.6,
+   "traders_entry": 0.47,
+   "avg_price": 0.4785,
+   "shares": 28.10989629699782,
+   "cost": 13.59,
+   "fees": 0.1403,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "58dd8b1770eb0df0656e0db05b04c538",
+    "fee_rate": 0.02,
+    "event_id": 1704878837
+   },
+   "quotes": {
+    "prophetx": 0.4835,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T15:31:00.248017+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Dundee FC win on 2026-12-30?",
+   "link": "https://polymarket.com/event/scop-ran-dfc-2026-12-30",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x029a7a9e6f966ef396bcf0f789cef8392e000300000000000000000000000200",
+   "token_id": "1177566429619834910411700148163369720880228280277137247716703417433673695745",
+   "outcome_index": 1,
+   "ends": "2026-12-30T19:45:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 4.3,
+   "traders_entry": 0.96,
+   "avg_price": 0.97,
+   "shares": 13.970661610617704,
+   "cost": 13.58,
+   "fees": 0.03,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXSCOTTISHPREMGAME-26DEC30RFCDUN-DUN",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.9721
+   },
+   "intl_cost_per_share": 0.9686,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T15:31:01.370030+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Manchester United FC win on 2026-12-30?",
+   "link": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
+   "market_type": "moneyline",
+   "size_multiplier": 0.939,
+   "condition_id": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000000",
+   "token_id": "1102015065735551348579300139346973817710409995842778884700898918575120580609",
+   "outcome_index": 1,
+   "ends": "2026-12-30T19:30:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 3.0,
+   "traders_entry": 0.38,
+   "avg_price": 0.38,
+   "shares": 32.15701703943585,
+   "cost": 12.76,
+   "fees": 0.54,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-26DEC30MUNSUN-MUN",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3968
+   },
+   "intl_cost_per_share": 0.3918,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
