@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 874.494283098016,
+ "cash": 858.2540553867077,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3641,7 +3641,7 @@
   },
   {
    "placed_at": "2026-12-29T19:14:18.738865+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Under",
    "market": "Hull City AFC vs. Leeds United FC: O/U 2.5",
@@ -3671,6 +3671,80 @@
     "polymarket_us": 0.5475
    },
    "intl_cost_per_share": 0.5325,
+   "payout": 0.0,
+   "profit": -8.91,
+   "settled_at": "2026-12-30T00:44:46.870295+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T00:44:47.471266+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Grizzlies",
+   "market": "Spurs vs. Grizzlies",
+   "link": "https://polymarket.com/event/nba-sas-mem-2026-12-29",
+   "market_type": "moneyline",
+   "size_multiplier": 0.84,
+   "condition_id": "0x01757a152cc5c47c479c77661f223ff3d7000000000000000000000000000000",
+   "token_id": "659876539090623486717849696710450947574906423635202918627555665725165142017",
+   "outcome_index": 1,
+   "ends": "2026-12-30T01:00:00+00:00",
+   "bettors": 9,
+   "avg_bankroll_pct": 10.2,
+   "traders_entry": 0.34,
+   "avg_price": 0.3279,
+   "shares": 22.330815270139116,
+   "cost": 7.42,
+   "fees": 0.0984,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "2a18017cc09a9bd2d5d1e5e24970009e",
+    "fee_rate": 0.02,
+    "event_id": 1704882668
+   },
+   "quotes": {
+    "prophetx": 0.3323,
+    "kalshi": 0.3459
+   },
+   "intl_cost_per_share": 0.3411,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-30T00:44:47.701886+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Thunder",
+   "market": "Spread: Thunder (-12.5)",
+   "link": "https://polymarket.com/event/nba-mil-okc-2026-12-29",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x013041953f7442b94642b377efd738fc22000000000000000000000000000000",
+   "token_id": "537574144919724856463778678842439755979265018114596496447694819961002262528",
+   "outcome_index": 0,
+   "ends": "2026-12-30T01:00:00+00:00",
+   "bettors": 6,
+   "avg_bankroll_pct": 14.2,
+   "traders_entry": 0.49,
+   "avg_price": 0.48,
+   "shares": 17.729641065225785,
+   "cost": 8.82,
+   "fees": 0.31,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-26DEC29MILOKC-OKC13",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4975,
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.5025,
    "payout": null,
    "profit": null,
    "settled_at": null,
