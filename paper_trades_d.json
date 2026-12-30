@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1062.022237287924,
+ "cash": 1079.981385991323,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1177,7 +1177,7 @@
   },
   {
    "placed_at": "2026-12-30T00:44:44.456914+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Grizzlies",
    "market": "Spurs vs. Grizzlies",
@@ -1206,14 +1206,14 @@
     "kalshi": 0.3456
    },
    "intl_cost_per_share": 0.3411,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -18.34,
+   "settled_at": "2026-12-30T07:22:18.490018+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T00:44:44.651816+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Spurs vs. Grizzlies: O/U 215.5",
@@ -1242,9 +1242,9 @@
     "kalshi": 0.6073
    },
    "intl_cost_per_share": 0.6021,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 17.96,
+   "profit": 7.05,
+   "settled_at": "2026-12-30T07:22:18.549824+00:00",
    "topped_up_at": null
   }
  ]

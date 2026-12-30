@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 858.2540553867077,
+ "cash": 878.1799427148721,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3604,7 +3604,7 @@
   },
   {
    "placed_at": "2026-12-29T19:14:18.457326+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Clippers",
    "market": "Spread: Pacers (-7.5)",
@@ -3634,9 +3634,9 @@
     "polymarket_us": 0.457
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 19.93,
+   "profit": 11.01,
+   "settled_at": "2026-12-30T07:25:43.135258+00:00",
    "topped_up_at": null
   },
   {
@@ -3678,7 +3678,7 @@
   },
   {
    "placed_at": "2026-12-30T00:44:47.471266+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Grizzlies",
    "market": "Spurs vs. Grizzlies",
@@ -3708,14 +3708,14 @@
     "kalshi": 0.3459
    },
    "intl_cost_per_share": 0.3411,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -7.42,
+   "settled_at": "2026-12-30T07:25:43.135313+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T00:44:47.701886+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Thunder",
    "market": "Spread: Thunder (-12.5)",
@@ -3745,9 +3745,9 @@
     "polymarket_us": 0.5175
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.82,
+   "settled_at": "2026-12-30T07:25:43.197000+00:00",
    "topped_up_at": null
   }
  ]
