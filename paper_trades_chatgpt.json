@@ -3752,7 +3752,7 @@
   },
   {
    "placed_at": "2026-12-30T15:31:10.722099+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will AFC Bournemouth win on 2026-12-30?",
@@ -3781,9 +3781,9 @@
     "kalshi": 0.528
    },
    "intl_cost_per_share": 0.5425,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -8.78,
+   "settled_at": "2026-12-30T21:41:59.241777+00:00",
    "topped_up_at": null
   }
  ]
