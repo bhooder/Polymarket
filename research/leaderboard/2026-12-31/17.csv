@@ -1,0 +1,11 @@
+oid,observed_at,reason,w,wallet,name,rank,pnl,volume,status,prev_status,status_detail,crypto_share,trades_per_hour,bot_speed,open_value,positions,hedged_markets
+0477a5fa9806,2026-12-31T17:25:47Z,status_change,0xc1664b27e3,0xc1664b27e38f9bc13896501811b62bed8b2e8505,noodlysquid7933,108,49443.123044550004,0.0,scanned,,,0.0,,,42000.0723,1,0
+e4cc77cae9f2,2026-12-31T17:25:47Z,status_change,0x3f852040fa,0x3f852040fa2153de49f30e20c24cad2fe01d5a4f,Machiavelli-,137,39824.212137724535,101661.85945799998,scanned,off_board,,0.0,1.8,0,45534.1264,67,1
+80053e994e87,2026-12-31T17:25:47Z,status_change,0x42b53f1fa4,0x42b53f1fa44a03de5f9cb8586fa13ef5ac1cb5b6,K00ldr4g0n,160,32470.522008366483,430482.1592799999,scanned,off_board,,0.0,2.4,0,33699.1321,70,0
+af23fb1e3e6c,2026-12-31T17:25:47Z,status_change,0xe5502f3b03,0xe5502f3b033ebcd64233b5ffc43c44c24170be3f,ferdinand2,174,29505.414163620302,1766538.826964025,scanned,off_board,,0.0,102.1,1,29519.524,64,0
+a9a5d798c350,2026-12-31T17:25:47Z,status_change,0xf60aac5de7,0xf60aac5de7b026ab4a06670f7f182b9f05d780f4,DolphinBaller,198,26545.830910798002,251569.64618700003,scanned,off_board,,0.0,,,26891.1987,6,0
+f2e09e4cf0a8,2026-12-31T17:25:47Z,status_change,0x504ecc2e28,0x504ecc2e281b31852474b0b527e119e44f971fe4,,,,,off_board,scanned,,,,,,,
+dc2b83ba4f16,2026-12-31T17:25:47Z,status_change,0x9140cb3294,0x9140cb3294681cc3d7b944124b87babd2c6c2449,,,,,off_board,scanned,,,,,,,
+0618f7779929,2026-12-31T17:25:47Z,status_change,0xa4b7b1814b,0xa4b7b1814b0da33f2b61be4939976898aa476008,,,,,off_board,scanned,,,,,,,
+738d2127e50d,2026-12-31T17:25:47Z,status_change,0xe4d7564e11,0xe4d7564e11f21aaa6fe68d02cde549994b7ace04,,,,,off_board,scanned,,,,,,,
+b241aa0b4ee8,2026-12-31T17:25:47Z,status_change,0xf7f0d59820,0xf7f0d598206bab7f3ebaaca96ad7e13dd8a6def5,,,,,off_board,scanned,,,,,,,
