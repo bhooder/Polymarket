@@ -32787,7 +32787,7 @@
   },
   {
    "placed_at": "2026-12-30T21:41:45.846025+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Over",
    "market": "Wizards vs. Raptors: O/U 220.5",
@@ -32817,14 +32817,14 @@
     "kalshi": 0.4674
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -11.05,
+   "settled_at": "2026-12-31T09:13:41.919197+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T21:41:47.131753+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "76ers",
    "market": "Spread: Suns (-3.5)",
@@ -32854,9 +32854,9 @@
     "kalshi": 0.4981
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.52,
+   "settled_at": "2026-12-31T09:13:41.919295+00:00",
    "topped_up_at": null
   }
  ]
