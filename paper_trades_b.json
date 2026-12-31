@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 452.08129022793423,
+ "cash": 497.4738285109842,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -32642,7 +32642,7 @@
   },
   {
    "placed_at": "2026-12-30T07:25:35.551511+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Ipswich Town FC vs. Chelsea FC: O/U 2.5",
@@ -32671,14 +32671,14 @@
     "prophetx": 0.5585
    },
    "intl_cost_per_share": 0.5624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.19,
+   "profit": 4.5,
+   "settled_at": "2026-12-31T01:57:27.377022+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T15:30:56.521651+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Over",
    "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
@@ -32708,14 +32708,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 23.52,
+   "profit": 12.15,
+   "settled_at": "2026-12-31T01:57:27.377064+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T15:30:57.680804+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Dundee FC win on 2026-12-30?",
@@ -32744,9 +32744,9 @@
     "kalshi": 0.9726
    },
    "intl_cost_per_share": 0.9686,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.69,
+   "profit": 0.32,
+   "settled_at": "2026-12-31T01:57:27.422599+00:00",
    "topped_up_at": null
   },
   {

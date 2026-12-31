@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 404.88028652550986,
+ "cash": 435.05314822022467,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -26321,7 +26321,7 @@
   },
   {
    "placed_at": "2026-12-29T19:14:17.645238+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Washington Capitals",
    "market": "Washington Capitals vs. New York Islanders",
@@ -26350,9 +26350,9 @@
     "kalshi": 0.5879
    },
    "intl_cost_per_share": 0.5823,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.63,
+   "profit": 4.38,
+   "settled_at": "2026-12-31T01:57:28.224757+00:00",
    "topped_up_at": null
   },
   {
@@ -26576,7 +26576,7 @@
   },
   {
    "placed_at": "2026-12-30T07:25:41.642100+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "USC Trojans vs. Purdue Boilermakers: O/U 144.5",
@@ -26607,9 +26607,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5325,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.68,
+   "profit": 5.51,
+   "settled_at": "2026-12-31T01:57:28.386458+00:00",
    "topped_up_at": null
   },
   {
@@ -26722,7 +26722,7 @@
   },
   {
    "placed_at": "2026-12-30T15:31:05.063119+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "Kilmarnock FC vs. Falkirk FC: O/U 3.5",
@@ -26751,14 +26751,14 @@
     "kalshi": 0.6661
    },
    "intl_cost_per_share": 0.6614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.34,
+   "profit": 3.12,
+   "settled_at": "2026-12-31T01:57:28.632149+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T15:31:05.862091+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
@@ -26788,14 +26788,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.89,
+   "profit": 6.66,
+   "settled_at": "2026-12-31T01:57:28.632196+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T15:31:08.032031+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Dundee FC win on 2026-12-30?",
@@ -26824,9 +26824,9 @@
     "kalshi": 0.9731
    },
    "intl_cost_per_share": 0.9686,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 6.4,
+   "profit": 0.17,
+   "settled_at": "2026-12-31T01:57:28.647148+00:00",
    "topped_up_at": null
   },
   {
@@ -26939,7 +26939,7 @@
   },
   {
    "placed_at": "2026-12-30T21:41:52.877567+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Providence Friars",
    "market": "Spread: St. John's Red Storm (-3.5)",
@@ -26969,9 +26969,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 11.57,
+   "profit": 5.35,
+   "settled_at": "2026-12-31T01:57:28.804819+00:00",
    "topped_up_at": null
   },
   {
@@ -27152,6 +27152,190 @@
     "kalshi": 0.7342
    },
    "intl_cost_per_share": 0.7301,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T02:00:59.402763+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "East Carolina Pirates",
+   "market": "Spread: Memphis Tigers (-16.5)",
+   "link": "https://polymarket.com/event/cbb-ecar-mphs-2026-12-30",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01b3a1cabc376f98450460559101199835000000000000000000000000000000",
+   "token_id": "769695120071173075854338384159189206424886177603301881319803039588426973185",
+   "outcome_index": 1,
+   "ends": "2026-12-31T02:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.49,
+   "shares": 12.502681216412329,
+   "cost": 6.47,
+   "fees": 0.3437,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cbb-ecar-mphs-2026-12-30-pos-16pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5175
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T02:01:00.096118+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Magic vs. Pacers: O/U 218.5",
+   "link": "https://polymarket.com/event/nba-orl-ind-2026-12-31",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x016863f5743830802a9c12c12a89304571000000000000000000000000000000",
+   "token_id": "636754833634824911266755788991054550387177648810739014696637687078374604801",
+   "outcome_index": 1,
+   "ends": "2026-12-31T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.53,
+   "avg_price": 0.5305,
+   "shares": 12.082215682239143,
+   "cost": 6.47,
+   "fees": 0.0602,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "3e775beca99bfa5e5718028fd4332adc",
+    "fee_rate": 0.02,
+    "event_id": 1704883859
+   },
+   "quotes": {
+    "prophetx": 0.5355,
+    "kalshi": 0.5478,
+    "polymarket_us": 0.5574
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T02:01:00.567030+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Heat vs. Thunder: O/U 228.5",
+   "link": "https://polymarket.com/event/nba-mia-okc-2026-12-31",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010e6ffbb741dbd3e29c97ea16a253e9a8000000000000000000000000000000",
+   "token_id": "477821587580513050237580239108479919920365117113351499275603943384049254401",
+   "outcome_index": 1,
+   "ends": "2027-01-01T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 12.985655474076934,
+   "cost": 6.46,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-26DEC31MIAOKC-229",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4977,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T02:01:01.569125+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "New York Rangers vs. Dallas Stars: O/U 5.5",
+   "link": "https://polymarket.com/event/nhl-nyr-dal-2026-12-31",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x016f2b4ff8d88b7f136360598cc092a783000000000000000000000000000000",
+   "token_id": "648731803908895490053470486409493316599414372150959954891166383020334645248",
+   "outcome_index": 0,
+   "ends": "2027-01-01T02:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.52,
+   "avg_price": 0.52,
+   "shares": 12.019230769230768,
+   "cost": 6.46,
+   "fees": 0.21,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLTOTAL-26DEC31NYRDAL-6",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5375,
+    "polymarket_us": 0.5475
+   },
+   "intl_cost_per_share": 0.5325,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T02:01:02.010067+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Washington Capitals vs. Columbus Blue Jackets: O/U 6.5",
+   "link": "https://polymarket.com/event/nhl-wsh-cbj-2026-12-31",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f881a88b648682bafa76a9a3dc083056000000000000000000000000000000",
+   "token_id": "891385789877844072314378304382725616383847287757713275776279519268754685953",
+   "outcome_index": 1,
+   "ends": "2026-12-31T19:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.49,
+   "shares": 12.729239615127698,
+   "cost": 6.47,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLTOTAL-26DEC31WSHCBJ-7",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5081
+   },
+   "intl_cost_per_share": 0.5025,
    "payout": null,
    "profit": null,
    "settled_at": null,

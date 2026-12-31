@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 612.2353401666285,
+ "cash": 654.315898074244,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -17991,7 +17991,7 @@
   },
   {
    "placed_at": "2026-12-30T15:30:59.568712+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Over",
    "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
@@ -18021,14 +18021,14 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 28.11,
+   "profit": 14.52,
+   "settled_at": "2026-12-31T01:57:27.787987+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-30T15:31:00.248017+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Dundee FC win on 2026-12-30?",
@@ -18057,9 +18057,9 @@
     "kalshi": 0.9721
    },
    "intl_cost_per_share": 0.9686,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.97,
+   "profit": 0.39,
+   "settled_at": "2026-12-31T01:57:27.803531+00:00",
    "topped_up_at": null
   },
   {

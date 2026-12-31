@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1181.3863633716721,
+ "cash": 1231.7731973521627,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8852,7 +8852,7 @@
   },
   {
    "placed_at": "2026-12-30T15:30:55.133175+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Over",
    "market": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
@@ -8882,9 +8882,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 50.39,
+   "profit": 26.03,
+   "settled_at": "2026-12-31T01:57:26.836201+00:00",
    "topped_up_at": null
   },
   {
