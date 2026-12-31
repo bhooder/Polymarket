@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1231.7731973521627,
+ "cash": 1219.4531973521628,
  "started_at": "2026-10-27T15:34:58.463738+00:00",
  "bets": [
   {
@@ -8921,6 +8921,43 @@
    "payout": 0.0,
    "profit": -12.18,
    "settled_at": "2026-12-30T21:37:13.927869+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2026-12-31T22:49:52.760305+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Ravens",
+   "market": "Spread: Bengals (-13.5)",
+   "link": "https://polymarket.com/event/nfl-bal-cin-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01fc10dd3a21ff09f104232dc2fbef5cef000000000000000000000000000000",
+   "token_id": "897674701119279489719426238608438068920426072817886401589168556114077286401",
+   "outcome_index": 1,
+   "ends": "2027-01-01T01:15:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 21.6,
+   "traders_entry": 0.56,
+   "avg_price": 0.569,
+   "shares": 21.468262108262106,
+   "cost": 12.32,
+   "fees": 0.1053,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "caa71e48083365a293ac72a6c3262532",
+    "fee_rate": 0.02,
+    "event_id": 1704879763
+   },
+   "quotes": {
+    "prophetx": 0.5739,
+    "kalshi": 0.5774
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]
