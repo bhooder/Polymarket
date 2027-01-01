@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 475.366501808124,
+ "cash": 495.80611346191984,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -32861,7 +32861,7 @@
   },
   {
    "placed_at": "2026-12-31T22:49:54.374432+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Ravens",
    "market": "Spread: Bengals (-13.5)",
@@ -32890,14 +32890,14 @@
     "kalshi": 0.5778
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.56,
+   "profit": 4.03,
+   "settled_at": "2027-01-01T11:33:21.723121+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-31T22:49:55.173728+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Dallas Stars",
    "market": "New York Rangers vs. Dallas Stars",
@@ -32927,14 +32927,14 @@
     "kalshi": 0.5778
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.53,
+   "settled_at": "2027-01-01T11:33:21.723165+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2026-12-31T22:49:55.768604+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Pelicans",
    "market": "Spread: Lakers (-10.5)",
@@ -32963,9 +32963,9 @@
     "kalshi": 0.5084
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.88,
+   "profit": 5.35,
+   "settled_at": "2027-01-01T11:33:21.789422+00:00",
    "topped_up_at": null
   },
   {

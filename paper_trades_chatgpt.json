@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 860.7201339025744,
+ "cash": 875.7569984737812,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3788,7 +3788,7 @@
   },
   {
    "placed_at": "2026-12-31T22:50:05.206748+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Ravens",
    "market": "Spread: Bengals (-13.5)",
@@ -3818,9 +3818,9 @@
     "kalshi": 0.5773
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 15.04,
+   "profit": 6.36,
+   "settled_at": "2027-01-01T11:36:50.585381+00:00",
    "topped_up_at": null
   }
  ]
