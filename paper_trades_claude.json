@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 417.0839679815771,
+ "cash": 400.9805954899086,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -27383,7 +27383,7 @@
   },
   {
    "placed_at": "2026-12-31T09:17:04.286497+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Timberwolves",
    "market": "Spread: Timberwolves (-1.5)",
@@ -27414,9 +27414,9 @@
     "polymarket_us": 0.457
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.61,
+   "settled_at": "2027-01-01T03:20:39.418693+00:00",
    "topped_up_at": null
   },
   {
@@ -27458,7 +27458,7 @@
   },
   {
    "placed_at": "2026-12-31T09:17:09.485717+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Nets",
    "market": "Nets vs. Kings",
@@ -27488,9 +27488,9 @@
     "kalshi": 0.6764
    },
    "intl_cost_per_share": 0.6712,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 10.17,
+   "profit": 3.56,
+   "settled_at": "2027-01-01T03:20:39.418744+00:00",
    "topped_up_at": null
   },
   {
@@ -27605,7 +27605,7 @@
   },
   {
    "placed_at": "2026-12-31T09:17:15.661276+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Under",
    "market": "North Florida Ospreys vs. Abilene Christian Wildcats: O/U 162.5",
@@ -27634,9 +27634,9 @@
     "polymarket_us": 0.5075
    },
    "intl_cost_per_share": 0.5025,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.03,
+   "profit": 6.42,
+   "settled_at": "2027-01-01T03:20:39.635671+00:00",
    "topped_up_at": null
   },
   {
@@ -27962,6 +27962,191 @@
     "kalshi": 0.5974
    },
    "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T03:23:55.771467+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Over",
+   "market": "76ers vs. Bucks: O/U 223.5",
+   "link": "https://polymarket.com/event/nba-phi-mil-2027-01-01",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f7346cd0fdc8f4c8f3b98d677359e64d000000000000000000000000000000",
+   "token_id": "889085898077158233825909352132240499712129289967635346604135008720195158016",
+   "outcome_index": 0,
+   "ends": "2027-01-02T01:00:00+00:00",
+   "bettors": 2,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.56,
+   "shares": 22.676561893674812,
+   "cost": 13.1,
+   "fees": 0.4,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-27JAN01PHIMIL-224",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5776,
+    "polymarket_us": 0.5871
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T03:23:56.785998+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Mavericks vs. Rockets: O/U 222.5",
+   "link": "https://polymarket.com/event/nba-dal-hou-2027-01-01",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01fca5ed1e19139b91e36d91f8929f3871000000000000000000000000000000",
+   "token_id": "898703489731684459045629176002438952708750374653423399431033671843055665152",
+   "outcome_index": 0,
+   "ends": "2027-01-02T01:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.47,
+   "avg_price": 0.47,
+   "shares": 13.168449601026134,
+   "cost": 6.55,
+   "fees": 0.3608,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nba-dal-hou-2027-01-01-222pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4836,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T03:23:57.860738+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Celtics",
+   "market": "Spread: Celtics (-4.5)",
+   "link": "https://polymarket.com/event/nba-bos-uta-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0167bfac2162432accf13033c40e39b4a2000000000000000000000000000000",
+   "token_id": "635620970434232142143010165574678816519568813768874013712155188082885263360",
+   "outcome_index": 0,
+   "ends": "2027-01-02T02:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.63,
+   "avg_price": 0.6324,
+   "shares": 10.28253267696486,
+   "cost": 6.55,
+   "fees": 0.0478,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "e14cf61352bee6202240116c3ca4b0a0",
+    "fee_rate": 0.02,
+    "event_id": 1704884616
+   },
+   "quotes": {
+    "prophetx": 0.637,
+    "kalshi": 0.6458,
+    "polymarket_us": 0.6556
+   },
+   "intl_cost_per_share": 0.6417,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T03:23:58.275167+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Mavericks",
+   "market": "Spread: Rockets (-25.5)",
+   "link": "https://polymarket.com/event/nba-dal-hou-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x018bf3b083eddc4d32f83564fa5c7aba43000000000000000000000000000000",
+   "token_id": "699586473794105700256966628732444499152255517596791198298364797905411244033",
+   "outcome_index": 1,
+   "ends": "2027-01-02T01:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.78,
+   "avg_price": 0.79,
+   "shares": 8.103938266549045,
+   "cost": 6.55,
+   "fees": 0.1479,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nba-dal-hou-2027-01-01-pos-25pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.8082,
+    "kalshi": 0.8137
+   },
+   "intl_cost_per_share": 0.7983,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T03:23:58.958339+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Canisius Golden Griffins vs. Marist Red Foxes: O/U 130.5",
+   "link": "https://polymarket.com/event/cbb-cans-marist-2027-01-01",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01c2f46471ea9bf3a45a44fb46e0989069000000000000000000000000000000",
+   "token_id": "796767913250358140853346310964669696616371654291308230637224324164246044672",
+   "outcome_index": 0,
+   "ends": "2027-01-01T19:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.5,
+   "avg_price": 0.51,
+   "shares": 12.186295905590626,
+   "cost": 6.55,
+   "fees": 0.335,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-cans-marist-2027-01-01-130pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "prophetx": 0.5265,
+    "polymarket_us": 0.5375
+   },
+   "intl_cost_per_share": 0.5225,
    "payout": null,
    "profit": null,
    "settled_at": null,
