@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 495.80611346191984,
+ "cash": 484.68230871829223,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -33000,6 +33000,42 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:09.455850+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Manchester United FC win on 2027-01-02?",
+   "link": "https://polymarket.com/event/epl-bri-mun-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02614ab948f1d89d143199ba44bc4c4209000300000000000000000000000200",
+   "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053825",
+   "outcome_index": 1,
+   "ends": "2027-01-02T12:30:00+00:00",
+   "bettors": 8,
+   "avg_bankroll_pct": 2.7,
+   "traders_entry": 0.76,
+   "avg_price": 0.77,
+   "shares": 14.212733433282592,
+   "cost": 11.12,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-27JAN02BRIMUN-MUN",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7827
+   },
+   "intl_cost_per_share": 0.7789,
    "payout": null,
    "profit": null,
    "settled_at": null,

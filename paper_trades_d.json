@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 1079.981385991323,
+ "cash": 1069.1903477821372,
  "started_at": "2026-11-11T00:25:16.448744+00:00",
  "bets": [
   {
@@ -1245,6 +1245,43 @@
    "payout": 17.96,
    "profit": 7.05,
    "settled_at": "2026-12-30T07:22:18.549824+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:10.039231+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Leeds United FC win on 2027-01-01?",
+   "link": "https://polymarket.com/event/epl-lee-eve-2027-01-01",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x028665e32e66f255c235af2abd2afb7504000300000000000000000000000000",
+   "token_id": "1142086405022470767336262098991383420246360950658662331540176830537719087105",
+   "outcome_index": 1,
+   "ends": "2027-01-01T20:00:00+00:00",
+   "bettors": 3,
+   "avg_bankroll_pct": 40.8,
+   "traders_entry": 0.47,
+   "avg_price": 0.48,
+   "shares": 21.689662935803426,
+   "cost": 10.79,
+   "fees": 0.38,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-27JAN01LEEEVE-LEE",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4975,
+    "polymarket_us": 0.5075
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

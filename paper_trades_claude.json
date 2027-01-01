@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 433.0228822447785,
+ "cash": 403.811667520017,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -27495,7 +27495,7 @@
   },
   {
    "placed_at": "2026-12-31T09:17:11.237117+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Stoke City FC win on 2027-01-01?",
@@ -27524,9 +27524,9 @@
     "kalshi": 0.7254
    },
    "intl_cost_per_share": 0.7301,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 9.11,
+   "profit": 2.5,
+   "settled_at": "2027-01-01T19:02:33.672573+00:00",
    "topped_up_at": null
   },
   {
@@ -27896,7 +27896,7 @@
   },
   {
    "placed_at": "2026-12-31T22:50:03.319380+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Al Fateh Saudi Club win on 2027-01-01?",
@@ -27926,9 +27926,9 @@
     "polymarket_us": 0.3439
    },
    "intl_cost_per_share": 0.3309,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.4,
+   "settled_at": "2027-01-01T19:02:33.742849+00:00",
    "topped_up_at": null
   },
   {
@@ -28154,7 +28154,7 @@
   },
   {
    "placed_at": "2027-01-01T11:36:43.726061+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will West Ham United FC win on 2027-01-01?",
@@ -28183,15 +28183,15 @@
     "kalshi": 0.4374
    },
    "intl_cost_per_share": 0.4322,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.54,
+   "settled_at": "2027-01-01T19:02:33.902670+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2027-01-01T11:36:45.590704+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "No",
    "market": "Will Leeds United FC win on 2027-01-01?",
    "link": "https://polymarket.com/event/epl-lee-eve-2027-01-01",
@@ -28204,10 +28204,10 @@
    "bettors": 1,
    "avg_bankroll_pct": 0.0,
    "traders_entry": 0.46,
-   "avg_price": 0.47,
-   "shares": 13.168449601026134,
-   "cost": 6.55,
-   "fees": 0.3608,
+   "avg_price": 0.4749,
+   "shares": 25.760674345634534,
+   "cost": 12.94,
+   "fees": 0.7065,
    "venue": "polymarket_us",
    "venue_ref": {
     "venue": "polymarket_us",
@@ -28223,7 +28223,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2027-01-01T19:05:10.485701+00:00",
+   "top_up_bettors": 2,
+   "top_up_avg_bankroll_pct": 0.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2027-01-01T11:36:46.393107+00:00",
@@ -28339,7 +28342,7 @@
   },
   {
    "placed_at": "2027-01-01T11:36:50.118762+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Wolverhampton Wanderers FC win on 2027-01-01?",
@@ -28368,6 +28371,189 @@
     "kalshi": 0.4478
    },
    "intl_cost_per_share": 0.4423,
+   "payout": 0.0,
+   "profit": -6.55,
+   "settled_at": "2027-01-01T19:02:34.011291+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:11.199420+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Bucks",
+   "market": "Spread: 76ers (-12.5)",
+   "link": "https://polymarket.com/event/nba-phi-mil-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01eeadc9d5a3c21759e5afc2c682cec0dd000000000000000000000000000000",
+   "token_id": "874021893566681052299693229642311878339148174688203900101905499702773678081",
+   "outcome_index": 1,
+   "ends": "2027-01-02T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.47,
+   "shares": 13.088870972043567,
+   "cost": 6.38,
+   "fees": 0.23,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBASPREAD-27JAN01PHIMIL-PHI13",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4876,
+    "polymarket_us": 0.4974
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:11.464462+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Clippers vs. Raptors: O/U 214.5",
+   "link": "https://polymarket.com/event/nba-lac-tor-2027-01-01",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01bc17f65f38b74c4d378a9d11b8b546a8000000000000000000000000000000",
+   "token_id": "784645479102458265290099804556218253654850870403870638810037498103935795201",
+   "outcome_index": 1,
+   "ends": "2027-01-02T00:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.4,
+   "avg_price": 0.41,
+   "shares": 14.636923517380538,
+   "cost": 6.39,
+   "fees": 0.3895,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-nba-lac-tor-2027-01-01-214pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4366,
+    "kalshi": 0.4371
+   },
+   "intl_cost_per_share": 0.4322,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:11.758111+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Sunderland AFC vs. Hull City AFC: O/U 1.5",
+   "link": "https://polymarket.com/event/epl-sun-hul-2027-01-02-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d435fa38b2e72f014583b6f6048a6cc5000000000000000000000000000000",
+   "token_id": "827256964830415337768845549039668957029961475283901047024314988819428409344",
+   "outcome_index": 0,
+   "ends": "2027-01-02T15:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.67,
+   "avg_price": 0.66,
+   "shares": 9.332772490667226,
+   "cost": 6.39,
+   "fees": 0.2304,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-epl-sun-hul-2027-01-02-1pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.6847,
+    "kalshi": 0.6861
+   },
+   "intl_cost_per_share": 0.6712,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:12.558766+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Carolina Hurricanes",
+   "market": "Nashville Predators vs. Carolina Hurricanes",
+   "link": "https://polymarket.com/event/nhl-nsh-car-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d379b2c87b4779a6a97b9bf1b09577f8000000000000000000000000000000",
+   "token_id": "825957510543146348013621172879082247106804111538750085548471336942794964993",
+   "outcome_index": 1,
+   "ends": "2027-01-03T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.74,
+   "avg_price": 0.75,
+   "shares": 8.36036036036036,
+   "cost": 6.38,
+   "fees": 0.11,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLGAME-27JAN02NSHCAR-CAR",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7632
+   },
+   "intl_cost_per_share": 0.7594,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-01T19:05:12.781711+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Wake Forest",
+   "market": "Spread: Texas (-2.5)",
+   "link": "https://polymarket.com/event/cfb-tx-wake-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x010e4b4831fc4afce5e3cbe64c777258b7000000000000000000000000000000",
+   "token_id": "477568284846422675869945989610698070333892279810253630275331534157971980289",
+   "outcome_index": 1,
+   "ends": "2027-01-02T01:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.44,
+   "avg_price": 0.44,
+   "shares": 13.680036993902856,
+   "cost": 6.39,
+   "fees": 0.3708,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-tx-wake-2027-01-01-neg-2pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4671
+   },
+   "intl_cost_per_share": 0.4624,
    "payout": null,
    "profit": null,
    "settled_at": null,
