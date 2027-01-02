@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 618.3749944499833,
+ "cash": 618.4338404741785,
  "started_at": "2026-11-04T05:27:07.837129+00:00",
  "bets": [
   {
@@ -18245,7 +18245,7 @@
   },
   {
    "placed_at": "2027-01-02T00:42:01.180694+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Wellington Phoenix FC win on 2027-01-01?",
@@ -18274,14 +18274,14 @@
     "kalshi": 0.4976
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 13.65,
+   "profit": 6.86,
+   "settled_at": "2027-01-02T07:09:58.097121+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2027-01-02T00:42:02.189305+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Rockets",
    "market": "Mavericks vs. Rockets",
@@ -18310,6 +18310,78 @@
     "kalshi": 0.869
    },
    "intl_cost_per_share": 0.8757,
+   "payout": 0.0,
+   "profit": -6.79,
+   "settled_at": "2027-01-02T07:09:58.119349+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T07:12:37.115747+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "RCD Espanyol de Barcelona vs. FC Barcelona: O/U 3.5",
+   "link": "https://polymarket.com/event/lal-esp-bar-2027-01-02-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01724ed1df71b6960e51273b5dc2e33092000000000000000000000000000000",
+   "token_id": "654277408343325250877901158422970569426617961452148358754994970786776743937",
+   "outcome_index": 1,
+   "ends": "2027-01-02T20:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.8,
+   "traders_entry": 0.42,
+   "avg_price": 0.42,
+   "shares": 15.535908770581074,
+   "cost": 6.8,
+   "fees": 0.27,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4374
+   },
+   "intl_cost_per_share": 0.4423,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T07:12:37.314454+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Club Atl\u00e9tico de Madrid win on 2027-01-02?",
+   "link": "https://polymarket.com/event/lal-ray-mad-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02b0b8bfc13721d86c7e2d3f27a4999558000300000000000000000000000200",
+   "token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822721",
+   "outcome_index": 1,
+   "ends": "2027-01-02T13:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 0.7,
+   "traders_entry": 0.41,
+   "avg_price": 0.42,
+   "shares": 15.535908770581074,
+   "cost": 6.8,
+   "fees": 0.27,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGAGAME-27JAN02RVCATM-ATM",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4374
+   },
+   "intl_cost_per_share": 0.4322,
    "payout": null,
    "profit": null,
    "settled_at": null,
