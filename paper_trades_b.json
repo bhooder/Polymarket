@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 484.68230871829223,
+ "cash": 462.6544960613777,
  "started_at": "2026-10-29T04:27:22.900958+00:00",
  "bets": [
   {
@@ -32970,7 +32970,7 @@
   },
   {
    "placed_at": "2027-01-01T03:23:53.575048+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "No",
    "market": "Will Leeds United FC win on 2027-01-01?",
@@ -33000,9 +33000,9 @@
     "polymarket_us": 0.4974
    },
    "intl_cost_per_share": 0.4825,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -5.52,
+   "settled_at": "2027-01-02T00:37:46.707168+00:00",
    "topped_up_at": null
   },
   {
@@ -33036,6 +33036,151 @@
     "kalshi": 0.7827
    },
    "intl_cost_per_share": 0.7789,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:41:55.876292+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "76ers",
+   "market": "76ers vs. Bucks",
+   "link": "https://polymarket.com/event/nba-phi-mil-2027-01-01",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01e7ae3891c7f4fc2ba327d818ddba18b7000000000000000000000000000000",
+   "token_id": "861656949520967906491850752497754856058625985926018005794536651347780960256",
+   "outcome_index": 0,
+   "ends": "2027-01-02T01:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 10.4,
+   "traders_entry": 0.83,
+   "avg_price": 0.83,
+   "shares": 6.548577946532647,
+   "cost": 5.51,
+   "fees": 0.07,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-27JAN01PHIMIL-PHI",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.8407
+   },
+   "intl_cost_per_share": 0.8371,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:41:56.307073+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Rockets",
+   "market": "Spread: Rockets (-14.5)",
+   "link": "https://polymarket.com/event/nba-dal-hou-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01985b5170d6b8726b0592016e545e4eab000000000000000000000000000000",
+   "token_id": "721503856986126342485462130824708058154362642416527445003371635553473658880",
+   "outcome_index": 0,
+   "ends": "2027-01-02T01:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 5.9,
+   "traders_entry": 0.46,
+   "avg_price": 0.47,
+   "shares": 11.07758126742809,
+   "cost": 5.51,
+   "fees": 0.3035,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-nba-dal-hou-2027-01-01-pos-14pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4974,
+    "kalshi": 0.4981
+   },
+   "intl_cost_per_share": 0.4825,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:41:57.724816+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will AFC Bournemouth win on 2027-01-02?",
+   "link": "https://polymarket.com/event/epl-bou-ast-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02a1fcdd5133232d4cd2528180de75a47d000300000000000000000000000000",
+   "token_id": "1190833281374789651619151505295306184882640116188153368937718699055575465985",
+   "outcome_index": 1,
+   "ends": "2027-01-02T17:30:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.5,
+   "traders_entry": 0.55,
+   "avg_price": 0.56,
+   "shares": 9.527967182216308,
+   "cost": 5.51,
+   "fees": 0.17,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXEPLGAME-27JAN02BOUAVL-BOU",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5778
+   },
+   "intl_cost_per_share": 0.5723,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:41:58.625560+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "No",
+   "market": "Will Wellington Phoenix FC win on 2027-01-01?",
+   "link": "https://polymarket.com/event/aus-wel-new-2027-01-01",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02919f0f2d8db222f635b463ec95f2006d000300000000000000000000000000",
+   "token_id": "1161916308425081626599054854345924987734364167073377169353838296175923429377",
+   "outcome_index": 1,
+   "ends": "2027-01-02T04:00:00+00:00",
+   "bettors": 4,
+   "avg_bankroll_pct": 3.3,
+   "traders_entry": 0.49,
+   "avg_price": 0.48,
+   "shares": 11.055898623440115,
+   "cost": 5.51,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXALEAGUEGAME-27JAN01WPHNUJ-WPH",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4981
+   },
+   "intl_cost_per_share": 0.4925,
    "payout": null,
    "profit": null,
    "settled_at": null,

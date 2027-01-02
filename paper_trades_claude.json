@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 403.811667520017,
+ "cash": 398.8171490682167,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -27641,7 +27641,7 @@
   },
   {
    "placed_at": "2026-12-31T17:25:43.651576+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "Boston Bruins",
    "market": "Boston Bruins vs. Chicago Blackhawks",
@@ -27670,9 +27670,9 @@
     "kalshi": 0.5873
    },
    "intl_cost_per_share": 0.5723,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -13.21,
+   "settled_at": "2027-01-02T00:37:47.282511+00:00",
    "topped_up_at": null
   },
   {
@@ -28117,7 +28117,7 @@
   },
   {
    "placed_at": "2027-01-01T03:23:58.958339+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Over",
    "market": "Canisius Golden Griffins vs. Marist Red Foxes: O/U 130.5",
@@ -28147,9 +28147,9 @@
     "polymarket_us": 0.5375
    },
    "intl_cost_per_share": 0.5225,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 12.19,
+   "profit": 5.64,
+   "settled_at": "2027-01-02T00:37:47.908273+00:00",
    "topped_up_at": null
   },
   {
@@ -28190,7 +28190,7 @@
   },
   {
    "placed_at": "2027-01-01T11:36:45.590704+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.02,
    "pick": "No",
    "market": "Will Leeds United FC win on 2027-01-01?",
@@ -28220,9 +28220,9 @@
     "kalshi": 0.4975
    },
    "intl_cost_per_share": 0.4925,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -12.94,
+   "settled_at": "2027-01-02T00:37:48.003974+00:00",
    "topped_up_at": "2027-01-01T19:05:10.485701+00:00",
    "top_up_bettors": 2,
    "top_up_avg_bankroll_pct": 0.0,
@@ -28230,7 +28230,7 @@
   },
   {
    "placed_at": "2027-01-01T11:36:46.393107+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Wizards",
    "market": "Spread: Spurs (-18.5)",
@@ -28259,9 +28259,9 @@
     "kalshi": 0.6663
    },
    "intl_cost_per_share": 0.6614,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.54,
+   "settled_at": "2027-01-02T00:37:48.075096+00:00",
    "topped_up_at": null
   },
   {
@@ -28554,6 +28554,78 @@
     "polymarket_us": 0.4671
    },
    "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:42:04.050579+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "No",
+   "market": "Will Wellington Phoenix FC win on 2027-01-01?",
+   "link": "https://polymarket.com/event/aus-wel-new-2027-01-01",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x02919f0f2d8db222f635b463ec95f2006d000300000000000000000000000000",
+   "token_id": "1161916308425081626599054854345924987734364167073377169353838296175923429377",
+   "outcome_index": 1,
+   "ends": "2027-01-02T04:00:00+00:00",
+   "bettors": 2,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.48,
+   "shares": 24.564196577897853,
+   "cost": 12.22,
+   "fees": 0.43,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXALEAGUEGAME-27JAN01WPHNUJ-WPH",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4975
+   },
+   "intl_cost_per_share": 0.4925,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T00:42:06.513033+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Lindenwood Lions",
+   "market": "UT Martin Skyhawks vs. Lindenwood Lions",
+   "link": "https://polymarket.com/event/cbb-tmrt-jac-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 0.811,
+   "condition_id": "0x018e2a266255c98cecad304d0b7b6aff36000000000000000000000000000000",
+   "token_id": "703496039962230953083647140239426750575706758908221652305275284426493788161",
+   "outcome_index": 1,
+   "ends": "2027-01-02T21:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.3,
+   "avg_price": 0.2985,
+   "shares": 16.386105387106273,
+   "cost": 4.96,
+   "fees": 0.0686,
+   "venue": "prophetx",
+   "venue_ref": {
+    "venue": "prophetx",
+    "ref": "ec55b335cb0e414f3b43e52ab77d9f5c",
+    "fee_rate": 0.02,
+    "event_id": 1704886367
+   },
+   "quotes": {
+    "prophetx": 0.3027
+   },
+   "intl_cost_per_share": 0.3105,
    "payout": null,
    "profit": null,
    "settled_at": null,
