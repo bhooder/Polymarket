@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 875.7569984737812,
+ "cash": 866.9969984737812,
  "started_at": "2026-11-15T19:18:40.759903+00:00",
  "bets": [
   {
@@ -3821,6 +3821,42 @@
    "payout": 15.04,
    "profit": 6.36,
    "settled_at": "2027-01-01T11:36:50.585381+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:41:01.975561+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Wake Forest",
+   "market": "Spread: Texas (-3.5)",
+   "link": "https://polymarket.com/event/cfb-tx-wake-2027-01-01",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x019e2f805c18bf62e8715d3d830b687137000000000000000000000000000000",
+   "token_id": "731802527468635071100481846492016587909547587602755640181266981712436396033",
+   "outcome_index": 1,
+   "ends": "2027-01-02T21:00:00+00:00",
+   "bettors": 5,
+   "avg_bankroll_pct": 36.3,
+   "traders_entry": 0.53,
+   "avg_price": 0.525,
+   "shares": 15.857176798017852,
+   "cost": 8.76,
+   "fees": 0.435,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-tx-wake-2027-01-01-neg-3pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5524
+   },
+   "intl_cost_per_share": 0.5425,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
    "topped_up_at": null
   }
  ]

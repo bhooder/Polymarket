@@ -1,6 +1,6 @@
 {
  "start_bankroll": 1000.0,
- "cash": 315.2798381800467,
+ "cash": 334.6632057009702,
  "started_at": "2026-11-11T01:23:37.163291+00:00",
  "bets": [
   {
@@ -28452,7 +28452,7 @@
   },
   {
    "placed_at": "2027-01-01T19:05:11.758111+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Sunderland AFC vs. Hull City AFC: O/U 1.5",
@@ -28482,9 +28482,9 @@
     "kalshi": 0.6861
    },
    "intl_cost_per_share": 0.6712,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.39,
+   "settled_at": "2027-01-02T19:37:27.679365+00:00",
    "topped_up_at": null
   },
   {
@@ -28526,7 +28526,7 @@
   {
    "placed_at": "2027-01-01T19:05:12.781711+00:00",
    "status": "open",
-   "stake": 0.01,
+   "stake": 0.02,
    "pick": "Wake Forest",
    "market": "Spread: Texas (-2.5)",
    "link": "https://polymarket.com/event/cfb-tx-wake-2027-01-01",
@@ -28539,10 +28539,10 @@
    "bettors": 1,
    "avg_bankroll_pct": 0.0,
    "traders_entry": 0.44,
-   "avg_price": 0.44,
-   "shares": 13.680036993902856,
-   "cost": 6.39,
-   "fees": 0.3708,
+   "avg_price": 0.4374,
+   "shares": 27.921374640759886,
+   "cost": 12.97,
+   "fees": 0.7558,
    "venue": "polymarket_us",
    "venue_ref": {
     "venue": "polymarket_us",
@@ -28557,7 +28557,10 @@
    "payout": null,
    "profit": null,
    "settled_at": null,
-   "topped_up_at": null
+   "topped_up_at": "2027-01-02T19:40:57.004797+00:00",
+   "top_up_bettors": 2,
+   "top_up_avg_bankroll_pct": 0.0,
+   "top_up_size_multiplier": 1.0
   },
   {
    "placed_at": "2027-01-02T00:42:04.050579+00:00",
@@ -28633,7 +28636,7 @@
   },
   {
    "placed_at": "2027-01-02T07:12:38.196492+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "No",
    "market": "Will SD Eibar win on 2027-01-02?",
@@ -28662,9 +28665,9 @@
     "kalshi": 0.4271
    },
    "intl_cost_per_share": 0.4221,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 29.21,
+   "profit": 16.73,
+   "settled_at": "2027-01-02T19:37:27.752689+00:00",
    "topped_up_at": null
   },
   {
@@ -29142,7 +29145,7 @@
   },
   {
    "placed_at": "2027-01-02T14:34:20.262347+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Liverpool FC vs. Coventry City FC: O/U 3.5",
@@ -29171,9 +29174,9 @@
     "polymarket_us": 0.4772
    },
    "intl_cost_per_share": 0.4624,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 26.15,
+   "profit": 13.67,
+   "settled_at": "2027-01-02T19:37:28.061807+00:00",
    "topped_up_at": null
   },
   {
@@ -29214,7 +29217,7 @@
   },
   {
    "placed_at": "2027-01-02T14:34:21.481499+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.02,
    "pick": "Under",
    "market": "Arsenal FC vs. Ipswich Town FC: O/U 2.5",
@@ -29244,14 +29247,14 @@
     "polymarket_us": 0.3853
    },
    "intl_cost_per_share": 0.3715,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 30.12,
+   "profit": 18.79,
+   "settled_at": "2027-01-02T19:37:28.071574+00:00",
    "topped_up_at": null
   },
   {
    "placed_at": "2027-01-02T14:34:22.234653+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Yes",
    "market": "Will Sunderland AFC win on 2027-01-02?",
@@ -29281,9 +29284,9 @@
     "polymarket_us": 0.5275
    },
    "intl_cost_per_share": 0.5125,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.24,
+   "settled_at": "2027-01-02T19:37:28.098550+00:00",
    "topped_up_at": null
   },
   {
@@ -29325,7 +29328,7 @@
   },
   {
    "placed_at": "2027-01-02T14:34:29.111644+00:00",
-   "status": "open",
+   "status": "lost",
    "stake": 0.01,
    "pick": "Over",
    "market": "Nottingham Forest FC vs. Fulham FC: O/U 2.5",
@@ -29355,9 +29358,9 @@
     "polymarket_us": 0.457
    },
    "intl_cost_per_share": 0.4423,
-   "payout": null,
-   "profit": null,
-   "settled_at": null,
+   "payout": 0.0,
+   "profit": -6.24,
+   "settled_at": "2027-01-02T19:37:28.098594+00:00",
    "topped_up_at": null
   },
   {
@@ -29399,7 +29402,7 @@
   },
   {
    "placed_at": "2027-01-02T14:34:31.389146+00:00",
-   "status": "open",
+   "status": "won",
    "stake": 0.01,
    "pick": "Arsenal FC",
    "market": "Spread: Arsenal FC (-1.5)",
@@ -29429,6 +29432,367 @@
     "prophetx": 0.6141
    },
    "intl_cost_per_share": 0.6219,
+   "payout": 10.16,
+   "profit": 3.92,
+   "settled_at": "2027-01-02T19:37:28.098607+00:00",
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:56.885004+00:00",
+   "status": "open",
+   "stake": 0.02,
+   "pick": "Pelicans",
+   "market": "Heat vs. Pelicans",
+   "link": "https://polymarket.com/event/nba-mia-nop-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 0.811,
+   "condition_id": "0x0122f008a137a354b4bc88fb6c0c3fbe53000000000000000000000000000000",
+   "token_id": "514042300566701637003537834692738891173799357075027044125250086306895101953",
+   "outcome_index": 1,
+   "ends": "2027-01-03T00:00:00+00:00",
+   "bettors": 2,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.31,
+   "avg_price": 0.3,
+   "shares": 33.90530664124562,
+   "cost": 10.67,
+   "fees": 0.5,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBAGAME-27JAN02MIANOP-NOP",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.3147
+   },
+   "intl_cost_per_share": 0.3207,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:57.782226+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Marcos Giron",
+   "market": "Hong Kong Tennis Open, Qualification: Thijs Boogaard vs Marcos Giron",
+   "link": "https://polymarket.com/event/atp-boogaar-giron-2027-01-03",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x018ad05b85d65fd00da0312b0857ead159000000000000000000000000000000",
+   "token_id": "697575774212685824652085301672105734462725947192473223675825726049075855361",
+   "outcome_index": 1,
+   "ends": "2027-01-03T05:30:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.74,
+   "avg_price": 0.75,
+   "shares": 8.609336609336609,
+   "cost": 6.58,
+   "fees": 0.12,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXATPMATCH-27JAN03BOOGIR-GIR",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.7639
+   },
+   "intl_cost_per_share": 0.7691,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:58.058463+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "RCD Espanyol de Barcelona vs. FC Barcelona: O/U 3.5",
+   "link": "https://polymarket.com/event/lal-esp-bar-2027-01-02-more-markets",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01724ed1df71b6960e51273b5dc2e33092000000000000000000000000000000",
+   "token_id": "654277408343325250877901158422970569426617961452148358754994970786776743937",
+   "outcome_index": 1,
+   "ends": "2027-01-02T20:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.41,
+   "avg_price": 0.41,
+   "shares": 15.38883150283534,
+   "cost": 6.58,
+   "fees": 0.27,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.4275
+   },
+   "intl_cost_per_share": 0.4221,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:58.245969+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Under",
+   "market": "Kings vs. Suns: O/U 227.5",
+   "link": "https://polymarket.com/event/nba-sac-phx-2027-01-02",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f335ab8dfdfc4d6be2f22fd66186c640000000000000000000000000000000",
+   "token_id": "882027102985190485988690358228640218132759200714165075185146183661419233281",
+   "outcome_index": 1,
+   "ends": "2027-01-03T02:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.56,
+   "shares": 11.381589888574753,
+   "cost": 6.57,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNBATOTAL-27JAN02SACPHX-228",
+    "yes": false,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5776
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:58.574853+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "LSU",
+   "market": "Spread: LSU (-4.5)",
+   "link": "https://polymarket.com/event/cfb-iowast-lsu-2027-01-02",
+   "market_type": "spreads",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01d1705594c8f2dc0aee583f71b77bed66000000000000000000000000000000",
+   "token_id": "822359187977140619254453146455999333991510839324381944240726252839831076864",
+   "outcome_index": 0,
+   "ends": "2027-01-03T00:50:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.48,
+   "avg_price": 0.455,
+   "shares": 13.643604379016429,
+   "cost": 6.58,
+   "fees": 0.3722,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "asc-cfb-iowast-lsu-2027-01-02-pos-4pt5",
+    "long": false,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4823
+   },
+   "intl_cost_per_share": 0.4624,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:59.204601+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Western Kentucky Hilltoppers vs. Jacksonville State Gamecocks: O/U 147.5",
+   "link": "https://polymarket.com/event/cbb-wkent-jaxst-2027-01-02",
+   "market_type": "totals",
+   "size_multiplier": 0.969,
+   "condition_id": "0x01f174406cc19d3b3b5c8ac928ddf1267e000000000000000000000000000000",
+   "token_id": "878925330661047171015603118297129389386551343374234995073967520218129367040",
+   "outcome_index": 0,
+   "ends": "2027-01-02T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.37,
+   "avg_price": 0.38,
+   "shares": 15.717537618620602,
+   "cost": 6.38,
+   "fees": 0.4073,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-wkent-jaxst-2027-01-02-147pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.4059
+   },
+   "intl_cost_per_share": 0.3715,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:40:59.682638+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Mississippi Valley State Delta Devils vs. Alabama State Hornets: O/U 133.5",
+   "link": "https://polymarket.com/event/cbb-msvlst-alast-2027-01-02",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x018a6836b4b1399cfb0e61cbab9b1d03d7000000000000000000000000000000",
+   "token_id": "696857000008988328478291413068563276506708381087522267270947496448145489920",
+   "outcome_index": 0,
+   "ends": "2027-01-02T21:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.5323,
+   "shares": 11.75572864888494,
+   "cost": 6.58,
+   "fees": 0.3219,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-msvlst-alast-2027-01-02-133pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.5597
+   },
+   "intl_cost_per_share": 0.5524,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:41:00.086856+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Washington Capitals",
+   "market": "Ottawa Senators vs. Washington Capitals",
+   "link": "https://polymarket.com/event/nhl-ott-wsh-2027-01-02",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01eb125699307e8c23018850e2945c895c000000000000000000000000000000",
+   "token_id": "867648474928572344751863149741813214933499830638210343901176036848843096065",
+   "outcome_index": 1,
+   "ends": "2027-01-03T00:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.56,
+   "avg_price": 0.57,
+   "shares": 11.189511493518769,
+   "cost": 6.58,
+   "fees": 0.2,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLGAME-27JAN02OTTWSH-WSH",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.5879
+   },
+   "intl_cost_per_share": 0.5823,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:41:00.960190+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "New Jersey Devils",
+   "market": "New Jersey Devils vs. San Jose Sharks",
+   "link": "https://polymarket.com/event/nhl-nj-sj-2027-01-04",
+   "market_type": "moneyline",
+   "size_multiplier": 1.0,
+   "condition_id": "0x0136820d90709c9f144ecf6a8a17aeb439000000000000000000000000000000",
+   "token_id": "548620182796984397190762149250471505527527985116779068757436918616022843392",
+   "outcome_index": 0,
+   "ends": "2027-01-05T03:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.61,
+   "avg_price": 0.62,
+   "shares": 10.322203578363908,
+   "cost": 6.58,
+   "fees": 0.18,
+   "venue": "kalshi",
+   "venue_ref": {
+    "venue": "kalshi",
+    "ref": "KXNHLGAME-27JAN04NJSJ-NJ",
+    "yes": true,
+    "fee_rate": 0.07
+   },
+   "quotes": {
+    "kalshi": 0.6374
+   },
+   "intl_cost_per_share": 0.6318,
+   "payout": null,
+   "profit": null,
+   "settled_at": null,
+   "topped_up_at": null
+  },
+  {
+   "placed_at": "2027-01-02T19:41:01.424246+00:00",
+   "status": "open",
+   "stake": 0.01,
+   "pick": "Over",
+   "market": "Utah Tech Trailblazers vs. Eastern Washington Eagles: O/U 161.5",
+   "link": "https://polymarket.com/event/cbb-dxst-ewash-2027-01-02",
+   "market_type": "totals",
+   "size_multiplier": 1.0,
+   "condition_id": "0x01f11e07ea7ef4858f1ab5e05ca241403c000000000000000000000000000000",
+   "token_id": "878330257000189974015238291710818718360177779185820556588512391341746946048",
+   "outcome_index": 0,
+   "ends": "2027-01-02T22:00:00+00:00",
+   "bettors": 1,
+   "avg_bankroll_pct": 0.0,
+   "traders_entry": 0.59,
+   "avg_price": 0.58,
+   "shares": 10.84384208201768,
+   "cost": 6.58,
+   "fees": 0.2906,
+   "venue": "polymarket_us",
+   "venue_ref": {
+    "venue": "polymarket_us",
+    "ref": "tsc-cbb-dxst-ewash-2027-01-02-161pt5",
+    "long": true,
+    "fee_rate": 0.11
+   },
+   "quotes": {
+    "polymarket_us": 0.6068,
+    "prophetx": 0.6315
+   },
+   "intl_cost_per_share": 0.5922,
    "payout": null,
    "profit": null,
    "settled_at": null,
